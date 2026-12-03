@@ -6,7 +6,8 @@ Pay:    paid tools answer HTTP 402 with x402 terms; x402HttpxClient signs an EIP
         authorization and retries. Flashpoint only settles when the tool succeeds.
 
 Safety: every payment is checked against FLASHPOINT_BUDGET_USD (total, default $8) and a
-$1 per-call cap, and logged to results/flashpoint_spend.jsonl.
+$1 per-call cap, and logged to results/flashpoint_spend.jsonl. Payments still in flight count
+against the budget, so parallel calls in one process can't overshoot it together.
 
 Env (.env): FLASHPOINT_WALLET_KEY, FLASHPOINT_WALLET_ADDRESS, FLASHPOINT_BUDGET_USD
 """
@@ -34,6 +35,7 @@ BASE = "https://api.flashpoint.ai"
 SPEND_LOG = ROOT / "results" / "flashpoint_spend.jsonl"
 BUDGET = float(os.environ.get("FLASHPOINT_BUDGET_USD", "8"))
 SSL = ssl.create_default_context(cafile=certifi.where())
+_IN_FLIGHT = {}  # id(client) -> USD signed but not yet settled, shared by every client in this process
 
 
 def spent_so_far():
@@ -68,8 +70,11 @@ class FlashpointMCP:
         usd = self._usd(ctx)
         if usd > self._max_usd:
             return AbortResult(reason="price", message=f"{self._current_tool} asked ${usd:.2f}, ceiling ${self._max_usd:.2f}")
-        if spent_so_far() + usd > BUDGET:
-            return AbortResult(reason="budget", message=f"Flashpoint budget ${BUDGET:.2f} would be exceeded")
+        in_flight = sum(_IN_FLIGHT.values())
+        if spent_so_far() + in_flight + usd > BUDGET:
+            return AbortResult(reason="budget", message=f"Flashpoint budget ${BUDGET:.2f} would be exceeded "
+                                                        f"(${in_flight:.2f} already in flight)")
+        _IN_FLIGHT[id(self)] = usd  # reserve before signing
         return None
 
     def _after_pay(self, ctx):
@@ -82,6 +87,7 @@ class FlashpointMCP:
             with SPEND_LOG.open("a") as f:
                 f.write(json.dumps({"t": time.strftime("%Y-%m-%d %H:%M:%S"), **self._pending}) + "\n")
         self._pending = None
+        _IN_FLIGHT.pop(id(self), None)  # now in the log (or never charged): release the reservation
 
     # ---- auth
     async def _auth(self):
@@ -131,15 +137,6 @@ class FlashpointMCP:
             raise RuntimeError(f"Flashpoint error: {data['error']}")
         return data["result"]
 
-    async def rest_get(self, path, params=None, max_usd=0.02):
-        """GET on the REST API with the wallet JWT (x402-paid if the endpoint asks, up to max_usd)."""
-        await self._auth()
-        self._current_tool, self._max_usd = "GET " + path.split("?")[0], max_usd
-        r = await self.http.get(f"{BASE}{path}", params=params, headers={"Authorization": f"Bearer {self.jwt}"})
-        if r.status_code >= 400:
-            raise RuntimeError(f"GET {path} HTTP {r.status_code}: {r.text[:500]}")
-        return r.json()
-
     async def connect(self):
         await self._rpc("initialize", {"protocolVersion": "2025-06-18", "capabilities": {},
                                        "clientInfo": {"name": "town-twins", "version": "0.1"}})
@@ -150,12 +147,15 @@ class FlashpointMCP:
         if not self.session_id:
             await self.connect()
         self._current_tool, self._max_usd, self._pending = tool, max_usd, None
-        res = await self._rpc("tools/call", {"name": tool, "arguments": args})
-        if res.get("isError"):
-            self._pending = None  # tool error -> Flashpoint does not settle
-            raise RuntimeError(f"{tool} failed: {self.text(res)[:800]}")
-        self._commit_payment()
-        return res
+        try:
+            res = await self._rpc("tools/call", {"name": tool, "arguments": args})
+            if res.get("isError"):
+                self._pending = None  # tool error -> Flashpoint does not settle
+                raise RuntimeError(f"{tool} failed: {self.text(res)[:800]}")
+            self._commit_payment()
+            return res
+        finally:
+            _IN_FLIGHT.pop(id(self), None)
 
     @staticmethod
     def text(res):

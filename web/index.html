@@ -207,7 +207,7 @@ footer{color:var(--ink2);font-size:13px;text-align:center;padding:26px 0 44px}
           <li>The model may partly remember historical results. New Pulse questions remove that advantage, so real-world error could be higher.</li>
           <li>50-person synthetic panels add roughly ±7 points of sampling noise.</li>
           <li>The simulated poll assumes random sampling. A real reader panel needs weighting.</li>
-          <li>In the live tool, pulse mode estimates the AI's county-wide baseline with one county-wide panel. The backtest used vote-weighted town panels.</li>
+          <li>Flashpoint's panels were tested on 8 of 32 towns, and their answer counts came back through Flashpoint's analysis agent rather than as raw responses.</li>
         </ul>
       </div>
     </div>
@@ -308,7 +308,7 @@ async function ask(){
   if (mode === "pulse") body.poll_yes_pct = parseFloat($("#poll").value);
   $("#go").disabled = true;
   const t0 = Date.now();
-  $("#result").innerHTML = `<div class="spinner"></div><p class="sub" style="text-align:center">Convening 50 simulated residents of ${esc(body.town)}${mode==="pulse"?" and a county-wide panel":""}… <span id="secs">0</span>s<br><small>Usually 20–40 seconds.</small></p>`;
+  $("#result").innerHTML = `<div class="spinner"></div><p class="sub" style="text-align:center">Convening ${mode==="pulse"?"an AI panel for every Berkshire town":"50 simulated residents of "+esc(body.town)}… <span id="secs">0</span>s<br><small>${mode==="pulse"?"About a minute the first time; repeat questions are instant.":"Usually 20–40 seconds."}</small></p>`;
   const timer = setInterval(() => { const s = $("#secs"); if (s) s.textContent = Math.round((Date.now()-t0)/1000); }, 500);
   try {
     const r = await fetch("/api/ask", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify(body)});
@@ -323,7 +323,7 @@ function renderAnswer(d){
   const counts = [0,0,0,0,0,0]; d.residents.forEach(r => counts[r.answer]++);
   const n = d.residents.length;
   const dist = [5,4,3,2,1].map(a => `${ANS[a]} ${Math.round(100*counts[a]/n)}%`).join(" · ");
-  const pulseLine = d.mode === "pulse" ? `<div class="hint">How we got there: AI ${esc(d.town)} said ${d.raw_town_ai.toFixed(0)}% and AI county said ${d.county_ai.toFixed(0)}%. Your Pulse poll says ${d.poll_yes_pct}% county-wide, so ${esc(d.town)} is shifted by ${(d.poll_yes_pct-d.county_ai>=0?"+":"")}${(d.poll_yes_pct-d.county_ai).toFixed(0)} pts.</div>` : "";
+  const pulseLine = d.mode === "pulse" ? `<div class="hint">How we got there: AI ${esc(d.town)} said ${d.raw_town_ai.toFixed(0)}% and the AI county average (all ${d.towns_simulated} towns, weighted by voters) said ${d.county_ai.toFixed(0)}%. Your Pulse poll says ${d.poll_yes_pct}% county-wide, so ${esc(d.town)} is shifted by ${(d.poll_yes_pct-d.county_ai>=0?"+":"")}${(d.poll_yes_pct-d.county_ai).toFixed(0)} pts.</div>` : "";
   $("#result").innerHTML = `
     <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap">
       <div><div class="hint" style="margin:0">AI ${esc(d.town)} · ${d.mode==="pulse"?"pulse-boosted":"cold, no poll"}</div>

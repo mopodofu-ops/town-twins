@@ -79,9 +79,9 @@ python3 server.py     # -> http://localhost:8000
 ```
 
 - `GET /api/scorecard`: the contents of `results/scorecard.json`
-- `POST /api/ask` with body `{"town": "North Adams", "question": "...", "mode": "cold" | "pulse", "poll_yes_pct": 35}` sends one new question to one town as a live Claude call, which takes 20–40 seconds.
+- `POST /api/ask` with body `{"town": "North Adams", "question": "...", "mode": "cold" | "pulse", "poll_yes_pct": 35}` sends one new question to one town as live Claude calls: 20–40 seconds in `cold` mode, about a minute in `pulse` mode (repeat questions are cached).
   - `cold`: the panel is anchored on the town's 18 real past answers. It gets the town's cold trust label (`mae_anchored`).
-  - `pulse`: needs `poll_yes_pct`, the county-wide Pulse result. The server runs a raw town panel and a county-wide panel in parallel and returns `town_ai + (poll - county_ai)`. It gets the town's `trust_pulse` label.
+  - `pulse`: needs `poll_yes_pct`, the county-wide Pulse result. The server runs the same method the backtest scored: a raw AI panel for every one of the 32 towns, then returns `town_ai + (poll - county_ai)`, where `county_ai` is the vote-weighted average of all the town panels. A separate panel supplies the quotes. It gets the town's `trust_pulse` label.
   - Returns `yes_pct`, `low`/`high` (± typical error), `trust`, `trust_note`, `summary`, `residents` (sketch, 1–5 answer, quote), and `model`.
 
 ## Flashpoint MCP integration
@@ -182,7 +182,7 @@ Mean errors below are the **Claude stand-in baseline** (Claude Sonnet 5.5 simula
 | `raw` | AI gets public town facts only | 13.8 | 15.7 (8 towns; Claude on same 8: 13.3) |
 | `bias_fix` | raw + that town's average miss on the training questions | 14.1 | not planned |
 | `anchored` | AI is shown the town's real answers to the training questions | 13.0 | not planned |
-| `pulse_boost` | raw, shifted so the county total matches a ~300-person county poll on the same question (simulated from the other 31 towns' real results) | 6.6 | 6.8 (8 towns; Claude on same 8: 6.8) |
+| `pulse_boost` | raw, shifted so the county total matches a ~300-person county poll on the same question (simulated from the other 31 towns' real results) | 6.6 | 7.2 (8 towns; Claude on same 8: 6.7) |
 
 Flashpoint was scored on 8 towns (raw and pulse-boosted), with the Claude stand-in baseline recomputed on the same 8 towns for a like-for-like comparison. See [Flashpoint results](#flashpoint-results-8-towns).
 
@@ -199,20 +199,20 @@ Mean miss vs real town results (pts):
 
 | Town | 2024 ballots | Flashpoint raw | Claude raw | Flashpoint + poll | Claude + poll |
 |---|---|---|---|---|---|
-| Pittsfield | 20,946 | 17.1 | 14.5 | 6.0 | 5.2 |
-| North Adams | 5,727 | 15.6 | 13.0 | 4.2 | 5.3 |
-| Williamstown | 3,642 | 14.1 | 12.2 | 6.6 | 6.7 |
-| Lenox | 3,297 | 14.0 | 13.4 | 6.7 | 5.7 |
-| Lee | 3,258 | 17.7 | 12.3 | 5.2 | 5.0 |
-| Becket | 1,247 | 15.3 | 11.7 | 6.8 | 10.0 |
-| Otis | 1,073 | 18.4 | 12.5 | 8.0 | 5.8 |
-| Mount Washington | 125 | 13.4 | 17.1 | 11.0 | 10.8 |
-| **All 8** | | **15.7** | **13.3** | **6.8** | **6.8** |
+| Pittsfield | 20,946 | 17.1 | 14.5 | 6.0 | 5.4 |
+| North Adams | 5,727 | 15.6 | 13.0 | 4.9 | 5.5 |
+| Williamstown | 3,642 | 14.1 | 12.2 | 7.2 | 6.5 |
+| Lenox | 3,297 | 14.0 | 13.4 | 7.1 | 5.1 |
+| Lee | 3,258 | 17.7 | 12.3 | 5.9 | 5.0 |
+| Becket | 1,247 | 15.3 | 11.7 | 6.8 | 9.8 |
+| Otis | 1,073 | 18.4 | 12.5 | 9.2 | 5.4 |
+| Mount Washington | 125 | 13.4 | 17.1 | 10.6 | 10.7 |
+| **All 8** | | **15.7** | **13.3** | **7.2** | **6.7** |
 
 What this shows:
 
 - **Out of the box, Flashpoint's uncalibrated town panels miss by about 16 points**, the same small-group problem Pew described. Raw Flashpoint was worse than the Claude stand-in in 7 of 8 towns (all but Mount Washington).
-- **With the ~300-reader poll, they tie at 6.8.** Flashpoint + poll beat Claude + poll in 3 towns (North Adams, Williamstown, Becket); Claude was better in the other 5.
+- **With the ~300-reader poll, both land near 7: Flashpoint 7.2, Claude 6.7.** Flashpoint + poll beat Claude + poll in 3 towns (North Adams, Becket, Mount Washington); Claude was better in the other 5.
 - **Same question-level failure.** Flashpoint's panels said 87–97% yes on nurse-staffing limits (8-town average 91%); real support was 23–31% (average 27%). Other large misses, as 8-town averages: auditing the Legislature 94% vs 67% real, raising the tipped minimum wage 72% vs 43%, auto right-to-repair 94% vs 74%, recreational marijuana 78% vs 60%. Like the Claude engine, it misses in every town at once, which is what a county poll on the same question corrects.
 - Flashpoint's docs say panels can be calibrated against real data. That is exactly the data Berkshire Pulse would supply; these runs used none.
 
@@ -220,7 +220,11 @@ Caveats specific to this run:
 
 - **8 towns is a small test.** Per-town differences of a point or two are within noise.
 - **Answer counts came from Flashpoint's survey agent** (one `tool_survey` call). Every question summed to 50 except one Otis question (49) and one Pittsfield question (54). Scoring normalizes each question by its own total.
-- **The poll-boost here uses the 8 scored towns** (minus the target town) for the AI's county estimate, for both Flashpoint and Claude. That's why Claude's 8-town pulse number (6.8) differs from its 32-town run. The simulated poll itself still draws from the other 31 towns' real results.
+- **The poll-boost here is limited to the 8 scored towns**, because only they have Flashpoint panels. For each target town, both the simulated 300-person poll and the AI's estimate cover the other 7 scored towns, for Flashpoint and Claude alike (the target town's own real answer is never used). That's why Claude's 8-town pulse number (6.7) differs from its 32-town run (6.6).
+
+**Raw evidence kept in `results/`:** `flashpoint_state.json` and `flashpoint_runs/` hold Flashpoint's full responses, `flashpoint_freqs_raw.txt` is the survey agent's reply the counts were parsed from, `flashpoint_spend.jsonl` logs every settled payment, and `fp_*.log` are the run logs, including the first parallel attempt that failed (one shared MCP session; nothing was charged).
+
+**Spend safeguards:** a per-call price ceiling, a $1 maximum per payment, and a total budget (`FLASHPOINT_BUDGET_USD`, default $8). Payments still in flight count against the budget, so parallel calls in one process can't overshoot it together.
 
 **Cost actually charged on-chain: $5.81 USDC.** That is the backtest survey ($0.50), 8 panel runs (8 × $0.60 = $4.80), one results pull ($0.50), and one $0.01 `chat` test. Failed calls were not charged, because Flashpoint settles only on success.
 

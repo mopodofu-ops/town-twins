@@ -424,7 +424,7 @@ bullets(48, y - 16, [
     "Campaigns move votes|Surveys and ballots can differ. Part of the AI's miss on nurse staffing likely reflects a heavy opposition campaign.",
     "The model may remember history|It may partly recall past election results, which would flatter the AI. Fresh Pulse questions remove that, so real-world error could be higher.",
     "Panels and polls are noisy|50-person synthetic panels add roughly 7 pts of noise. The simulated poll assumes random sampling; a real reader panel needs weighting.",
-    "Live tool vs. backtest|Live pulse mode estimates the AI's county baseline with one county-wide panel; the backtest used town-by-town panels.",
+    "8 towns on Flashpoint|Flashpoint's panels were tested on 8 of 32 towns, and their answer counts came back through Flashpoint's analysis agent, not raw responses.",
 ], size=15, width=860, gap=10)
 
 # 14 Roadmap

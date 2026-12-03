@@ -47,10 +47,10 @@ Ground truth is the real town-level results of 18 Massachusetts statewide ballot
 | Method | Flashpoint mean error (pts) | Claude stand-in, same 8 towns (pts) |
 |---|---|---|
 | Raw | **15.7** | 13.3 |
-| Pulse-boosted | **6.8** | 6.8 |
+| Pulse-boosted | **7.2** | 6.7 |
 
 - **Out of the box, Flashpoint's uncalibrated town panels miss by about 16 points.** That's the problem Pew described. Raw Flashpoint was worse than the Claude stand-in in 7 of 8 towns (all but Mount Washington).
-- **The calibration loop is the product.** A ~300-reader poll on the same question cuts Flashpoint's miss from 15.7 to **6.8**, tying the Claude stand-in. With the poll, Flashpoint was better in 3 towns (North Adams 4.2, Williamstown 6.6, Becket 6.8) and Claude in the other 5.
+- **The calibration loop is the product.** A ~300-reader poll on the same question cuts Flashpoint's miss from 15.7 to **7.2**, close to the Claude stand-in's 6.7. With the poll, Flashpoint was better in 3 towns (North Adams 4.9, Becket 6.8, Mount Washington 10.6) and Claude in the other 5.
 - **Same question-level misses.** 8-town averages, Flashpoint vs real: nurse-staffing limits 91% vs 27%, auditing the Legislature 94% vs 67%, tipped minimum wage 72% vs 43%, auto right-to-repair 94% vs 74%.
 - **Flashpoint's docs say panels can be calibrated against real data.** Berkshire Pulse is exactly that data. These runs used none.
 - **8 towns is a small test**, so a point or two between towns is noise. Answer counts were pulled through Flashpoint's survey agent; every question summed to 50 except one Otis question (49) and one Pittsfield question (54), and scoring normalizes by each question's total.
@@ -113,6 +113,6 @@ Running the full Claude stand-in backtest (128 panels of 50 residents) cost abou
 >
 > **(10–25s)** *[Scorecard on screen]* "We built an AI stand-in for every one of Berkshire County's 32 towns and scored it against real results from 18 ballot questions. In our Claude stand-in baseline, raw AI was off by 13.8 points. Our biggest finding: its misses are about the question, not the town. It thought nearly everyone would back auditing the Legislature. Real support was about two-thirds, in every town. We ran Flashpoint's own panels on 8 towns: uncalibrated, they missed by 15.7, with the same question-level misses."
 >
-> **(25–45s)** *[Type into "AI North Adams": 2-hour parking limit on Main Street]* "So here's a reporter on deadline. AI North Adams answers with a percentage, what divides residents, and quotes. Next to it is the label: rough guess. We don't hide that. Add a quick 300-reader Berkshire Pulse poll on the same question and the error drops from 13.8 to 6.6, and Flashpoint's from 15.7 to 6.8. North Adams becomes 'use with caution', and Lee and Lenox become 'reliable'."
+> **(25–45s)** *[Type into "AI North Adams": 2-hour parking limit on Main Street]* "So here's a reporter on deadline. AI North Adams answers with a percentage, what divides residents, and quotes. Next to it is the label: rough guess. We don't hide that. Add a quick 300-reader Berkshire Pulse poll on the same question and the error drops from 13.8 to 6.6, and Flashpoint's from 15.7 to 7.2. North Adams becomes 'use with caution', and Lee and Lenox become 'reliable'."
 >
 > **(45–60s)** "A small reader panel plus AI gives town-level answers the panel alone can't. Flashpoint gets the first public town-level accuracy proof, and the Eagle gets fast, honestly labeled numbers. The full Claude stand-in backtest cost four and a half dollars, and the 8-town Flashpoint run cost $5.81, paid per call."

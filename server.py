@@ -1,7 +1,12 @@
 """Prototype server: static frontend + JSON API.
 
   GET  /api/scorecard  -> results/scorecard.json (built by run_backtest.py)
+  GET  /api/flashpoint -> results/flashpoint_scorecard.json (built by flashpoint_score.py)
   POST /api/ask        -> {town, question, mode: "cold"|"pulse", poll_yes_pct?}
+
+Pulse mode runs the same method the backtest scored: a raw AI panel for EVERY town on the
+question, then shifts the chosen town by (real county poll - vote-weighted AI county average).
+That is ~32 small Claude calls per question (cached, so asking again is free).
 
 Run: python3 server.py [port]   (default 8000)
 """
@@ -23,12 +28,7 @@ GT = {}
 for r in csv.DictReader(open(ROOT / "data/ground_truth.csv")):
     GT.setdefault(r["town"], []).append({"text": QUESTIONS[r["question_id"]]["text"], "yes_pct": float(r["yes_pct"])})
 
-_total = sum(t["votes_cast_2024"] for t in TOWNS.values())
-_harris = sum(t["votes_cast_2024"] * t["harris_share_2024"] for t in TOWNS.values()) / _total
-COUNTY_BRIEF = (f"Place: Berkshire County, Massachusetts, all 32 towns together (Pittsfield, North Adams, "
-                f"Great Barrington, the hill towns, etc.).\nKnown facts: about {_total:,} ballots were cast "
-                f"county-wide in 2024; {_harris:.1f}% of two-party votes went to Harris.\n"
-                "Draw residents from each town in proportion to its population.")
+POOL = ThreadPoolExecutor(16)  # shared across requests so parallel asks can't multiply API load
 
 NOTES = {
     "reliable": "Track record: usually within {e} pts of real residents. OK to cite as an estimate.",
@@ -49,17 +49,26 @@ def ask(body):
     if mode == "pulse":
         try:
             poll = float(body.get("poll_yes_pct"))
-            assert 0 <= poll <= 100
-        except Exception:
+        except (TypeError, ValueError):
+            poll = None
+        if poll is None or not 0 <= poll <= 100:
             return 400, {"error": "Pulse mode needs the county-wide poll result (% yes, 0-100)."}
-        # Same as the backtest: raw AI town, shifted by (real county poll - AI county estimate).
-        with ThreadPoolExecutor(2) as ex:
-            f_town = ex.submit(engine.ask_town, town, question, None)
-            f_county = ex.submit(engine.ask_town, town, question, None, engine.PANEL_SIZE, COUNTY_BRIEF)
-            res, county = f_town.result(), f_county.result()
-        yes = min(100.0, max(0.0, res["yes_pct"] + poll - county["yes_pct"]))
+        # The backtested method: a raw AI panel for every town, then shift this town by
+        # (real county poll - vote-weighted AI county average). Quotes come from a separate panel.
+        q = [{"id": "live", "text": question}]
+        f_quotes = POOL.submit(engine.ask_town, town, question, None)
+        f_raw = {n: POOL.submit(engine.simulate_panel, t, q) for n, t in TOWNS.items()}
+        raw = {n: f.result()["preds"]["live"] for n, f in f_raw.items()}
+        raw = {n: v for n, v in raw.items() if v is not None}
+        if town["name"] not in raw or len(raw) < len(TOWNS) // 2:
+            return 502, {"error": "Too many town panels failed; try again."}
+        w = {n: TOWNS[n]["votes_cast_2024"] for n in raw}
+        county_ai = sum(w[n] * raw[n] for n in raw) / sum(w.values())
+        res = f_quotes.result()
+        yes = min(100.0, max(0.0, raw[town["name"]] + poll - county_ai))
         err, trust = town["mae_pulse_boost"], town["trust_pulse"]
-        extra = {"raw_town_ai": res["yes_pct"], "county_ai": county["yes_pct"], "poll_yes_pct": poll}
+        extra = {"raw_town_ai": raw[town["name"]], "county_ai": county_ai, "poll_yes_pct": poll,
+                 "towns_simulated": len(raw)}
     else:
         res = engine.ask_town(town, question, GT[town["name"]])
         yes = res["yes_pct"]

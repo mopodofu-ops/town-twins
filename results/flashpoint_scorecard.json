@@ -6,38 +6,38 @@
    "mae_flashpoint_raw": 17.1,
    "mae_claude_raw": 14.5,
    "mae_flashpoint_pulse": 6.0,
-   "mae_claude_pulse": 5.2
+   "mae_claude_pulse": 5.4
   },
   {
    "name": "North Adams",
    "votes_cast_2024": 5727,
    "mae_flashpoint_raw": 15.6,
    "mae_claude_raw": 13.0,
-   "mae_flashpoint_pulse": 4.2,
-   "mae_claude_pulse": 5.3
+   "mae_flashpoint_pulse": 4.9,
+   "mae_claude_pulse": 5.5
   },
   {
    "name": "Williamstown",
    "votes_cast_2024": 3642,
    "mae_flashpoint_raw": 14.1,
    "mae_claude_raw": 12.2,
-   "mae_flashpoint_pulse": 6.6,
-   "mae_claude_pulse": 6.7
+   "mae_flashpoint_pulse": 7.2,
+   "mae_claude_pulse": 6.5
   },
   {
    "name": "Lenox",
    "votes_cast_2024": 3297,
    "mae_flashpoint_raw": 14.0,
    "mae_claude_raw": 13.4,
-   "mae_flashpoint_pulse": 6.7,
-   "mae_claude_pulse": 5.7
+   "mae_flashpoint_pulse": 7.1,
+   "mae_claude_pulse": 5.1
   },
   {
    "name": "Lee",
    "votes_cast_2024": 3258,
    "mae_flashpoint_raw": 17.7,
    "mae_claude_raw": 12.3,
-   "mae_flashpoint_pulse": 5.2,
+   "mae_flashpoint_pulse": 5.9,
    "mae_claude_pulse": 5.0
   },
   {
@@ -46,30 +46,30 @@
    "mae_flashpoint_raw": 15.3,
    "mae_claude_raw": 11.7,
    "mae_flashpoint_pulse": 6.8,
-   "mae_claude_pulse": 10.0
+   "mae_claude_pulse": 9.8
   },
   {
    "name": "Otis",
    "votes_cast_2024": 1073,
    "mae_flashpoint_raw": 18.4,
    "mae_claude_raw": 12.5,
-   "mae_flashpoint_pulse": 8.0,
-   "mae_claude_pulse": 5.8
+   "mae_flashpoint_pulse": 9.2,
+   "mae_claude_pulse": 5.4
   },
   {
    "name": "Mount Washington",
    "votes_cast_2024": 125,
    "mae_flashpoint_raw": 13.4,
    "mae_claude_raw": 17.1,
-   "mae_flashpoint_pulse": 11.0,
-   "mae_claude_pulse": 10.8
+   "mae_flashpoint_pulse": 10.6,
+   "mae_claude_pulse": 10.7
   }
  ],
  "overall": {
   "flashpoint_raw": 15.7,
   "claude_raw": 13.3,
-  "flashpoint_pulse": 6.8,
-  "claude_pulse": 6.8
+  "flashpoint_pulse": 7.2,
+  "claude_pulse": 6.7
  },
  "detail": [
   {
@@ -79,8 +79,8 @@
    "real": 45.14,
    "flashpoint_raw": 28.703703703703702,
    "claude_raw": 66.3265306122449,
-   "flashpoint_pulse": 40.05681601354066,
-   "claude_pulse": 58.01384499493476
+   "flashpoint_pulse": 42.390149346874,
+   "claude_pulse": 60.347178328268086
   },
   {
    "town": "Pittsfield",
@@ -89,8 +89,8 @@
    "real": 31.16,
    "flashpoint_raw": 49.0,
    "claude_raw": 43.87755102040816,
-   "flashpoint_pulse": 44.16068185812196,
-   "claude_pulse": 39.46500641144514
+   "flashpoint_pulse": 42.82734852478862,
+   "claude_pulse": 38.131673078111795
   },
   {
    "town": "Pittsfield",
@@ -99,8 +99,8 @@
    "real": 78.66,
    "flashpoint_raw": 84.0,
    "claude_raw": 81.63265306122449,
-   "flashpoint_pulse": 77.52054474253319,
-   "claude_pulse": 76.75017634618287
+   "flashpoint_pulse": 77.8538780758665,
+   "claude_pulse": 77.08350967951621
   },
   {
    "town": "Pittsfield",
@@ -109,8 +109,8 @@
    "real": 58.41,
    "flashpoint_raw": 83.0,
    "claude_raw": 75.51020408163265,
-   "flashpoint_pulse": 66.06103693428126,
-   "claude_pulse": 63.653034995860665
+   "flashpoint_pulse": 66.72770360094792,
+   "claude_pulse": 64.31970166252732
   },
   {
    "town": "Pittsfield",
@@ -119,8 +119,8 @@
    "real": 27.24,
    "flashpoint_raw": 87.0,
    "claude_raw": 76.53061224489795,
-   "flashpoint_pulse": 20.6889082715511,
-   "claude_pulse": 23.99752490035118
+   "flashpoint_pulse": 22.35557493821777,
+   "claude_pulse": 25.664191567017852
   },
   {
    "town": "Pittsfield",
@@ -129,8 +129,8 @@
    "real": 76.28,
    "flashpoint_raw": 70.0,
    "claude_raw": 76.53061224489795,
-   "flashpoint_pulse": 73.36986806220978,
-   "claude_pulse": 75.20255411075757
+   "flashpoint_pulse": 74.03653472887646,
+   "claude_pulse": 75.86922077742426
   },
   {
    "town": "Pittsfield",
@@ -139,8 +139,8 @@
    "real": 73.92,
    "flashpoint_raw": 84.0,
    "claude_raw": 76.53061224489795,
-   "flashpoint_pulse": 77.75501978779714,
-   "claude_pulse": 73.1797633905336
+   "flashpoint_pulse": 81.08835312113045,
+   "claude_pulse": 76.51309672386691
   },
   {
    "town": "Pittsfield",
@@ -149,8 +149,8 @@
    "real": 69.29,
    "flashpoint_raw": 90.0,
    "claude_raw": 100.0,
-   "flashpoint_pulse": 71.79522124035861,
-   "claude_pulse": 78.12610093759398
+   "flashpoint_pulse": 74.12855457369193,
+   "claude_pulse": 80.45943427092729
   },
   {
    "town": "Pittsfield",
@@ -159,8 +159,8 @@
    "real": 44.75,
    "flashpoint_raw": 64.0,
    "claude_raw": 57.142857142857146,
-   "flashpoint_pulse": 50.47214109188946,
-   "claude_pulse": 44.052540360111685
+   "flashpoint_pulse": 51.13880775855612,
+   "claude_pulse": 44.719207026778356
   },
   {
    "town": "Pittsfield",
@@ -169,8 +169,8 @@
    "real": 69.54,
    "flashpoint_raw": 68.0,
    "claude_raw": 60.204081632653065,
-   "flashpoint_pulse": 69.25214408233276,
-   "claude_pulse": 68.02184457129181
+   "flashpoint_pulse": 71.25214408233276,
+   "claude_pulse": 70.02184457129181
   },
   {
    "town": "Pittsfield",
@@ -179,8 +179,8 @@
    "real": 79.68,
    "flashpoint_raw": 85.0,
    "claude_raw": 85.71428571428571,
-   "flashpoint_pulse": 70.18334781578324,
-   "claude_pulse": 75.38868306624333
+   "flashpoint_pulse": 71.85001448244992,
+   "claude_pulse": 77.05534973290999
   },
   {
    "town": "Pittsfield",
@@ -189,8 +189,8 @@
    "real": 47.84,
    "flashpoint_raw": 37.0,
    "claude_raw": 68.36734693877551,
-   "flashpoint_pulse": 35.43311745422562,
-   "claude_pulse": 57.28171332497178
+   "flashpoint_pulse": 36.766450787558966,
+   "claude_pulse": 58.615046658305126
   },
   {
    "town": "Pittsfield",
@@ -199,8 +199,8 @@
    "real": 62.25,
    "flashpoint_raw": 49.0,
    "claude_raw": 56.12244897959184,
-   "flashpoint_pulse": 51.02653903027473,
-   "claude_pulse": 54.33219292853728
+   "flashpoint_pulse": 55.35987236360806,
+   "claude_pulse": 58.66552626187061
   },
   {
    "town": "Pittsfield",
@@ -209,8 +209,8 @@
    "real": 70.76,
    "flashpoint_raw": 95.0,
    "claude_raw": 100.0,
-   "flashpoint_pulse": 65.75652330394098,
-   "claude_pulse": 64.0
+   "flashpoint_pulse": 63.42318997060764,
+   "claude_pulse": 61.66666666666666
   },
   {
    "town": "Pittsfield",
@@ -219,8 +219,8 @@
    "real": 68.5,
    "flashpoint_raw": 49.0,
    "claude_raw": 58.16326530612245,
-   "flashpoint_pulse": 58.8480185417379,
-   "claude_pulse": 55.03683014297705
+   "flashpoint_pulse": 57.18135187507124,
+   "claude_pulse": 53.37016347631038
   },
   {
    "town": "Pittsfield",
@@ -229,8 +229,8 @@
    "real": 64.44,
    "flashpoint_raw": 67.0,
    "claude_raw": 69.38775510204081,
-   "flashpoint_pulse": 61.631468876393384,
-   "claude_pulse": 64.55620962797667
+   "flashpoint_pulse": 62.29813554306007,
+   "claude_pulse": 65.22287629464333
   },
   {
    "town": "Pittsfield",
@@ -239,8 +239,8 @@
    "real": 43.07,
    "flashpoint_raw": 59.0,
    "claude_raw": 42.857142857142854,
-   "flashpoint_pulse": 47.52281310211947,
-   "claude_pulse": 46.64524667670536
+   "flashpoint_pulse": 46.18947976878613,
+   "claude_pulse": 45.311913343372034
   },
   {
    "town": "Pittsfield",
@@ -249,8 +249,8 @@
    "real": 37.45,
    "flashpoint_raw": 71.0,
    "claude_raw": 62.244897959183675,
-   "flashpoint_pulse": 41.28341310574169,
-   "claude_pulse": 40.44604767689901
+   "flashpoint_pulse": 44.61674643907503,
+   "claude_pulse": 43.779381010232356
   },
   {
    "town": "North Adams",
@@ -259,8 +259,8 @@
    "real": 50.58,
    "flashpoint_raw": 22.0,
    "claude_raw": 50.0,
-   "flashpoint_pulse": 36.72741267853162,
-   "claude_pulse": 35.22751621847155
+   "flashpoint_pulse": 38.72741267853162,
+   "claude_pulse": 37.22751621847155
   },
   {
    "town": "North Adams",
@@ -269,8 +269,8 @@
    "real": 32.79,
    "flashpoint_raw": 40.0,
    "claude_raw": 45.09803921568628,
-   "flashpoint_pulse": 30.864282586171896,
-   "claude_pulse": 40.36194564344789
+   "flashpoint_pulse": 28.864282586171896,
+   "claude_pulse": 38.36194564344789
   },
   {
    "town": "North Adams",
@@ -289,8 +289,8 @@
    "real": 61.91,
    "flashpoint_raw": 85.0,
    "claude_raw": 71.56862745098039,
-   "flashpoint_pulse": 63.374269376710956,
-   "claude_pulse": 55.03723176177914
+   "flashpoint_pulse": 61.374269376710956,
+   "claude_pulse": 53.03723176177914
   },
   {
    "town": "North Adams",
@@ -299,8 +299,8 @@
    "real": 28.12,
    "flashpoint_raw": 97.0,
    "claude_raw": 80.3921568627451,
-   "flashpoint_pulse": 34.58034041224235,
-   "claude_pulse": 29.229450040478397
+   "flashpoint_pulse": 35.91367374557568,
+   "claude_pulse": 30.562783373811726
   },
   {
    "town": "North Adams",
@@ -309,8 +309,8 @@
    "real": 75.95,
    "flashpoint_raw": 76.0,
    "claude_raw": 79.41176470588235,
-   "flashpoint_pulse": 81.657568895422,
-   "claude_pulse": 79.03399896369497
+   "flashpoint_pulse": 81.99090222875532,
+   "claude_pulse": 79.36733229702831
   },
   {
    "town": "North Adams",
@@ -319,8 +319,8 @@
    "real": 74.5,
    "flashpoint_raw": 77.0,
    "claude_raw": 76.47058823529412,
-   "flashpoint_pulse": 68.27050261957955,
-   "claude_pulse": 73.84930539456015
+   "flashpoint_pulse": 68.93716928624623,
+   "claude_pulse": 74.5159720612268
   },
   {
    "town": "North Adams",
@@ -329,8 +329,8 @@
    "real": 72.68,
    "flashpoint_raw": 96.0,
    "claude_raw": 97.05882352941177,
-   "flashpoint_pulse": 72.20293207859538,
-   "claude_pulse": 65.16608183987228
+   "flashpoint_pulse": 73.5362654119287,
+   "claude_pulse": 66.49941517320559
   },
   {
    "town": "North Adams",
@@ -339,8 +339,8 @@
    "real": 46.92,
    "flashpoint_raw": 61.0,
    "claude_raw": 51.96078431372549,
-   "flashpoint_pulse": 47.71168438575529,
-   "claude_pulse": 41.6527770947835
+   "flashpoint_pulse": 49.37835105242195,
+   "claude_pulse": 43.319443761450174
   },
   {
    "town": "North Adams",
@@ -349,8 +349,8 @@
    "real": 70.81,
    "flashpoint_raw": 73.0,
    "claude_raw": 72.54901960784314,
-   "flashpoint_pulse": 70.26014101671309,
-   "claude_pulse": 78.08479074080887
+   "flashpoint_pulse": 69.26014101671309,
+   "claude_pulse": 77.08479074080887
   },
   {
    "town": "North Adams",
@@ -359,8 +359,8 @@
    "real": 76.24,
    "flashpoint_raw": 89.0,
    "claude_raw": 87.25490196078431,
-   "flashpoint_pulse": 76.74203165417158,
-   "claude_pulse": 76.77998917573078
+   "flashpoint_pulse": 79.74203165417158,
+   "claude_pulse": 79.77998917573078
   },
   {
    "town": "North Adams",
@@ -369,8 +369,8 @@
    "real": 45.82,
    "flashpoint_raw": 47.0,
    "claude_raw": 63.72549019607843,
-   "flashpoint_pulse": 55.2621357789494,
-   "claude_pulse": 50.385166977162584
+   "flashpoint_pulse": 58.92880244561606,
+   "claude_pulse": 54.05183364382924
   },
   {
    "town": "North Adams",
@@ -389,8 +389,8 @@
    "real": 70.12,
    "flashpoint_raw": 93.0,
    "claude_raw": 100.0,
-   "flashpoint_pulse": 67.95110470386508,
-   "claude_pulse": 69.33333333333331
+   "flashpoint_pulse": 67.61777137053177,
+   "claude_pulse": 69.0
   },
   {
    "town": "North Adams",
@@ -399,8 +399,8 @@
    "real": 67.65,
    "flashpoint_raw": 52.0,
    "claude_raw": 60.78431372549019,
-   "flashpoint_pulse": 69.63920763752839,
-   "claude_pulse": 67.11625211704235
+   "flashpoint_pulse": 70.30587430419504,
+   "claude_pulse": 67.78291878370904
   },
   {
    "town": "North Adams",
@@ -409,8 +409,8 @@
    "real": 64.51,
    "flashpoint_raw": 72.0,
    "claude_raw": 74.50980392156863,
-   "flashpoint_pulse": 67.04096219040832,
-   "claude_pulse": 68.78431709536832
+   "flashpoint_pulse": 67.70762885707501,
+   "claude_pulse": 69.45098376203498
   },
   {
    "town": "North Adams",
@@ -429,8 +429,8 @@
    "real": 44.86,
    "flashpoint_raw": 79.0,
    "claude_raw": 69.6078431372549,
-   "flashpoint_pulse": 45.72458862247295,
-   "claude_pulse": 44.52464589032605
+   "flashpoint_pulse": 44.05792195580629,
+   "claude_pulse": 42.85797922365938
   },
   {
    "town": "Williamstown",
@@ -439,8 +439,8 @@
    "real": 24.71,
    "flashpoint_raw": 16.0,
    "claude_raw": 31.0,
-   "flashpoint_pulse": 33.60624948750553,
-   "claude_pulse": 17.818592053741263
+   "flashpoint_pulse": 35.60624948750553,
+   "claude_pulse": 19.818592053741263
   },
   {
    "town": "Williamstown",
@@ -449,8 +449,8 @@
    "real": 38.07,
    "flashpoint_raw": 34.0,
    "claude_raw": 41.0,
-   "flashpoint_pulse": 16.742649042352312,
-   "claude_pulse": 27.72689842654684
+   "flashpoint_pulse": 15.40931570901897,
+   "claude_pulse": 26.393565093213496
   },
   {
    "town": "Williamstown",
@@ -459,8 +459,8 @@
    "real": 84.26,
    "flashpoint_raw": 87.0,
    "claude_raw": 91.0,
-   "flashpoint_pulse": 79.54684384050344,
-   "claude_pulse": 86.19156987871057
+   "flashpoint_pulse": 78.88017717383681,
+   "claude_pulse": 85.52490321204394
   },
   {
    "town": "Williamstown",
@@ -469,8 +469,8 @@
    "real": 60.9,
    "flashpoint_raw": 84.0,
    "claude_raw": 84.0,
-   "flashpoint_pulse": 55.677084260825694,
-   "claude_pulse": 62.71887805963807
+   "flashpoint_pulse": 56.01041759415904,
+   "claude_pulse": 63.052211392971415
   },
   {
    "town": "Williamstown",
@@ -479,8 +479,8 @@
    "real": 27.92,
    "flashpoint_raw": 92.0,
    "claude_raw": 85.0,
-   "flashpoint_pulse": 28.661660611962105,
-   "claude_pulse": 34.23137284575641
+   "flashpoint_pulse": 30.328327278628777,
+   "claude_pulse": 35.89803951242308
   },
   {
    "town": "Williamstown",
@@ -489,8 +489,8 @@
    "real": 85.84,
    "flashpoint_raw": 78.0,
    "claude_raw": 81.0,
-   "flashpoint_pulse": 81.71441344778256,
-   "claude_pulse": 78.72394851564172
+   "flashpoint_pulse": 82.04774678111588,
+   "claude_pulse": 79.05728184897504
   },
   {
    "town": "Williamstown",
@@ -499,8 +499,8 @@
    "real": 86.76,
    "flashpoint_raw": 92.0,
    "claude_raw": 88.0,
-   "flashpoint_pulse": 85.63824513726381,
-   "claude_pulse": 87.1382604978279
+   "flashpoint_pulse": 84.30491180393044,
+   "claude_pulse": 85.80492716449453
   },
   {
    "town": "Williamstown",
@@ -509,8 +509,8 @@
    "real": 76.32,
    "flashpoint_raw": 93.0,
    "claude_raw": 99.0,
-   "flashpoint_pulse": 70.31401112548654,
-   "claude_pulse": 69.14031307811445
+   "flashpoint_pulse": 69.98067779215317,
+   "claude_pulse": 68.80697974478107
   },
   {
    "town": "Williamstown",
@@ -519,8 +519,8 @@
    "real": 64.7,
    "flashpoint_raw": 72.0,
    "claude_raw": 70.0,
-   "flashpoint_pulse": 59.270045356703555,
-   "claude_pulse": 61.330881545422585
+   "flashpoint_pulse": 58.93671202337024,
+   "claude_pulse": 60.99754821208927
   },
   {
    "town": "Williamstown",
@@ -529,8 +529,8 @@
    "real": 75.76,
    "flashpoint_raw": 66.0,
    "claude_raw": 64.0,
-   "flashpoint_pulse": 56.28223333193294,
-   "claude_pulse": 62.10236125706847
+   "flashpoint_pulse": 56.9488999985996,
+   "claude_pulse": 62.76902792373513
   },
   {
    "town": "Williamstown",
@@ -549,8 +549,8 @@
    "real": 55.1,
    "flashpoint_raw": 54.0,
    "claude_raw": 55.0,
-   "flashpoint_pulse": 56.15624379591026,
-   "claude_pulse": 33.95820407632124
+   "flashpoint_pulse": 58.82291046257694,
+   "claude_pulse": 36.62487074298792
   },
   {
    "town": "Williamstown",
@@ -559,8 +559,8 @@
    "real": 78.68,
    "flashpoint_raw": 70.0,
    "claude_raw": 77.0,
-   "flashpoint_pulse": 75.48084130446944,
-   "claude_pulse": 77.12575416137256
+   "flashpoint_pulse": 76.81417463780275,
+   "claude_pulse": 78.45908749470587
   },
   {
    "town": "Williamstown",
@@ -579,8 +579,8 @@
    "real": 58.56,
    "flashpoint_raw": 61.0,
    "claude_raw": 66.0,
-   "flashpoint_pulse": 78.77291093283364,
-   "claude_pulse": 72.22812490927154
+   "flashpoint_pulse": 79.10624426616695,
+   "claude_pulse": 72.56145824260486
   },
   {
    "town": "Williamstown",
@@ -589,8 +589,8 @@
    "real": 67.77,
    "flashpoint_raw": 78.0,
    "claude_raw": 71.0,
-   "flashpoint_pulse": 67.08173737743977,
-   "claude_pulse": 58.228077388137834
+   "flashpoint_pulse": 70.08173737743977,
+   "claude_pulse": 61.228077388137834
   },
   {
    "town": "Williamstown",
@@ -599,8 +599,8 @@
    "real": 42.68,
    "flashpoint_raw": 65.0,
    "claude_raw": 48.0,
-   "flashpoint_pulse": 47.623615576991796,
-   "claude_pulse": 46.22627428963727
+   "flashpoint_pulse": 48.623615576991796,
+   "claude_pulse": 47.22627428963727
   },
   {
    "town": "Williamstown",
@@ -619,8 +619,8 @@
    "real": 27.2,
    "flashpoint_raw": 21.0,
    "claude_raw": 30.0,
-   "flashpoint_pulse": 40.19872997038037,
-   "claude_pulse": 18.129424555681233
+   "flashpoint_pulse": 41.86539663704703,
+   "claude_pulse": 19.79609122234789
   },
   {
    "town": "Lenox",
@@ -639,8 +639,8 @@
    "real": 82.77,
    "flashpoint_raw": 84.0,
    "claude_raw": 88.0,
-   "flashpoint_pulse": 81.91344361258248,
-   "claude_pulse": 88.45395561829028
+   "flashpoint_pulse": 81.58011027924917,
+   "claude_pulse": 88.12062228495697
   },
   {
    "town": "Lenox",
@@ -649,8 +649,8 @@
    "real": 53.28,
    "flashpoint_raw": 85.0,
    "claude_raw": 80.0,
-   "flashpoint_pulse": 64.0558103305584,
-   "claude_pulse": 65.54724186154674
+   "flashpoint_pulse": 63.0558103305584,
+   "claude_pulse": 64.54724186154674
   },
   {
    "town": "Lenox",
@@ -659,8 +659,8 @@
    "real": 25.8,
    "flashpoint_raw": 91.0,
    "claude_raw": 75.0,
-   "flashpoint_pulse": 28.187944828940275,
-   "claude_pulse": 23.807584291263268
+   "flashpoint_pulse": 29.85461149560693,
+   "claude_pulse": 25.474250957929925
   },
   {
    "town": "Lenox",
@@ -669,8 +669,8 @@
    "real": 82.17,
    "flashpoint_raw": 81.0,
    "claude_raw": 78.0,
-   "flashpoint_pulse": 86.8661028628704,
-   "claude_pulse": 77.35980055619318
+   "flashpoint_pulse": 87.53276952953703,
+   "claude_pulse": 78.02646722285981
   },
   {
    "town": "Lenox",
@@ -679,8 +679,8 @@
    "real": 80.84,
    "flashpoint_raw": 87.0,
    "claude_raw": 89.0,
-   "flashpoint_pulse": 76.66369047619045,
-   "claude_pulse": 84.70686648992732
+   "flashpoint_pulse": 75.33035714285714,
+   "claude_pulse": 83.37353315659401
   },
   {
    "town": "Lenox",
@@ -689,8 +689,8 @@
    "real": 74.27,
    "flashpoint_raw": 95.0,
    "claude_raw": 100.0,
-   "flashpoint_pulse": 67.82008405506944,
-   "claude_pulse": 65.56862522591379
+   "flashpoint_pulse": 66.82008405506944,
+   "claude_pulse": 64.56862522591379
   },
   {
    "town": "Lenox",
@@ -699,8 +699,8 @@
    "real": 49.49,
    "flashpoint_raw": 52.0,
    "claude_raw": 68.0,
-   "flashpoint_pulse": 27.017626333133904,
-   "claude_pulse": 48.66976131459451
+   "flashpoint_pulse": 29.017626333133904,
+   "claude_pulse": 50.66976131459451
   },
   {
    "town": "Lenox",
@@ -709,8 +709,8 @@
    "real": 69.41,
    "flashpoint_raw": 78.0,
    "claude_raw": 62.0,
-   "flashpoint_pulse": 74.21118594113679,
-   "claude_pulse": 64.53414197972707
+   "flashpoint_pulse": 75.21118594113679,
+   "claude_pulse": 65.53414197972707
   },
   {
    "town": "Lenox",
@@ -719,8 +719,8 @@
    "real": 83.09,
    "flashpoint_raw": 94.0,
    "claude_raw": 85.0,
-   "flashpoint_pulse": 82.83252951937469,
-   "claude_pulse": 74.89301972244078
+   "flashpoint_pulse": 84.165862852708,
+   "claude_pulse": 76.2263530557741
   },
   {
    "town": "Lenox",
@@ -729,8 +729,8 @@
    "real": 49.49,
    "flashpoint_raw": 49.0,
    "claude_raw": 58.0,
-   "flashpoint_pulse": 51.48118922700244,
-   "claude_pulse": 38.371467436922295
+   "flashpoint_pulse": 54.48118922700244,
+   "claude_pulse": 41.371467436922295
   },
   {
    "town": "Lenox",
@@ -739,8 +739,8 @@
    "real": 71.84,
    "flashpoint_raw": 65.0,
    "claude_raw": 75.0,
-   "flashpoint_pulse": 70.70280892700089,
-   "claude_pulse": 75.61829964505591
+   "flashpoint_pulse": 72.36947559366754,
+   "claude_pulse": 77.28496631172257
   },
   {
    "town": "Lenox",
@@ -749,8 +749,8 @@
    "real": 68.55,
    "flashpoint_raw": 97.0,
    "claude_raw": 100.0,
-   "flashpoint_pulse": 76.07586396385395,
-   "claude_pulse": 73.0
+   "flashpoint_pulse": 75.74253063052063,
+   "claude_pulse": 72.66666666666669
   },
   {
    "town": "Lenox",
@@ -759,8 +759,8 @@
    "real": 59.87,
    "flashpoint_raw": 56.0,
    "claude_raw": 56.0,
-   "flashpoint_pulse": 68.20280064942595,
-   "claude_pulse": 56.267406301497765
+   "flashpoint_pulse": 69.86946731609261,
+   "claude_pulse": 57.93407296816442
   },
   {
    "town": "Lenox",
@@ -769,8 +769,8 @@
    "real": 63.64,
    "flashpoint_raw": 60.0,
    "claude_raw": 67.0,
-   "flashpoint_pulse": 51.99025494041334,
-   "claude_pulse": 58.51009279258544
+   "flashpoint_pulse": 53.656921607079994,
+   "claude_pulse": 60.1767594592521
   },
   {
    "town": "Lenox",
@@ -779,8 +779,8 @@
    "real": 37.13,
    "flashpoint_raw": 47.0,
    "claude_raw": 42.0,
-   "flashpoint_pulse": 27.558191558250428,
-   "claude_pulse": 39.261084972047335
+   "flashpoint_pulse": 28.224858224917085,
+   "claude_pulse": 39.92775163871399
   },
   {
    "town": "Lenox",
@@ -789,8 +789,8 @@
    "real": 41.97,
    "flashpoint_raw": 65.0,
    "claude_raw": 69.0,
-   "flashpoint_pulse": 32.5850063804709,
-   "claude_pulse": 46.064946250863656
+   "flashpoint_pulse": 33.5850063804709,
+   "claude_pulse": 47.064946250863656
   },
   {
    "town": "Lee",
@@ -799,8 +799,8 @@
    "real": 38.71,
    "flashpoint_raw": 18.0,
    "claude_raw": 39.0,
-   "flashpoint_pulse": 33.60084930756547,
-   "claude_pulse": 24.597738632163193
+   "flashpoint_pulse": 35.93418264089881,
+   "claude_pulse": 26.931071965496535
   },
   {
    "town": "Lee",
@@ -809,8 +809,8 @@
    "real": 28.33,
    "flashpoint_raw": 50.0,
    "claude_raw": 46.0,
-   "flashpoint_pulse": 34.35888570387226,
-   "claude_pulse": 33.21211754301887
+   "flashpoint_pulse": 35.02555237053892,
+   "claude_pulse": 33.87878420968553
   },
   {
    "town": "Lee",
@@ -819,8 +819,8 @@
    "real": 80.11,
    "flashpoint_raw": 92.0,
    "claude_raw": 76.0,
-   "flashpoint_pulse": 85.2892914224827,
-   "claude_pulse": 70.0576428760103
+   "flashpoint_pulse": 86.2892914224827,
+   "claude_pulse": 71.0576428760103
   },
   {
    "town": "Lee",
@@ -829,8 +829,8 @@
    "real": 55.26,
    "flashpoint_raw": 67.0,
    "claude_raw": 68.0,
-   "flashpoint_pulse": 36.46704270906399,
-   "claude_pulse": 44.489580658075724
+   "flashpoint_pulse": 36.8003760423973,
+   "claude_pulse": 44.82291399140904
   },
   {
    "town": "Lee",
@@ -839,8 +839,8 @@
    "real": 24.84,
    "flashpoint_raw": 90.0,
    "claude_raw": 78.0,
-   "flashpoint_pulse": 30.423999414112558,
-   "claude_pulse": 30.423702308928995
+   "flashpoint_pulse": 31.757332747445886,
+   "claude_pulse": 31.757035642262323
   },
   {
    "town": "Lee",
@@ -849,8 +849,8 @@
    "real": 75.47,
    "flashpoint_raw": 65.0,
    "claude_raw": 78.0,
-   "flashpoint_pulse": 69.36732554657085,
-   "claude_pulse": 77.35702407647697
+   "flashpoint_pulse": 67.36732554657085,
+   "claude_pulse": 75.35702407647697
   },
   {
    "town": "Lee",
@@ -859,8 +859,8 @@
    "real": 72.69,
    "flashpoint_raw": 81.0,
    "claude_raw": 77.0,
-   "flashpoint_pulse": 74.10481568974849,
-   "claude_pulse": 75.57172130626944
+   "flashpoint_pulse": 73.43814902308186,
+   "claude_pulse": 74.90505463960281
   },
   {
    "town": "Lee",
@@ -869,8 +869,8 @@
    "real": 74.4,
    "flashpoint_raw": 96.0,
    "claude_raw": 100.0,
-   "flashpoint_pulse": 78.59512203729872,
-   "claude_pulse": 75.23801499163562
+   "flashpoint_pulse": 77.92845537063204,
+   "claude_pulse": 74.57134832496894
   },
   {
    "town": "Lee",
@@ -879,8 +879,8 @@
    "real": 44.16,
    "flashpoint_raw": 59.0,
    "claude_raw": 57.0,
-   "flashpoint_pulse": 41.96197809327531,
-   "claude_pulse": 44.00818503494825
+   "flashpoint_pulse": 43.628644759942,
+   "claude_pulse": 45.674851701614934
   },
   {
    "town": "Lee",
@@ -889,8 +889,8 @@
    "real": 66.87,
    "flashpoint_raw": 70.0,
    "claude_raw": 62.0,
-   "flashpoint_pulse": 69.07419903445248,
-   "claude_pulse": 68.2013593785111
+   "flashpoint_pulse": 70.74086570111916,
+   "claude_pulse": 69.86802604517779
   },
   {
    "town": "Lee",
@@ -899,8 +899,8 @@
    "real": 77.16,
    "flashpoint_raw": 90.0,
    "claude_raw": 86.0,
-   "flashpoint_pulse": 77.42614530693398,
-   "claude_pulse": 74.99237471477697
+   "flashpoint_pulse": 81.09281197360066,
+   "claude_pulse": 78.65904138144366
   },
   {
    "town": "Lee",
@@ -909,8 +909,8 @@
    "real": 44.5,
    "flashpoint_raw": 41.0,
    "claude_raw": 48.0,
-   "flashpoint_pulse": 44.6930705498368,
-   "claude_pulse": 29.43233234376686
+   "flashpoint_pulse": 46.02640388317014,
+   "claude_pulse": 30.765665677100202
   },
   {
    "town": "Lee",
@@ -919,8 +919,8 @@
    "real": 61.0,
    "flashpoint_raw": 60.0,
    "claude_raw": 63.0,
-   "flashpoint_pulse": 65.84945000820883,
-   "claude_pulse": 63.07946736402654
+   "flashpoint_pulse": 68.51611667487549,
+   "claude_pulse": 65.7461340306932
   },
   {
    "town": "Lee",
@@ -929,8 +929,8 @@
    "real": 69.78,
    "flashpoint_raw": 91.0,
    "claude_raw": 100.0,
-   "flashpoint_pulse": 62.19696553408434,
-   "claude_pulse": 65.66666666666669
+   "flashpoint_pulse": 62.86363220075097,
+   "claude_pulse": 66.33333333333331
   },
   {
    "town": "Lee",
@@ -949,8 +949,8 @@
    "real": 58.02,
    "flashpoint_raw": 71.0,
    "claude_raw": 68.0,
-   "flashpoint_pulse": 62.983500738997975,
-   "claude_pulse": 58.60079104787634
+   "flashpoint_pulse": 66.65016740566463,
+   "claude_pulse": 62.267457714543
   },
   {
    "town": "Lee",
@@ -959,8 +959,8 @@
    "real": 37.68,
    "flashpoint_raw": 53.0,
    "claude_raw": 33.0,
-   "flashpoint_pulse": 40.42876229210261,
-   "claude_pulse": 35.7703113428331
+   "flashpoint_pulse": 40.762095625435926,
+   "claude_pulse": 36.10364467616641
   },
   {
    "town": "Lee",
@@ -969,8 +969,8 @@
    "real": 33.63,
    "flashpoint_raw": 69.0,
    "claude_raw": 55.0,
-   "flashpoint_pulse": 38.27456086451902,
-   "claude_pulse": 32.12522249148948
+   "flashpoint_pulse": 39.27456086451902,
+   "claude_pulse": 33.12522249148948
   },
   {
    "town": "Becket",
@@ -979,8 +979,8 @@
    "real": 37.92,
    "flashpoint_raw": 19.0,
    "claude_raw": 37.0,
-   "flashpoint_pulse": 35.35565577746016,
-   "claude_pulse": 23.770698475241296
+   "flashpoint_pulse": 35.02232244412682,
+   "claude_pulse": 23.437365141907954
   },
   {
    "town": "Becket",
@@ -989,8 +989,8 @@
    "real": 36.66,
    "flashpoint_raw": 48.0,
    "claude_raw": 37.0,
-   "flashpoint_pulse": 34.430026226215055,
-   "claude_pulse": 26.151847335664357
+   "flashpoint_pulse": 32.763359559548384,
+   "claude_pulse": 24.485180668997685
   },
   {
    "town": "Becket",
@@ -999,8 +999,8 @@
    "real": 77.46,
    "flashpoint_raw": 79.0,
    "claude_raw": 76.0,
-   "flashpoint_pulse": 71.8329000698812,
-   "claude_pulse": 70.8140187899059
+   "flashpoint_pulse": 72.49956673654789,
+   "claude_pulse": 71.48068545657259
   },
   {
    "town": "Becket",
@@ -1009,8 +1009,8 @@
    "real": 67.12,
    "flashpoint_raw": 68.0,
    "claude_raw": 73.0,
-   "flashpoint_pulse": 43.369978644279996,
-   "claude_pulse": 55.06386902491032
+   "flashpoint_pulse": 42.03664531094665,
+   "claude_pulse": 53.730535691576975
   },
   {
    "town": "Becket",
@@ -1019,8 +1019,8 @@
    "real": 31.16,
    "flashpoint_raw": 90.0,
    "claude_raw": 69.0,
-   "flashpoint_pulse": 24.733133070920516,
-   "claude_pulse": 15.489534091379795
+   "flashpoint_pulse": 26.399799737587188,
+   "claude_pulse": 17.156200758046467
   },
   {
    "town": "Becket",
@@ -1029,8 +1029,8 @@
    "real": 72.26,
    "flashpoint_raw": 67.0,
    "claude_raw": 81.0,
-   "flashpoint_pulse": 71.51545592330194,
-   "claude_pulse": 80.06527183147765
+   "flashpoint_pulse": 73.51545592330194,
+   "claude_pulse": 82.06527183147765
   },
   {
    "town": "Becket",
@@ -1039,8 +1039,8 @@
    "real": 71.32,
    "flashpoint_raw": 85.0,
    "claude_raw": 72.0,
-   "flashpoint_pulse": 77.73595329928074,
-   "claude_pulse": 69.87262958972813
+   "flashpoint_pulse": 79.73595329928074,
+   "claude_pulse": 71.87262958972813
   },
   {
    "town": "Becket",
@@ -1049,8 +1049,8 @@
    "real": 79.06,
    "flashpoint_raw": 96.0,
    "claude_raw": 100.0,
-   "flashpoint_pulse": 77.69465008598007,
-   "claude_pulse": 74.53734405480377
+   "flashpoint_pulse": 78.36131675264676,
+   "claude_pulse": 75.20401072147045
   },
   {
    "town": "Becket",
@@ -1059,8 +1059,8 @@
    "real": 42.88,
    "flashpoint_raw": 62.0,
    "claude_raw": 63.0,
-   "flashpoint_pulse": 44.93828489415143,
-   "claude_pulse": 49.94994489722692
+   "flashpoint_pulse": 45.60495156081809,
+   "claude_pulse": 50.61661156389358
   },
   {
    "town": "Becket",
@@ -1069,8 +1069,8 @@
    "real": 59.25,
    "flashpoint_raw": 68.0,
    "claude_raw": 51.0,
-   "flashpoint_pulse": 65.96977083091524,
-   "claude_pulse": 55.87813563154979
+   "flashpoint_pulse": 65.63643749758192,
+   "claude_pulse": 55.54480229821646
   },
   {
    "town": "Becket",
@@ -1079,8 +1079,8 @@
    "real": 73.83,
    "flashpoint_raw": 90.0,
    "claude_raw": 80.0,
-   "flashpoint_pulse": 82.61479634895284,
-   "claude_pulse": 74.14667460097425
+   "flashpoint_pulse": 82.94812968228621,
+   "claude_pulse": 74.48000793430762
   },
   {
    "town": "Becket",
@@ -1089,8 +1089,8 @@
    "real": 45.0,
    "flashpoint_raw": 46.0,
    "claude_raw": 51.0,
-   "flashpoint_pulse": 50.23421580582983,
-   "claude_pulse": 33.82797208415643
+   "flashpoint_pulse": 51.900882472496484,
+   "claude_pulse": 35.494638750823086
   },
   {
    "town": "Becket",
@@ -1109,8 +1109,8 @@
    "real": 54.1,
    "flashpoint_raw": 96.0,
    "claude_raw": 100.0,
-   "flashpoint_pulse": 72.87902433385354,
-   "claude_pulse": 71.0
+   "flashpoint_pulse": 73.54569100052022,
+   "claude_pulse": 71.66666666666669
   },
   {
    "town": "Becket",
@@ -1119,8 +1119,8 @@
    "real": 61.77,
    "flashpoint_raw": 41.0,
    "claude_raw": 82.0,
-   "flashpoint_pulse": 56.05161125132595,
-   "claude_pulse": 87.08182572930414
+   "flashpoint_pulse": 56.38494458465928,
+   "claude_pulse": 87.41515906263746
   },
   {
    "town": "Becket",
@@ -1129,8 +1129,8 @@
    "real": 59.71,
    "flashpoint_raw": 62.0,
    "claude_raw": 61.0,
-   "flashpoint_pulse": 49.86088473306455,
-   "claude_pulse": 47.772869680885435
+   "flashpoint_pulse": 52.86088473306455,
+   "claude_pulse": 50.772869680885435
   },
   {
    "town": "Becket",
@@ -1139,8 +1139,8 @@
    "real": 48.26,
    "flashpoint_raw": 57.0,
    "claude_raw": 35.0,
-   "flashpoint_pulse": 44.10416492392344,
-   "claude_pulse": 37.630810794049644
+   "flashpoint_pulse": 44.437498257256784,
+   "claude_pulse": 37.96414412738299
   },
   {
    "town": "Becket",
@@ -1149,8 +1149,8 @@
    "real": 42.02,
    "flashpoint_raw": 68.0,
    "claude_raw": 52.0,
-   "flashpoint_pulse": 35.42477761783485,
-   "claude_pulse": 27.54165455352775
+   "flashpoint_pulse": 37.42477761783485,
+   "claude_pulse": 29.54165455352775
   },
   {
    "town": "Otis",
@@ -1159,8 +1159,8 @@
    "real": 36.15,
    "flashpoint_raw": 20.0,
    "claude_raw": 43.0,
-   "flashpoint_pulse": 37.06453562504279,
-   "claude_pulse": 30.638750440102093
+   "flashpoint_pulse": 41.39786895837612,
+   "claude_pulse": 34.972083773435436
   },
   {
    "town": "Otis",
@@ -1169,8 +1169,8 @@
    "real": 37.57,
    "flashpoint_raw": 53.0,
    "claude_raw": 54.0,
-   "flashpoint_pulse": 40.87962190714485,
-   "claude_pulse": 44.92214379218466
+   "flashpoint_pulse": 40.54628857381151,
+   "claude_pulse": 44.58881045885132
   },
   {
    "town": "Otis",
@@ -1179,8 +1179,8 @@
    "real": 69.57,
    "flashpoint_raw": 85.0,
    "claude_raw": 68.0,
-   "flashpoint_pulse": 79.66844899929451,
-   "claude_pulse": 64.31258184459037
+   "flashpoint_pulse": 81.00178233262783,
+   "claude_pulse": 65.64591517792368
   },
   {
    "town": "Otis",
@@ -1189,8 +1189,8 @@
    "real": 58.86,
    "flashpoint_raw": 72.0,
    "claude_raw": 67.0,
-   "flashpoint_pulse": 46.85371959942775,
-   "claude_pulse": 48.25845049145441
+   "flashpoint_pulse": 46.18705293276109,
+   "claude_pulse": 47.591783824787754
   },
   {
    "town": "Otis",
@@ -1199,8 +1199,8 @@
    "real": 27.83,
    "flashpoint_raw": 88.0,
    "claude_raw": 70.0,
-   "flashpoint_pulse": 23.351023920151434,
-   "claude_pulse": 17.208256284788916
+   "flashpoint_pulse": 24.684357253484762,
+   "claude_pulse": 18.541589618122245
   },
   {
    "town": "Otis",
@@ -1209,8 +1209,8 @@
    "real": 71.23,
    "flashpoint_raw": 52.0,
    "claude_raw": 60.0,
-   "flashpoint_pulse": 52.157619650307026,
-   "claude_pulse": 54.53741247588896
+   "flashpoint_pulse": 51.157619650307026,
+   "claude_pulse": 53.53741247588896
   },
   {
    "town": "Otis",
@@ -1219,8 +1219,8 @@
    "real": 65.96,
    "flashpoint_raw": 86.0,
    "claude_raw": 71.0,
-   "flashpoint_pulse": 72.42445353297285,
-   "claude_pulse": 62.53194718896846
+   "flashpoint_pulse": 74.09112019963953,
+   "claude_pulse": 64.19861385563514
   },
   {
    "town": "Otis",
@@ -1229,8 +1229,8 @@
    "real": 69.42,
    "flashpoint_raw": 95.91836734693878,
    "claude_raw": 100.0,
-   "flashpoint_pulse": 72.92821680241603,
-   "claude_pulse": 69.86833948826165
+   "flashpoint_pulse": 74.26155013574937,
+   "claude_pulse": 71.20167282159503
   },
   {
    "town": "Otis",
@@ -1239,8 +1239,8 @@
    "real": 38.12,
    "flashpoint_raw": 48.0,
    "claude_raw": 51.0,
-   "flashpoint_pulse": 30.24589020890879,
-   "claude_pulse": 37.291702263785176
+   "flashpoint_pulse": 28.24589020890879,
+   "claude_pulse": 35.291702263785176
   },
   {
    "town": "Otis",
@@ -1249,8 +1249,8 @@
    "real": 53.47,
    "flashpoint_raw": 59.0,
    "claude_raw": 51.0,
-   "flashpoint_pulse": 53.383198146002314,
-   "claude_pulse": 52.56382792591737
+   "flashpoint_pulse": 56.71653147933564,
+   "claude_pulse": 55.8971612592507
   },
   {
    "town": "Otis",
@@ -1259,8 +1259,8 @@
    "real": 68.18,
    "flashpoint_raw": 88.0,
    "claude_raw": 69.0,
-   "flashpoint_pulse": 79.55463078199541,
-   "claude_pulse": 61.84418081171485
+   "flashpoint_pulse": 82.55463078199541,
+   "claude_pulse": 64.84418081171485
   },
   {
    "town": "Otis",
@@ -1269,8 +1269,8 @@
    "real": 39.78,
    "flashpoint_raw": 40.0,
    "claude_raw": 58.0,
-   "flashpoint_pulse": 44.057587304081395,
-   "claude_pulse": 41.04426595244296
+   "flashpoint_pulse": 46.057587304081395,
+   "claude_pulse": 43.04426595244296
   },
   {
    "town": "Otis",
@@ -1279,8 +1279,8 @@
    "real": 48.17,
    "flashpoint_raw": 61.0,
    "claude_raw": 50.0,
-   "flashpoint_pulse": 70.25042731747439,
-   "claude_pulse": 53.25062560012631
+   "flashpoint_pulse": 72.58376065080773,
+   "claude_pulse": 55.58395893345964
   },
   {
    "town": "Otis",
@@ -1289,8 +1289,8 @@
    "real": 65.7,
    "flashpoint_raw": 94.0,
    "claude_raw": 100.0,
-   "flashpoint_pulse": 72.14775505508095,
-   "claude_pulse": 72.33333333333331
+   "flashpoint_pulse": 72.48108838841432,
+   "claude_pulse": 72.66666666666669
   },
   {
    "town": "Otis",
@@ -1299,8 +1299,8 @@
    "real": 62.8,
    "flashpoint_raw": 44.0,
    "claude_raw": 60.0,
-   "flashpoint_pulse": 60.84185745769812,
-   "claude_pulse": 66.04344147363334
+   "flashpoint_pulse": 60.50852412436479,
+   "claude_pulse": 65.71010814030001
   },
   {
    "town": "Otis",
@@ -1309,8 +1309,8 @@
    "real": 52.22,
    "flashpoint_raw": 64.0,
    "claude_raw": 53.0,
-   "flashpoint_pulse": 55.28637496564599,
-   "claude_pulse": 42.93542468020671
+   "flashpoint_pulse": 57.61970829897933,
+   "claude_pulse": 45.26875801354005
   },
   {
    "town": "Otis",
@@ -1319,8 +1319,8 @@
    "real": 40.76,
    "flashpoint_raw": 34.0,
    "claude_raw": 34.0,
-   "flashpoint_pulse": 17.12666259688848,
-   "claude_pulse": 33.298872509767556
+   "flashpoint_pulse": 19.12666259688848,
+   "claude_pulse": 35.298872509767556
   },
   {
    "town": "Otis",
@@ -1329,8 +1329,8 @@
    "real": 35.63,
    "flashpoint_raw": 66.0,
    "claude_raw": 57.0,
-   "flashpoint_pulse": 39.39013774104683,
-   "claude_pulse": 38.738459019971614
+   "flashpoint_pulse": 38.39013774104683,
+   "claude_pulse": 37.738459019971614
   },
   {
    "town": "Mount Washington",
@@ -1339,8 +1339,8 @@
    "real": 19.23,
    "flashpoint_raw": 28.0,
    "claude_raw": 15.0,
-   "flashpoint_pulse": 44.185376799393524,
-   "claude_pulse": 1.7896291390015264
+   "flashpoint_pulse": 42.85204346606021,
+   "claude_pulse": 0.45629580566819783
   },
   {
    "town": "Mount Washington",
@@ -1349,8 +1349,8 @@
    "real": 50.0,
    "flashpoint_raw": 53.0,
    "claude_raw": 28.0,
-   "flashpoint_pulse": 38.408567618321854,
-   "claude_pulse": 16.295281065914104
+   "flashpoint_pulse": 39.408567618321854,
+   "claude_pulse": 17.295281065914104
   },
   {
    "town": "Mount Washington",
@@ -1359,8 +1359,8 @@
    "real": 71.43,
    "flashpoint_raw": 91.0,
    "claude_raw": 89.0,
-   "flashpoint_pulse": 83.68558860684718,
-   "claude_pulse": 83.69462757428954
+   "flashpoint_pulse": 84.3522552735138,
+   "claude_pulse": 84.36129424095617
   },
   {
    "town": "Mount Washington",
@@ -1369,8 +1369,8 @@
    "real": 66.67,
    "flashpoint_raw": 80.0,
    "claude_raw": 80.0,
-   "flashpoint_pulse": 59.751099502755494,
-   "claude_pulse": 66.13968150672409
+   "flashpoint_pulse": 59.08443283608881,
+   "claude_pulse": 65.4730148400574
   },
   {
    "town": "Mount Washington",
@@ -1379,8 +1379,8 @@
    "real": 23.16,
    "flashpoint_raw": 92.0,
    "claude_raw": 89.0,
-   "flashpoint_pulse": 29.73026419336705,
-   "claude_pulse": 38.75882697092328
+   "flashpoint_pulse": 31.39693086003372,
+   "claude_pulse": 40.42549363758995
   },
   {
    "town": "Mount Washington",
@@ -1399,8 +1399,8 @@
    "real": 86.81,
    "flashpoint_raw": 85.0,
    "claude_raw": 87.0,
-   "flashpoint_pulse": 76.37758322304794,
-   "claude_pulse": 83.74469466092452
+   "flashpoint_pulse": 76.7109165563813,
+   "claude_pulse": 84.0780279942579
   },
   {
    "town": "Mount Washington",
@@ -1409,8 +1409,8 @@
    "real": 77.05,
    "flashpoint_raw": 93.0,
    "claude_raw": 100.0,
-   "flashpoint_pulse": 67.92327620838601,
-   "claude_pulse": 67.85683923842474
+   "flashpoint_pulse": 67.25660954171938,
+   "claude_pulse": 67.19017257175811
   },
   {
    "town": "Mount Washington",
@@ -1419,8 +1419,8 @@
    "real": 61.16,
    "flashpoint_raw": 51.0,
    "claude_raw": 70.0,
-   "flashpoint_pulse": 36.2467390544132,
-   "claude_pulse": 59.188285574405995
+   "flashpoint_pulse": 36.58007238774654,
+   "claude_pulse": 59.52161890773934
   },
   {
    "town": "Mount Washington",
@@ -1429,8 +1429,8 @@
    "real": 77.78,
    "flashpoint_raw": 72.0,
    "claude_raw": 67.0,
-   "flashpoint_pulse": 74.68627007464374,
-   "claude_pulse": 76.89774202676622
+   "flashpoint_pulse": 77.01960340797706,
+   "claude_pulse": 79.23107536009954
   },
   {
    "town": "Mount Washington",
@@ -1439,8 +1439,8 @@
    "real": 82.98,
    "flashpoint_raw": 94.0,
    "claude_raw": 83.0,
-   "flashpoint_pulse": 81.57070381194568,
-   "claude_pulse": 72.31564290801529
+   "flashpoint_pulse": 83.57070381194568,
+   "claude_pulse": 74.31564290801529
   },
   {
    "town": "Mount Washington",
@@ -1449,8 +1449,8 @@
    "real": 35.35,
    "flashpoint_raw": 37.0,
    "claude_raw": 57.0,
-   "flashpoint_pulse": 43.75941262173145,
-   "claude_pulse": 42.825890589346685
+   "flashpoint_pulse": 45.75941262173145,
+   "claude_pulse": 44.825890589346685
   },
   {
    "town": "Mount Washington",
@@ -1459,8 +1459,8 @@
    "real": 69.07,
    "flashpoint_raw": 57.0,
    "claude_raw": 80.0,
-   "flashpoint_pulse": 66.43469917597923,
-   "claude_pulse": 83.96836147259445
+   "flashpoint_pulse": 65.43469917597923,
+   "claude_pulse": 82.96836147259445
   },
   {
    "town": "Mount Washington",
@@ -1469,8 +1469,8 @@
    "real": 70.75,
    "flashpoint_raw": 96.0,
    "claude_raw": 100.0,
-   "flashpoint_pulse": 72.15819510323985,
-   "claude_pulse": 70.33333333333331
+   "flashpoint_pulse": 71.15819510323985,
+   "claude_pulse": 69.33333333333331
   },
   {
    "town": "Mount Washington",
@@ -1489,8 +1489,8 @@
    "real": 70.0,
    "flashpoint_raw": 64.0,
    "claude_raw": 76.0,
-   "flashpoint_pulse": 53.72389675270608,
-   "claude_pulse": 64.73694214849415
+   "flashpoint_pulse": 57.057230086039425,
+   "claude_pulse": 68.0702754818275
   },
   {
    "town": "Mount Washington",
@@ -1499,8 +1499,8 @@
    "real": 59.65,
    "flashpoint_raw": 53.0,
    "claude_raw": 40.0,
-   "flashpoint_pulse": 39.7458434876794,
-   "claude_pulse": 42.48730302844128
+   "flashpoint_pulse": 41.41251015434606,
+   "claude_pulse": 44.15396969510794
   },
   {
    "town": "Mount Washington",
@@ -1509,8 +1509,8 @@
    "real": 56.25,
    "flashpoint_raw": 75.0,
    "claude_raw": 77.0,
-   "flashpoint_pulse": 40.900779779510614,
-   "claude_pulse": 51.2978236737018
+   "flashpoint_pulse": 42.23411311284396,
+   "claude_pulse": 52.63115700703514
   }
  ],
  "questions": [

@@ -84,14 +84,13 @@ def score():
     claude = {(d["town"], d["question_id"]): d["raw"] for d in json.load(open(ROOT / "results/scorecard.json"))["detail"]}
     fp = {(t, q["id"]): pct_yes(freqs[t][f"Q{i + 1}"]) for t in freqs for i, q in enumerate(questions)}
     names = sorted(freqs, key=lambda t: -towns[t]["votes_cast_2024"])
-    all_towns = list(towns)
 
     def boosted(src, t, q):
-        """Same as run_backtest: raw + (simulated 300-person county poll from OTHER towns - AI county estimate).
-        Here the AI county estimate uses the 8 scored towns (excluding t), for both sources alike."""
-        others_ai = [o for o in names if o != t]
-        ai_c = sum(w[(o, q)] * src[(o, q)] for o in others_ai) / sum(w[(o, q)] for o in others_ai)
-        others = [o for o in all_towns if o != t]
+        """Same as run_backtest: raw + (simulated 300-person poll - AI estimate for the same towns).
+        Only the 8 towns have Flashpoint panels, so both the poll and the AI estimate cover the
+        other 7 scored towns (the target town's own real answer is never used)."""
+        others = [o for o in names if o != t]
+        ai_c = sum(w[(o, q)] * src[(o, q)] for o in others) / sum(w[(o, q)] for o in others)
         rng = random.Random(f"{t}|{q}")
         hits = sum(rng.random() * 100 < gt[(o, q)] for o in rng.choices(others, weights=[w[(o, q)] for o in others], k=POLL_N))
         return min(100, max(0, src[(t, q)] + 100 * hits / POLL_N - ai_c))

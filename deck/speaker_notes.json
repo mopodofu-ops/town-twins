@@ -23,7 +23,7 @@
   {
    "title": "Running on Flashpoint's MCP",
    "time_s": 51,
-   "notes": "We connected the same backtest to Flashpoint's actual product through their MCP server. No account, no API key: our agent signs a login challenge with a wallet and pays each call in USDC over *x402*, behind hard spend caps. We ran one 50-persona Flashpoint panel for each of eight towns, Pittsfield down to Mount Washington. Flashpoint's own metadata calls these panels uncalibrated. Out of the box they missed real residents by *15.7 points*, worse than our Claude baseline's 13.3, and worse in seven of eight towns. They made the same misses on the question itself: about 91% yes on nurse-staffing limits, where real support was 27%. Add the 300-reader poll and Flashpoint drops to *6.8*, tying Claude exactly. That calibration loop is the product. Eight towns is a small test. The whole run cost $5.81. Here's what the baseline showed across all 32 towns."
+   "notes": "We connected the same backtest to Flashpoint's actual product through their MCP server. No account, no API key: our agent signs a login challenge with a wallet and pays each call in USDC over *x402*, behind hard spend caps. We ran one 50-persona Flashpoint panel for each of eight towns, Pittsfield down to Mount Washington. Flashpoint's own metadata calls these panels uncalibrated. Out of the box they missed real residents by *15.7 points*, worse than our Claude baseline's 13.3, and worse in seven of eight towns. They made the same misses on the question itself: about 91% yes on nurse-staffing limits, where real support was 27%. Add the 300-reader poll and Flashpoint drops to *7.2*, close to Claude's 6.7. That calibration loop is the product. Eight towns is a small test. The whole run cost $5.81. Here's what the baseline showed across all 32 towns."
   },
   {
    "title": "Out of the box, the AI town misses by 13.8 points, and the usual fixes barely help",
@@ -108,7 +108,7 @@
   },
   {
    "q": "What does Flashpoint specifically gain?",
-   "a": "A public, measured, town-level accuracy record for synthetic respondents, which nobody in the market has, measured on their own panels. Uncalibrated, their town panels missed by 15.7 points across eight towns; with a 300-reader poll, 6.8. That's the case for the product: Flashpoint's docs say panels can be calibrated against real data, and the Eagle's Pulse panel is exactly that data. It also gives them a repeatable product, a small real panel plus AI for town-level answers, sold to any paper with a reader panel."
+   "a": "A public, measured, town-level accuracy record for synthetic respondents, which nobody in the market has, measured on their own panels. Uncalibrated, their town panels missed by 15.7 points across eight towns; with a 300-reader poll, 7.2. That's the case for the product: Flashpoint's docs say panels can be calibrated against real data, and the Eagle's Pulse panel is exactly that data. It also gives them a repeatable product, a small real panel plus AI for town-level answers, sold to any paper with a reader panel."
   },
   {
    "q": "How would monthly calibration actually run?",
@@ -124,7 +124,7 @@
   },
   {
    "q": "How do Flashpoint's panels compare to your baseline run?",
-   "a": "Raw, worse; with a poll, the same. Across eight towns, Flashpoint's uncalibrated panels missed by 15.7 points versus 13.3 for our Claude baseline, and were worse in seven of eight towns, all but Mount Washington. With the 300-reader poll both land at 6.8; Flashpoint was better in North Adams, Williamstown and Becket, Claude in the other five. Both make the same question-level misses, like roughly 90% yes on nurse staffing where real was 27%. Eight towns is a small test, so we wouldn't read much into a point either way."
+   "a": "Raw, worse; with a poll, the same. Across eight towns, Flashpoint's uncalibrated panels missed by 15.7 points versus 13.3 for our Claude baseline, and were worse in seven of eight towns, all but Mount Washington. With the 300-reader poll both land near seven, Flashpoint 7.2 and Claude 6.7; Flashpoint was better in North Adams, Becket and Mount Washington, Claude in the other five. Both make the same question-level misses, like roughly 90% yes on nurse staffing where real was 27%. Eight towns is a small test, so we wouldn't read much into a point either way."
   },
   {
    "q": "Is 6.6 points good enough to publish?",
