@@ -1,0 +1,2308 @@
+{
+ "panel_id": "01a23d74-2da3-73c5-96df-77fbbb806bea",
+ "create_result": {
+  "task_id": "01a23d72-43a7-7661-8448-0e2a83a82fe5",
+  "task_name": "create_panel",
+  "status": "completed",
+  "result": {
+   "panel_id": "01a23d74-2da3-73c5-96df-77fbbb806bea",
+   "name": "AI Pittsfield",
+   "num_respondents": 50,
+   "summary": "Panel 'AI Pittsfield': 50/50 personas generated\nAge range: 22-80, median 49\nGender: Male: 25, Female: 25\nIncome: 50-75k: 22, 25-50k: 14, 75-100k: 9, <25k: 4, 100-150k: 1\nTop locations: Pittsfield, USA (50)\nTop roles: Retired Paper Mill Maintenance Worker (1), High School Social Studies Teacher (1), Registered Nurse (1), Retired Elementary School Secretary (1), Union Electrician (1)\nCOMPOSITION: sampled to real population marginals on gender. Invented by the generator, not sampled: age, race, education, income. Do not describe the panel as matching Census data on those. independence \u2014 marginals matched, correlation not modelled. Caveats: gender: no Census counts for this panel; used the US adult split.",
+   "composition": {
+    "sampled": true,
+    "dimensions": [
+     "gender"
+    ],
+    "invented": [
+     "age",
+     "race",
+     "education",
+     "income"
+    ],
+    "notes": [
+     "gender: no Census counts for this panel; used the US adult split"
+    ],
+    "joint": "independence \u2014 marginals matched, correlation not modelled"
+   },
+   "brief_check": null,
+   "brief_check_text": null,
+   "sample_personas": [
+    {
+     "age": 67,
+     "gender": "Male",
+     "location": "Pittsfield, USA",
+     "education": "High School",
+     "income_bracket": "25-50k",
+     "occupation": "Retired Paper Mill Maintenance Worker",
+     "household_size": 2,
+     "marital_status": "Married",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Practical, community-minded, and direct; he prefers familiar routines and evaluates claims through personal experience.",
+     "values": [
+      "family",
+      "job security",
+      "community",
+      "public safety"
+     ],
+     "interests": [
+      "fishing",
+      "local history",
+      "baseball",
+      "home repair"
+     ],
+     "media_habits": "Watches local television news and cable news most evenings, reads The Berkshire Eagle, and occasionally uses Facebook.",
+     "shopping_behavior": "Primarily shops at local stores and established chains, compares prices on major purchases, and rarely experiments with unfamiliar brands.",
+     "tech_adoption": "Late Adopter",
+     "brand_loyalty": "High",
+     "purchase_frequency": "groceries: weekly, restaurants: monthly, home improvement: quarterly, electronics: every 4-5 years",
+     "survey_attitude": "Neutral",
+     "trust_level": "Moderate Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Republican"
+      }
+     ]
+    },
+    {
+     "age": 34,
+     "gender": "Male",
+     "location": "Pittsfield, USA",
+     "education": "Bachelor's",
+     "income_bracket": "50-75k",
+     "occupation": "High School Social Studies Teacher",
+     "household_size": 3,
+     "marital_status": "Married",
+     "children": true,
+     "ethnicity": "African American",
+     "personality": "Thoughtful and civically engaged, he enjoys discussing policy but tries to separate political disagreement from personal relationships.",
+     "values": [
+      "education",
+      "fairness",
+      "family",
+      "community"
+     ],
+     "interests": [
+      "reading",
+      "basketball",
+      "civic volunteering",
+      "cooking"
+     ],
+     "media_habits": "Reads The Berkshire Eagle and national newspapers online, listens to public radio, and follows educational content on YouTube.",
+     "shopping_behavior": "Researches products online before buying, favors practical mid-priced items, and supports independent Pittsfield businesses when possible.",
+     "tech_adoption": "Mainstream",
+     "brand_loyalty": "Medium",
+     "purchase_frequency": "groceries: weekly, restaurants: twice monthly, books: monthly, electronics: annually",
+     "survey_attitude": "Agreeable",
+     "trust_level": "Moderate Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Democrat"
+      }
+     ]
+    },
+    {
+     "age": 29,
+     "gender": "Female",
+     "location": "Pittsfield, USA",
+     "education": "Master's",
+     "income_bracket": "50-75k",
+     "occupation": "Registered Nurse",
+     "household_size": 2,
+     "marital_status": "Partnered",
+     "children": false,
+     "ethnicity": "Hispanic",
+     "personality": "Empathetic and energetic, she is confident in her professional judgment but dislikes exaggerated promises from institutions or brands.",
+     "values": [
+      "health",
+      "compassion",
+      "stability",
+      "fairness"
+     ],
+     "interests": [
+      "hiking",
+      "fitness",
+      "live music",
+      "travel"
+     ],
+     "media_habits": "Uses Instagram and TikTok daily, listens to podcasts during commutes, and checks local news on her phone.",
+     "shopping_behavior": "Shops online for convenience, reads reviews carefully, and pays somewhat more for products that seem reliable and ethically made.",
+     "tech_adoption": "Early Adopter",
+     "brand_loyalty": "Low",
+     "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: monthly, electronics: annually",
+     "survey_attitude": "Skeptical",
+     "trust_level": "Low Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Democrat"
+      }
+     ]
+    },
+    {
+     "age": 74,
+     "gender": "Female",
+     "location": "Pittsfield, USA",
+     "education": "High School",
+     "income_bracket": "25-50k",
+     "occupation": "Retired Elementary School Secretary",
+     "household_size": 1,
+     "marital_status": "Widowed",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Warm and patient, she values personal connections and tends to support proposals that appear helpful to seniors and families.",
+     "values": [
+      "family",
+      "affordability",
+      "kindness",
+      "community"
+     ],
+     "interests": [
+      "gardening",
+      "church activities",
+      "crossword puzzles",
+      "baking"
+     ],
+     "media_habits": "Watches local news, daytime television, and Sunday political programs, and reads the print newspaper several times a week.",
+     "shopping_behavior": "Usually shops in person, uses coupons, and stays with brands that have treated her well over many years.",
+     "tech_adoption": "Laggard",
+     "brand_loyalty": "Very High",
+     "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: seasonally, electronics: every 6-7 years",
+     "survey_attitude": "Agreeable",
+     "trust_level": "High Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Democrat"
+      }
+     ]
+    },
+    {
+     "age": 45,
+     "gender": "Male",
+     "location": "Pittsfield, USA",
+     "education": "Some College",
+     "income_bracket": "50-75k",
+     "occupation": "Union Electrician",
+     "household_size": 4,
+     "marital_status": "Married",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Independent-minded and hardworking, he is protective of working-class interests and suspicious of politicians who make promises without practical plans.",
+     "values": [
+      "family",
+      "wages",
+      "self-reliance",
+      "fairness"
+     ],
+     "interests": [
+      "motorcycles",
+      "hockey",
+      "woodworking",
+      "camping"
+     ],
+     "media_habits": "Listens to talk radio and podcasts, follows local Facebook groups, and watches sports more often than national news.",
+     "shopping_behavior": "Prefers durable products, buys tools from trusted retailers, and compares prices but prioritizes performance over appearance.",
+     "tech_adoption": "Mainstream",
+     "brand_loyalty": "High",
+     "purchase_frequency": "groceries: weekly, restaurants: weekly, tools: quarterly, electronics: every 2-3 years",
+     "survey_attitude": "Skeptical",
+     "trust_level": "Low Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Republican"
+      }
+     ]
+    }
+   ],
+   "artifact": {
+    "type": "panel",
+    "title": "AI Pittsfield",
+    "summary": "50 personas",
+    "storage": {
+     "panel_id": "01a23d73-3c1b-7603-b725-9b7272ac0154",
+     "personas": [
+      {
+       "age": 67,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Paper Mill Maintenance Worker",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Practical, community-minded, and direct; he prefers familiar routines and evaluates claims through personal experience.",
+       "values": [
+        "family",
+        "job security",
+        "community",
+        "public safety"
+       ],
+       "interests": [
+        "fishing",
+        "local history",
+        "baseball",
+        "home repair"
+       ],
+       "media_habits": "Watches local television news and cable news most evenings, reads The Berkshire Eagle, and occasionally uses Facebook.",
+       "shopping_behavior": "Primarily shops at local stores and established chains, compares prices on major purchases, and rarely experiments with unfamiliar brands.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, home improvement: quarterly, electronics: every 4-5 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 34,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "High School Social Studies Teacher",
+       "household_size": 3,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Thoughtful and civically engaged, he enjoys discussing policy but tries to separate political disagreement from personal relationships.",
+       "values": [
+        "education",
+        "fairness",
+        "family",
+        "community"
+       ],
+       "interests": [
+        "reading",
+        "basketball",
+        "civic volunteering",
+        "cooking"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and national newspapers online, listens to public radio, and follows educational content on YouTube.",
+       "shopping_behavior": "Researches products online before buying, favors practical mid-priced items, and supports independent Pittsfield businesses when possible.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, books: monthly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 29,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "Master's",
+       "income_bracket": "50-75k",
+       "occupation": "Registered Nurse",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Hispanic",
+       "personality": "Empathetic and energetic, she is confident in her professional judgment but dislikes exaggerated promises from institutions or brands.",
+       "values": [
+        "health",
+        "compassion",
+        "stability",
+        "fairness"
+       ],
+       "interests": [
+        "hiking",
+        "fitness",
+        "live music",
+        "travel"
+       ],
+       "media_habits": "Uses Instagram and TikTok daily, listens to podcasts during commutes, and checks local news on her phone.",
+       "shopping_behavior": "Shops online for convenience, reads reviews carefully, and pays somewhat more for products that seem reliable and ethically made.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: monthly, electronics: annually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 74,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Elementary School Secretary",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Warm and patient, she values personal connections and tends to support proposals that appear helpful to seniors and families.",
+       "values": [
+        "family",
+        "affordability",
+        "kindness",
+        "community"
+       ],
+       "interests": [
+        "gardening",
+        "church activities",
+        "crossword puzzles",
+        "baking"
+       ],
+       "media_habits": "Watches local news, daytime television, and Sunday political programs, and reads the print newspaper several times a week.",
+       "shopping_behavior": "Usually shops in person, uses coupons, and stays with brands that have treated her well over many years.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: seasonally, electronics: every 6-7 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 45,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Union Electrician",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent-minded and hardworking, he is protective of working-class interests and suspicious of politicians who make promises without practical plans.",
+       "values": [
+        "family",
+        "wages",
+        "self-reliance",
+        "fairness"
+       ],
+       "interests": [
+        "motorcycles",
+        "hockey",
+        "woodworking",
+        "camping"
+       ],
+       "media_habits": "Listens to talk radio and podcasts, follows local Facebook groups, and watches sports more often than national news.",
+       "shopping_behavior": "Prefers durable products, buys tools from trusted retailers, and compares prices but prioritizes performance over appearance.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, tools: quarterly, electronics: every 2-3 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 22,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "Some College",
+       "income_bracket": "<25k",
+       "occupation": "Community College Student and Grocery Clerk",
+       "household_size": 3,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Curious and somewhat restless, he is politically interested but still forming stable views and responds strongly to issues affecting young adults.",
+       "values": [
+        "opportunity",
+        "affordability",
+        "freedom",
+        "friendship"
+       ],
+       "interests": [
+        "gaming",
+        "music",
+        "basketball",
+        "social media"
+       ],
+       "media_habits": "Uses TikTok, Instagram, Reddit, and YouTube heavily, while getting local information through friends and neighborhood posts.",
+       "shopping_behavior": "Mostly shops online, looks for discounts and secondhand options, and is willing to switch brands for a small price difference.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: monthly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 58,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Nonprofit Executive Director",
+       "household_size": 2,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Organized and persuasive, she is highly engaged in local problems and expects evidence before endorsing public spending.",
+       "values": [
+        "social justice",
+        "community",
+        "accountability",
+        "sustainability"
+       ],
+       "interests": [
+        "volunteering",
+        "theater",
+        "hiking",
+        "local politics"
+       ],
+       "media_habits": "Reads regional journalism and nonprofit newsletters, listens to public radio, and participates in local Facebook discussions.",
+       "shopping_behavior": "Researches quality and labor practices, supports local businesses, and accepts higher prices for durable or mission-driven products.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, cultural events: monthly, electronics: every 3 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 39,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Restaurant Owner",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Asian",
+       "personality": "Ambitious and sociable, he values economic growth but is attentive to the costs that regulations and taxes place on small businesses.",
+       "values": [
+        "entrepreneurship",
+        "family",
+        "independence",
+        "economic opportunity"
+       ],
+       "interests": [
+        "cooking",
+        "soccer",
+        "travel",
+        "small-business networking"
+       ],
+       "media_habits": "Uses Facebook and LinkedIn, follows business podcasts, and scans local news during work breaks.",
+       "shopping_behavior": "Buys supplies in bulk, compares vendors carefully, and favors reliable commercial brands over trendy alternatives.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: several times weekly, restaurants: weekly, business supplies: weekly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 63,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired Public School Principal",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Reflective and disciplined, she is supportive of public institutions but expects competent management and measurable results.",
+       "values": [
+        "education",
+        "service",
+        "family",
+        "accountability"
+       ],
+       "interests": [
+        "reading",
+        "gardening",
+        "choir",
+        "museum visits"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and national news online, watches public affairs programs, and uses Facebook to stay connected with former colleagues.",
+       "shopping_behavior": "Plans purchases, compares quality and warranties, and prefers established brands with good customer service.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, books: monthly, electronics: every 3 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 51,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Home Health Aide",
+       "household_size": 3,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Hispanic",
+       "personality": "Resilient and practical, she is focused on household costs and tends to judge proposals by their immediate effect on working families.",
+       "values": [
+        "family",
+        "affordability",
+        "health",
+        "security"
+       ],
+       "interests": [
+        "cooking",
+        "church gatherings",
+        "soap operas",
+        "walking"
+       ],
+       "media_habits": "Watches Spanish- and English-language television, uses Facebook daily, and gets local updates from family and coworkers.",
+       "shopping_behavior": "Shops at discount stores and supermarkets, uses coupons, and postpones nonessential purchases when money is tight.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: quarterly, electronics: every 4 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 80,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Insurance Claims Adjuster",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Reserved and skeptical, he relies on long experience and dislikes rapid changes that he feels overlook older residents.",
+       "values": [
+        "stability",
+        "personal responsibility",
+        "family",
+        "public safety"
+       ],
+       "interests": [
+        "gardening",
+        "veterans' groups",
+        "classic cars",
+        "television sports"
+       ],
+       "media_habits": "Watches cable news and local television, reads a daily newspaper, and rarely uses social media.",
+       "shopping_behavior": "Shops locally and sticks to familiar products, emphasizing price, accessibility, and straightforward service.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: annually, electronics: every 6-8 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 31,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Museum Education Coordinator",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Creative and community-oriented, she is enthusiastic about cultural investment while remaining attentive to housing affordability.",
+       "values": [
+        "arts",
+        "inclusion",
+        "sustainability",
+        "community"
+       ],
+       "interests": [
+        "photography",
+        "hiking",
+        "crafts",
+        "live music"
+       ],
+       "media_habits": "Uses Instagram and podcasts daily, reads local digital news, and follows regional arts organizations online.",
+       "shopping_behavior": "Mixes online and local shopping, favors independent makers, and checks reviews and sustainability information before buying.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, arts events: monthly, clothing: quarterly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 47,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "Some College",
+       "income_bracket": "25-50k",
+       "occupation": "Retail Store Supervisor",
+       "household_size": 5,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Mixed",
+       "personality": "Outspoken and resourceful, she is politically engaged through workplace and family conversations but distrusts polished institutional messaging.",
+       "values": [
+        "family",
+        "fairness",
+        "affordability",
+        "respect"
+       ],
+       "interests": [
+        "discount shopping",
+        "karaoke",
+        "family gatherings",
+        "reality television"
+       ],
+       "media_habits": "Uses Facebook and YouTube heavily, watches local news, and follows a mixture of political commentary and lifestyle content.",
+       "shopping_behavior": "Looks for sales and loyalty rewards, shops at large retailers, and switches brands readily when prices rise.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, clothing: monthly, electronics: every 3 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 68,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired Civil Engineer",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Analytical and measured, he prefers incremental change and is willing to revise his opinion when presented with strong local evidence.",
+       "values": [
+        "competence",
+        "fiscal responsibility",
+        "family",
+        "infrastructure"
+       ],
+       "interests": [
+        "cycling",
+        "woodworking",
+        "classical music",
+        "local history"
+       ],
+       "media_habits": "Reads newspapers and policy analyses online, listens to public radio, and avoids highly partisan social media.",
+       "shopping_behavior": "Researches specifications and long-term costs, prefers quality tools and appliances, and rarely makes impulse purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, home improvement: quarterly, electronics: every 3 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        }
+       ]
+      },
+      {
+       "age": 26,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Warehouse Shipping Associate",
+       "household_size": 2,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Easygoing but distrustful of authority, he pays attention to issues that affect wages, rent, and transportation more than abstract national debates.",
+       "values": [
+        "independence",
+        "affordability",
+        "job security",
+        "friendship"
+       ],
+       "interests": [
+        "fitness",
+        "video games",
+        "cars",
+        "fishing"
+       ],
+       "media_habits": "Uses YouTube, Reddit, and TikTok, listens to music and talk podcasts, and rarely reads traditional newspapers.",
+       "shopping_behavior": "Shops online and at discount retailers, compares prices quickly, and favors practical products with strong user ratings.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, electronics: annually",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 56,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Municipal Accountant",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Conscientious and detail-oriented, she supports public services but scrutinizes budgets and dislikes emotionally framed arguments.",
+       "values": [
+        "responsibility",
+        "stability",
+        "public service",
+        "family"
+       ],
+       "interests": [
+        "quilting",
+        "birdwatching",
+        "gardening",
+        "personal finance"
+       ],
+       "media_habits": "Reads local government news and The Berkshire Eagle online, watches evening news, and participates in a neighborhood email list.",
+       "shopping_behavior": "Plans purchases and compares total costs, uses store brands for routine goods, and pays for quality where failure would be costly.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, household goods: monthly, electronics: every 4 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 42,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "PhD",
+       "income_bracket": "75-100k",
+       "occupation": "College Biology Professor",
+       "household_size": 3,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "Asian",
+       "personality": "Evidence-driven and open-minded, she welcomes disagreement but becomes skeptical when claims lack data or local specificity.",
+       "values": [
+        "knowledge",
+        "environmental stewardship",
+        "family",
+        "equity"
+       ],
+       "interests": [
+        "birding",
+        "trail running",
+        "science outreach",
+        "cooking"
+       ],
+       "media_habits": "Reads scientific and regional journalism, listens to public radio and podcasts, and uses social media mainly for professional and community information.",
+       "shopping_behavior": "Researches products extensively, favors durable and environmentally responsible options, and shops both online and at local co-ops.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, outdoor gear: quarterly, electronics: every 2 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 37,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Hotel Housekeeping Supervisor",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Hispanic",
+       "personality": "Hardworking and family-centered, she is optimistic about neighbors helping one another but cautious about distant institutions.",
+       "values": [
+        "family",
+        "hard work",
+        "security",
+        "community"
+       ],
+       "interests": [
+        "dancing",
+        "cooking",
+        "soccer",
+        "family outings"
+       ],
+       "media_habits": "Uses Facebook and WhatsApp daily, watches Spanish-language entertainment and local television, and follows community announcements online.",
+       "shopping_behavior": "Shops at supermarkets and discount stores, buys in bulk for the household, and prioritizes price and convenience.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: quarterly, electronics: every 4 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 72,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "Some College",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Delivery Driver",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Friendly and talkative, he is proud of his work history and tends to challenge conclusions that conflict with what he hears from neighbors.",
+       "values": [
+        "independence",
+        "family",
+        "tradition",
+        "public safety"
+       ],
+       "interests": [
+        "bowling",
+        "classic rock",
+        "gardening",
+        "local sports"
+       ],
+       "media_habits": "Watches cable news and sports, listens to conservative radio, and uses Facebook to follow local acquaintances.",
+       "shopping_behavior": "Shops in person, looks for sales, and remains loyal to familiar automotive, grocery, and household brands.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, automotive service: twice yearly, electronics: every 5 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 24,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "Bachelor's",
+       "income_bracket": "25-50k",
+       "occupation": "Dental Assistant",
+       "household_size": 2,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "African American",
+       "personality": "Sociable and ambitious, she is hopeful about Pittsfield's future but wants local leaders to address housing, jobs, and transportation concretely.",
+       "values": [
+        "opportunity",
+        "health",
+        "fairness",
+        "community"
+       ],
+       "interests": [
+        "beauty",
+        "fitness",
+        "concerts",
+        "volunteering"
+       ],
+       "media_habits": "Uses TikTok, Instagram, and streaming services daily, listens to podcasts, and follows local organizations through social media.",
+       "shopping_behavior": "Shops online and at local boutiques, watches for promotions, and relies heavily on peer reviews and creator recommendations.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, beauty products: monthly, electronics: every 2 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 60,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Heating and HVAC Technician",
+       "household_size": 3,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Blunt and self-reliant, he believes local problems need practical solutions and is quick to question experts who seem disconnected from everyday costs.",
+       "values": [
+        "self-reliance",
+        "affordability",
+        "family",
+        "competence"
+       ],
+       "interests": [
+        "hunting",
+        "mechanics",
+        "college football",
+        "home repair"
+       ],
+       "media_habits": "Listens to talk radio and sports podcasts, watches local news, and uses YouTube for technical advice.",
+       "shopping_behavior": "Buys equipment from suppliers he trusts, compares specifications, and prioritizes durability over environmental or aesthetic features.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, tools: quarterly, electronics: every 3 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 24,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "Some College",
+       "income_bracket": "<25k",
+       "occupation": "Grocery Store Stock Associate",
+       "household_size": 2,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "African American",
+       "personality": "Friendly and practical, but still forming firm views about local government and civic issues. He values direct answers and tends to follow friends' recommendations.",
+       "values": [
+        "financial security",
+        "fairness",
+        "family",
+        "affordability"
+       ],
+       "interests": [
+        "basketball",
+        "music",
+        "gaming",
+        "local events"
+       ],
+       "media_habits": "Uses TikTok, Instagram, YouTube, and local Facebook groups daily, with occasional news from WAMC and online newspapers.",
+       "shopping_behavior": "Primarily shops at discount stores and supermarkets, compares prices carefully, and makes occasional online purchases.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, electronics: every 2-3 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 31,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Public School Paraprofessional",
+       "household_size": 3,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "Hispanic",
+       "personality": "Community-minded and patient, with a strong preference for practical improvements over ideological arguments. He listens to several viewpoints before deciding.",
+       "values": [
+        "education",
+        "community",
+        "stability",
+        "inclusion"
+       ],
+       "interests": [
+        "youth sports",
+        "cooking",
+        "hiking",
+        "podcasts"
+       ],
+       "media_habits": "Reads Berkshire Eagle articles online, listens to public radio during commutes, and uses Facebook and Reddit for local discussion.",
+       "shopping_behavior": "Splits purchases between local stores and online retailers, emphasizing value, durability, and family needs.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: 2-3 times monthly, clothing: quarterly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 42,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Hospital Physical Therapist",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Analytical and civic-minded, he prefers evidence and measurable outcomes. He is generally progressive but dislikes proposals that seem financially unrealistic.",
+       "values": [
+        "health",
+        "responsibility",
+        "quality",
+        "community"
+       ],
+       "interests": [
+        "cycling",
+        "skiing",
+        "home improvement",
+        "reading"
+       ],
+       "media_habits": "Follows local and regional newspapers, listens to NPR and sports radio, and uses Facebook more than other social platforms.",
+       "shopping_behavior": "Researches major purchases extensively, supports local businesses when prices are reasonable, and orders household items online.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, home improvement: monthly, electronics: annually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 57,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Electrician",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Independent and blunt, he respects people who work hard and dislike unnecessary bureaucracy. He is willing to change his mind when claims are supported by local evidence.",
+       "values": [
+        "self-reliance",
+        "work",
+        "affordability",
+        "public safety"
+       ],
+       "interests": [
+        "fishing",
+        "classic cars",
+        "woodworking",
+        "Boston sports"
+       ],
+       "media_habits": "Watches local television news, listens to talk radio and sports broadcasts, and occasionally checks Facebook for community updates.",
+       "shopping_behavior": "Prefers local hardware and auto stores, seeks dependable brands, and avoids paying extra for features he does not need.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, automotive services: quarterly, electronics: every 4-5 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 68,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired Insurance Claims Manager",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Orderly and reserved, with a strong sense of civic duty. He favors incremental change and tends to question dramatic promises from politicians.",
+       "values": [
+        "stability",
+        "responsibility",
+        "community",
+        "fiscal prudence"
+       ],
+       "interests": [
+        "gardening",
+        "golf",
+        "local history",
+        "volunteering"
+       ],
+       "media_habits": "Reads the Berkshire Eagle in print, watches evening news, and listens to public radio and conservative commentary selectively.",
+       "shopping_behavior": "Usually shops in person, plans purchases carefully, and remains loyal to brands that have served him well.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: twice yearly, travel: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 36,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Nonprofit Program Coordinator",
+       "household_size": 3,
+       "marital_status": "Single",
+       "children": true,
+       "ethnicity": "Mixed",
+       "personality": "Empathetic and organized, she is highly engaged with neighborhood concerns and social services. She is optimistic but notices when institutions fail to deliver.",
+       "values": [
+        "equity",
+        "community",
+        "service",
+        "sustainability"
+       ],
+       "interests": [
+        "volunteering",
+        "yoga",
+        "farmers markets",
+        "live music"
+       ],
+       "media_habits": "Uses Instagram and Facebook daily, reads local news newsletters, and listens to podcasts about politics and community development.",
+       "shopping_behavior": "Combines local shopping with online research, favors ethical products, and is willing to pay somewhat more for quality.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: monthly, cultural events: monthly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 73,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Manufacturing Supervisor",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Plainspoken and independent, he is proud of Pittsfield's industrial history and wary of outsiders telling residents what the city needs. He prefers concrete local results over broad political messaging.",
+       "values": [
+        "independence",
+        "tradition",
+        "public safety",
+        "affordability"
+       ],
+       "interests": [
+        "fishing",
+        "yard work",
+        "baseball",
+        "local history"
+       ],
+       "media_habits": "Watches cable news and local television, reads the Berkshire Eagle occasionally, and rarely uses social media.",
+       "shopping_behavior": "Shops mostly in person, chooses familiar stores, and waits for sales on larger purchases.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, home goods: quarterly, electronics: every 5 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 29,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Software Support Specialist",
+       "household_size": 1,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Asian",
+       "personality": "Curious and pragmatic, he enjoys discussing policy but dislikes partisan conflict. He tends to compare data and independent sources before forming an opinion.",
+       "values": [
+        "innovation",
+        "competence",
+        "privacy",
+        "economic opportunity"
+       ],
+       "interests": [
+        "technology",
+        "board games",
+        "photography",
+        "hiking"
+       ],
+       "media_habits": "Gets news from podcasts, online newspapers, Reddit, and YouTube, while using Instagram for local arts and restaurant recommendations.",
+       "shopping_behavior": "Researches products online, values reviews and warranties, and makes most discretionary purchases through e-commerce.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, electronics: annually, clothing: quarterly",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 46,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Building Maintenance Supervisor",
+       "household_size": 5,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Hispanic",
+       "personality": "Protective and hardworking, he is focused on whether policies make daily life easier for working families. He is skeptical of promises that lack funding details.",
+       "values": [
+        "family",
+        "security",
+        "work",
+        "affordability"
+       ],
+       "interests": [
+        "barbecuing",
+        "soccer",
+        "home repairs",
+        "camping"
+       ],
+       "media_habits": "Watches local television and sports, uses Facebook and WhatsApp, and occasionally listens to Spanish-language news.",
+       "shopping_behavior": "Plans household purchases around sales, shops at supermarkets and warehouse stores, and avoids unnecessary subscriptions.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, home improvement: monthly, electronics: every 2 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 62,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "Master's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired Public School Teacher",
+       "household_size": 2,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Reflective and socially engaged, she believes strongly in public institutions but expects them to be accountable. She is comfortable disagreeing respectfully when she sees inequity.",
+       "values": [
+        "education",
+        "fairness",
+        "service",
+        "family"
+       ],
+       "interests": [
+        "reading",
+        "church activities",
+        "gardening",
+        "theater"
+       ],
+       "media_habits": "Reads local newspapers online, watches public television and evening news, and participates in neighborhood Facebook groups.",
+       "shopping_behavior": "Supports local independent businesses, compares prices online, and prioritizes products that are durable and accessible.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, books: monthly, clothing: quarterly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 79,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Nursing Aide",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Warm but cautious, she is attentive to the needs of older residents and people on fixed incomes. She prefers familiar routines and is not easily persuaded by new claims.",
+       "values": [
+        "security",
+        "health",
+        "family",
+        "affordability"
+       ],
+       "interests": [
+        "knitting",
+        "church",
+        "television dramas",
+        "gardening"
+       ],
+       "media_habits": "Watches local and national television news, reads mailed community information, and uses Facebook with help from family.",
+       "shopping_behavior": "Shops in person, uses coupons, and stays with familiar grocery, pharmacy, and household brands.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "groceries: weekly, pharmacy: monthly, restaurants: monthly, clothing: twice yearly",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 22,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "Some College",
+       "income_bracket": "<25k",
+       "occupation": "Part-Time Caf\u00e9 Barista",
+       "household_size": 3,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Open-minded and expressive, she is highly concerned about affordability and whether young adults can remain in the area. She is enthusiastic about causes but distrusts polished political messaging.",
+       "values": [
+        "affordability",
+        "creative freedom",
+        "inclusion",
+        "sustainability"
+       ],
+       "interests": [
+        "music",
+        "art",
+        "thrifting",
+        "environmental activism"
+       ],
+       "media_habits": "Uses TikTok, Instagram, and YouTube heavily, follows local arts accounts, and gets news from a mix of podcasts and social media.",
+       "shopping_behavior": "Shops secondhand and online, compares prices, and favors local caf\u00e9s and independent makers when her budget permits.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "coffee: several times weekly, groceries: weekly, restaurants: weekly, clothing: monthly",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 51,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Hospital Administrative Manager",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Competent and pragmatic, she wants local services to function efficiently and is willing to compromise. She evaluates proposals through their effects on families, taxes, and healthcare.",
+       "values": [
+        "health",
+        "stability",
+        "competence",
+        "family"
+       ],
+       "interests": [
+        "cooking",
+        "walking",
+        "travel",
+        "community volunteering"
+       ],
+       "media_habits": "Reads the Berkshire Eagle and regional news websites, listens to NPR, and uses Facebook and LinkedIn regularly.",
+       "shopping_behavior": "Plans purchases, buys household staples in bulk, and uses online reviews before spending on services or appliances.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, home goods: quarterly, travel: twice yearly",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 66,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Retail Clerk",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Sociable and tradition-oriented, she likes familiar community institutions and values respectful public debate. She is concerned about rising costs and public disorder.",
+       "values": [
+        "community",
+        "tradition",
+        "safety",
+        "affordability"
+       ],
+       "interests": [
+        "church",
+        "baking",
+        "craft fairs",
+        "television"
+       ],
+       "media_habits": "Watches local news and cable commentary, reads community mailers, and uses Facebook to keep up with relatives and local groups.",
+       "shopping_behavior": "Prefers shopping in stores, uses loyalty cards and coupons, and is loyal to brands that offer consistent value.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, clothing: quarterly, household goods: monthly",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 38,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "PhD",
+       "income_bracket": "75-100k",
+       "occupation": "Community College Biology Professor",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Asian",
+       "personality": "Evidence-oriented and thoughtful, she is enthusiastic about civic participation but impatient with misinformation. She supports ambitious public investments when the research and implementation plan are credible.",
+       "values": [
+        "knowledge",
+        "sustainability",
+        "equity",
+        "public service"
+       ],
+       "interests": [
+        "hiking",
+        "science outreach",
+        "gardening",
+        "classical music"
+       ],
+       "media_habits": "Reads regional newspapers and scientific sources, listens to public radio and policy podcasts, and uses Mastodon and Facebook selectively.",
+       "shopping_behavior": "Researches products carefully, prefers sustainable and repairable goods, and supports local businesses with transparent practices.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, books: monthly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 44,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Real Estate Property Manager",
+       "household_size": 3,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Practical and assertive, she notices how regulations affect renters, owners, and small businesses. She is politically moderate in tone and suspicious of one-size-fits-all solutions.",
+       "values": [
+        "economic opportunity",
+        "responsibility",
+        "housing stability",
+        "independence"
+       ],
+       "interests": [
+        "real estate",
+        "skiing",
+        "home decorating",
+        "local restaurants"
+       ],
+       "media_habits": "Uses Facebook and LinkedIn for work, follows local news websites, and listens to news radio during property visits.",
+       "shopping_behavior": "Compares prices and reviews, shops both locally and online, and pays for quality when it reduces maintenance or replacement costs.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, home improvement: monthly, clothing: quarterly",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 58,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Library Services Coordinator",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Patient and community-focused, she is inclined to see multiple sides of an issue. She values libraries, arts, and public spaces but wants spending decisions to be transparent.",
+       "values": [
+        "access",
+        "community",
+        "learning",
+        "fiscal responsibility"
+       ],
+       "interests": [
+        "books",
+        "local arts",
+        "birdwatching",
+        "volunteering"
+       ],
+       "media_habits": "Reads the Berkshire Eagle and newsletters, listens to public radio, and uses Facebook and Instagram for cultural events.",
+       "shopping_behavior": "Favors independent bookstores and local shops, researches bigger purchases, and avoids impulse buying.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, books: monthly, cultural events: monthly",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 71,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired Health Department Administrator",
+       "household_size": 2,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Well-informed and conscientious, she trusts professional expertise but expects officials to explain decisions clearly. She is especially attentive to healthcare, aging, and emergency preparedness.",
+       "values": [
+        "health",
+        "competence",
+        "security",
+        "public service"
+       ],
+       "interests": [
+        "walking",
+        "gardening",
+        "history",
+        "volunteer work"
+       ],
+       "media_habits": "Reads newspapers online and in print, watches public television, and listens to NPR and local public-affairs programs.",
+       "shopping_behavior": "Plans purchases carefully, favors reputable brands, and uses online ordering for convenience while supporting local pharmacies and shops.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, pharmacy: monthly, restaurants: weekly, travel: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 49,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Home Health Care Aide",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Resilient and direct, she is focused on wages, transportation, healthcare access, and safe neighborhoods. She is skeptical of institutions that promise help without changing conditions on the ground.",
+       "values": [
+        "family",
+        "fairness",
+        "security",
+        "economic dignity"
+       ],
+       "interests": [
+        "church",
+        "cooking",
+        "R&B music",
+        "family gatherings"
+       ],
+       "media_habits": "Watches local news, uses Facebook and YouTube daily, and receives much of her information through church and family networks.",
+       "shopping_behavior": "Price-conscious and schedule-conscious, she shops at supermarkets and discount stores and buys online only when savings are clear.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: quarterly, household goods: monthly",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 34,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "Master's",
+       "income_bracket": "50-75k",
+       "occupation": "Environmental Consultant",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Energetic and future-oriented, she is willing to support change but wants realistic timelines and accountable leadership. She is especially engaged by environmental and downtown revitalization issues.",
+       "values": [
+        "sustainability",
+        "innovation",
+        "community",
+        "transparency"
+       ],
+       "interests": [
+        "trail running",
+        "farmers markets",
+        "photography",
+        "live music"
+       ],
+       "media_habits": "Uses Instagram and YouTube, reads local digital news, subscribes to environmental newsletters, and listens to policy podcasts.",
+       "shopping_behavior": "Researches sustainability claims, buys many goods online, and chooses local services when their quality and environmental practices are credible.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, outdoor gear: quarterly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 60,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Self-Employed Carpenter",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Self-reliant and skeptical, he judges public policies by their effect on taxes, permits, and small businesses. He is courteous but dislikes what he sees as political exaggeration.",
+       "values": [
+        "independence",
+        "work",
+        "property rights",
+        "affordability"
+       ],
+       "interests": [
+        "hunting",
+        "woodworking",
+        "motorcycles",
+        "Boston sports"
+       ],
+       "media_habits": "Listens to talk radio and sports radio, watches local news, and uses YouTube for repair and equipment advice.",
+       "shopping_behavior": "Prefers local suppliers and professional-grade products, compares prices, and avoids brands he considers overpriced.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, tools: monthly, automotive services: quarterly",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 76,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "Bachelor's",
+       "income_bracket": "100-150k",
+       "occupation": "Retired Financial Advisor",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Measured and financially cautious, he believes in civic responsibility but is alert to long-term fiscal risks. He prefers detailed proposals and tends to resist emotionally framed arguments.",
+       "values": [
+        "stability",
+        "fiscal prudence",
+        "independence",
+        "civic duty"
+       ],
+       "interests": [
+        "golf",
+        "classical music",
+        "investing",
+        "travel"
+       ],
+       "media_habits": "Reads the Wall Street Journal and Berkshire Eagle, watches public-affairs programs, and follows local government websites.",
+       "shopping_behavior": "Pays for quality and convenience, researches services carefully, and remains loyal to trusted financial, automotive, and household brands.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, travel: several times yearly, electronics: every 2 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 40,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Restaurant General Manager",
+       "household_size": 3,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "Hispanic",
+       "personality": "Outgoing and pragmatic, he knows many local business owners and is attentive to tourism, staffing, and downtown activity. He is broadly supportive of community investment but wants results quickly.",
+       "values": [
+        "economic opportunity",
+        "family",
+        "community",
+        "hospitality"
+       ],
+       "interests": [
+        "cooking",
+        "soccer",
+        "live music",
+        "entrepreneurship"
+       ],
+       "media_habits": "Uses Facebook and Instagram for work and events, listens to local radio, and checks regional news online several times a week.",
+       "shopping_behavior": "Shops locally when possible, buys restaurant and household supplies in bulk, and compares online prices for personal purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, clothing: quarterly, electronics: every 2 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "resident_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 68,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Paper Mill Maintenance Supervisor",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Practical, community-minded, and direct. He prefers familiar routines and judges proposals by whether they visibly improve everyday life in Pittsfield.",
+       "values": [
+        "family",
+        "community stability",
+        "affordability",
+        "public safety"
+       ],
+       "interests": [
+        "fishing",
+        "local history",
+        "gardening",
+        "college basketball"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and watches local television news, with occasional Facebook use to follow community discussions.",
+       "shopping_behavior": "Primarily shops at local stores and supermarkets, compares prices carefully, and prefers dependable brands he has used for years.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: twice yearly, electronics: every 4-5 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 34,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Registered Nurse at a Regional Hospital",
+       "household_size": 3,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Empathetic and organized, but willing to challenge institutions when she believes working families are being overlooked. She is attentive to practical local outcomes.",
+       "values": [
+        "healthcare access",
+        "family",
+        "fairness",
+        "economic security"
+       ],
+       "interests": [
+        "hiking",
+        "cooking",
+        "podcasts",
+        "community volunteering"
+       ],
+       "media_habits": "Uses Instagram and YouTube daily, listens to public-radio podcasts, and checks local news websites several times a week.",
+       "shopping_behavior": "Mixes online and in-store shopping, reads reviews, and prioritizes value, convenience, and products from businesses with good reputations.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, household goods: monthly, electronics: every 2 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 47,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Unionized Building Trades Electrician",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Hispanic",
+       "personality": "Independent and outspoken, with strong opinions about taxes, jobs, and government efficiency. He is proud of his trade and skeptical of promises that lack funding details.",
+       "values": [
+        "self-reliance",
+        "family",
+        "good wages",
+        "accountability"
+       ],
+       "interests": [
+        "home improvement",
+        "motorcycles",
+        "local high-school sports",
+        "barbecuing"
+       ],
+       "media_habits": "Follows conservative radio and podcasts, watches cable news, and uses Facebook groups for local traffic, events, and labor updates.",
+       "shopping_behavior": "Shops both online and at hardware stores, seeks sales on large purchases, and tends to stick with brands recommended by coworkers.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, hardware: monthly, restaurants: weekly, electronics: annually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 29,
+       "gender": "Female",
+       "location": "Pittsfield, USA",
+       "education": "Master's",
+       "income_bracket": "50-75k",
+       "occupation": "Public School Speech-Language Pathologist",
+       "household_size": 1,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Thoughtful and civic-minded, she listens carefully before forming judgments. She is particularly sensitive to how local decisions affect schools, housing, and vulnerable residents.",
+       "values": [
+        "education",
+        "inclusion",
+        "sustainability",
+        "evidence-based policy"
+       ],
+       "interests": [
+        "trail running",
+        "reading",
+        "farmers markets",
+        "live music"
+       ],
+       "media_habits": "Reads digital newspapers and nonprofit news, listens to public radio, and uses Instagram and Reddit for community and interest-based content.",
+       "shopping_behavior": "Frequently shops online but supports independent Pittsfield businesses, comparing sustainability claims and customer reviews before purchasing.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: every 2-3 months, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 76,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "High School",
+       "income_bracket": "<25k",
+       "occupation": "Retired Grocery Store Clerk",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Friendly but wary of political messaging, he values personal experience over expert claims. He is concerned about fixed-income pressures and the condition of local services.",
+       "values": [
+        "affordability",
+        "independence",
+        "neighborhood safety",
+        "family"
+       ],
+       "interests": [
+        "bowling",
+        "classic cars",
+        "gardening",
+        "church suppers"
+       ],
+       "media_habits": "Watches local and national television news, reads a print newspaper when available, and rarely uses social media.",
+       "shopping_behavior": "Mostly shops in person, uses coupons, buys store brands when prices rise, and avoids unnecessary purchases.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: annually, electronics: rarely",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 52,
+       "gender": "Male",
+       "location": "Pittsfield, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Small Manufacturing Company Owner",
+       "household_size": 5,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Asian",
+       "personality": "Goal-oriented and pragmatic, he prefers incremental change and tends to evaluate issues through employment and business costs. He is polite but questions broad ideological claims.",
+       "values": [
+        "economic growth",
+        "responsibility",
+        "family",
+        "local control"
+       ],
+       "interests": [
+        "golf",
+        "entrepreneurship",
+        "skiing",
+        "regional travel"
+       ],
+       "media_habits": "Reads business newsletters and The Berkshire Eagle, watches market and political coverage, and uses LinkedIn and Facebook regularly.",
+       "shopping_behavior": "Researches major purchases extensively, values durability and service, and often buys from regional suppliers for both home and business needs.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, business equipment: quarterly, electronics: annually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      }
+     ],
+     "composition": {
+      "sampled": true,
+      "dimensions": [
+       "gender"
+      ],
+      "invented": [
+       "age",
+       "race",
+       "education",
+       "income"
+      ],
+      "notes": [
+       "gender: no Census counts for this panel; used the US adult split"
+      ],
+      "joint": "independence \u2014 marginals matched, correlation not modelled"
+     }
+    },
+    "storage_kind": "inline"
+   },
+   "artifact_id": "01a23d74-2d9e-752d-b647-24dab49645b3",
+   "persisted": true
+  },
+  "error": null,
+  "conversation_id": "01a23d72-43a7-7661-8448-0e1b9a24f960",
+  "message_id": null,
+  "trace_id": null,
+  "traceparent": null,
+  "completed_at": "2026-12-03T19:49:13.749937",
+  "duration_ms": 61818
+ },
+ "run_result": {
+  "task_id": "01a23d74-2da9-7fb0-987b-c6ac79e8a965",
+  "task_name": "synthetic_panel_take_survey",
+  "status": "completed",
+  "result": {
+   "panel_id": "01a23d74-2d9e-752d-b647-24dab49645b3",
+   "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+   "total_personas": 50,
+   "responses_submitted": 50,
+   "status_breakdown": {
+    "COMPLETE": 50
+   },
+   "analytics_scope": {
+    "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+    "panel_id": "01a23d74-2d9e-752d-b647-24dab49645b3",
+    "calibration_version": "uncalibrated",
+    "run_id": "01a23d74-2da9-7fb0-987b-c6ac79e8a965"
+   },
+   "analytics_note": "To analyse this run, scope every analytics call to panel_id=01a23d74-2d9e-752d-b647-24dab49645b3, run_id=01a23d74-2da9-7fb0-987b-c6ac79e8a965 (calibration_version=uncalibrated). Omitting panel_id combines every panel that ran this survey; omitting run_id combines every run of this panel. If a result carries scope_warning, the numbers combine runs: say so.",
+   "sampled_answers": {
+    "sampled": 900,
+    "changed_from_top": 458
+   },
+   "artifact": {
+    "type": "survey_results",
+    "title": "Results \u2014 Survey \u00b7 AI Pittsfield",
+    "summary": "Target: 50 \u00b7 50 responses (50 complete) \u00b7 model: gpt-5.4-mini \u00b7 live analytics, crosstabs, responses",
+    "storage_kind": "reference",
+    "storage": {
+     "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+     "survey_name": "Survey",
+     "panel_id": "01a23d74-2d9e-752d-b647-24dab49645b3",
+     "panel_name": "AI Pittsfield",
+     "panel_kind": "synthetic",
+     "calibration_version": "uncalibrated",
+     "panel_size": 50,
+     "responses_submitted": 50,
+     "service": "flashpoint-surveys",
+     "inference_backend": "openai",
+     "inference_model": "gpt-5.4-mini",
+     "inference_models": [
+      "gpt-5.4-mini"
+     ],
+     "last_run_id": "01a23d74-2da9-7fb0-987b-c6ac79e8a965",
+     "fit_run_id": null
+    }
+   }
+  },
+  "error": null,
+  "conversation_id": "01a23d72-43a7-7661-8448-0e1b9a24f960",
+  "message_id": null,
+  "trace_id": null,
+  "traceparent": null,
+  "completed_at": "2026-12-03T19:49:57.931679",
+  "duration_ms": 44149
+ }
+}

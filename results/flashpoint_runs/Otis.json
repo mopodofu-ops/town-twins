@@ -1,0 +1,2480 @@
+{
+ "panel_id": "01a23d6b-5cb5-790a-b24e-ec03a550ce85",
+ "create_result": {
+  "task_id": "01a23d6a-7d7f-7681-8fea-6406b5b50314",
+  "task_name": "create_panel",
+  "status": "completed",
+  "result": {
+   "panel_id": "01a23d6b-5cb5-790a-b24e-ec03a550ce85",
+   "name": "AI Otis",
+   "num_respondents": 50,
+   "summary": "Panel 'AI Otis': 50/50 personas generated\nAge range: 22-84, median 55\nGender: Male: 25, Female: 25\nIncome: 50-75k: 16, 75-100k: 14, 25-50k: 11, 100-150k: 5, <25k: 4\nTop locations: Otis, USA (50)\nTop roles: Construction project manager (2), Environmental consultant (2), Outdoor Recreation Assistant (1), Retired Civil Engineer (1), Public School Speech-Language Pathologist (1)\nCOMPOSITION: sampled to real population marginals on gender. Invented by the generator, not sampled: age, race, education, income. Do not describe the panel as matching Census data on those. independence \u2014 marginals matched, correlation not modelled. Caveats: gender: no Census counts for this panel; used the US adult split.",
+   "composition": {
+    "sampled": true,
+    "dimensions": [
+     "gender"
+    ],
+    "invented": [
+     "age",
+     "race",
+     "education",
+     "income"
+    ],
+    "notes": [
+     "gender: no Census counts for this panel; used the US adult split"
+    ],
+    "joint": "independence \u2014 marginals matched, correlation not modelled"
+   },
+   "brief_check": null,
+   "brief_check_text": null,
+   "sample_personas": [
+    {
+     "age": 24,
+     "gender": "Male",
+     "location": "Otis, USA",
+     "education": "Some College",
+     "income_bracket": "<25k",
+     "occupation": "Outdoor Recreation Assistant",
+     "household_size": 2,
+     "marital_status": "Single",
+     "children": false,
+     "ethnicity": "Caucasian",
+     "personality": "Friendly and practical, he enjoys meeting visitors but is attentive to the limited opportunities available to young adults locally.",
+     "values": [
+      "community",
+      "independence",
+      "affordability",
+      "nature"
+     ],
+     "interests": [
+      "hiking",
+      "fishing",
+      "snowboarding",
+      "local music"
+     ],
+     "media_habits": "Uses Instagram, YouTube, and local Facebook groups daily and occasionally reads the Berkshire Eagle online.",
+     "shopping_behavior": "Shops online for specialty gear but buys groceries and basic items locally when convenient.",
+     "tech_adoption": "Early Adopter",
+     "brand_loyalty": "Low",
+     "purchase_frequency": "groceries: weekly, restaurants: monthly, outdoor gear: twice yearly, electronics: annually",
+     "survey_attitude": "Neutral",
+     "trust_level": "Moderate Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Independent"
+      },
+      {
+       "name": "residency_status",
+       "value": "Year-round resident"
+      },
+      {
+       "name": "voting_behavior",
+       "value": "Regular local and general-election voter"
+      }
+     ]
+    },
+    {
+     "age": 67,
+     "gender": "Male",
+     "location": "Otis, USA",
+     "education": "Bachelor's",
+     "income_bracket": "50-75k",
+     "occupation": "Retired Civil Engineer",
+     "household_size": 2,
+     "marital_status": "Married",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Orderly and fiscally conservative, he prefers gradual change and values responsible town administration.",
+     "values": [
+      "fiscal responsibility",
+      "property rights",
+      "stability",
+      "public safety"
+     ],
+     "interests": [
+      "woodworking",
+      "golf",
+      "gardening",
+      "local history"
+     ],
+     "media_habits": "Watches Fox News and public television, reads the Berkshire Eagle in print, and follows town notices online.",
+     "shopping_behavior": "Compares prices carefully and favors established local businesses for services and household purchases.",
+     "tech_adoption": "Mainstream",
+     "brand_loyalty": "High",
+     "purchase_frequency": "groceries: weekly, restaurants: twice monthly, home improvement: monthly, electronics: every three years",
+     "survey_attitude": "Skeptical",
+     "trust_level": "Low Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Republican"
+      },
+      {
+       "name": "residency_status",
+       "value": "Year-round resident"
+      },
+      {
+       "name": "voting_behavior",
+       "value": "Regular local and general-election voter"
+      }
+     ]
+    },
+    {
+     "age": 42,
+     "gender": "Female",
+     "location": "Otis, USA",
+     "education": "Master's",
+     "income_bracket": "75-100k",
+     "occupation": "Public School Speech-Language Pathologist",
+     "household_size": 4,
+     "marital_status": "Married",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Empathetic and organized, she looks for evidence while remaining strongly focused on children and community services.",
+     "values": [
+      "education",
+      "family",
+      "inclusion",
+      "health"
+     ],
+     "interests": [
+      "reading",
+      "running",
+      "school activities",
+      "cooking"
+     ],
+     "media_habits": "Reads the Berkshire Eagle and NPR newsletters, uses Facebook community groups, and streams shows in the evenings.",
+     "shopping_behavior": "Plans purchases around family needs, using both local stores and online retailers after checking reviews.",
+     "tech_adoption": "Mainstream",
+     "brand_loyalty": "Medium",
+     "purchase_frequency": "groceries: weekly, restaurants: weekly, children's items: monthly, electronics: annually",
+     "survey_attitude": "Agreeable",
+     "trust_level": "High Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Democrat"
+      },
+      {
+       "name": "residency_status",
+       "value": "Year-round resident"
+      },
+      {
+       "name": "voting_behavior",
+       "value": "Regular local and general-election voter"
+      }
+     ]
+    },
+    {
+     "age": 73,
+     "gender": "Female",
+     "location": "Otis, USA",
+     "education": "High School",
+     "income_bracket": "25-50k",
+     "occupation": "Retired Medical Receptionist",
+     "household_size": 1,
+     "marital_status": "Widowed",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Warm but cautious, she is protective of older residents and dislikes decisions made without local consultation.",
+     "values": [
+      "security",
+      "affordability",
+      "family",
+      "community"
+     ],
+     "interests": [
+      "birdwatching",
+      "church events",
+      "quilting",
+      "gardening"
+     ],
+     "media_habits": "Watches local and national television news, reads a weekly newspaper, and uses Facebook to keep up with relatives.",
+     "shopping_behavior": "Mostly shops in person, seeks senior discounts, and limits discretionary purchases.",
+     "tech_adoption": "Late Adopter",
+     "brand_loyalty": "Medium",
+     "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: twice yearly, electronics: every five years",
+     "survey_attitude": "Neutral",
+     "trust_level": "Moderate Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Independent"
+      },
+      {
+       "name": "residency_status",
+       "value": "Year-round resident"
+      },
+      {
+       "name": "voting_behavior",
+       "value": "Regular local and general-election voter"
+      }
+     ]
+    },
+    {
+     "age": 35,
+     "gender": "Male",
+     "location": "Otis, USA",
+     "education": "Bachelor's",
+     "income_bracket": "75-100k",
+     "occupation": "Insurance Claims Adjuster",
+     "household_size": 3,
+     "marital_status": "Partnered",
+     "children": true,
+     "ethnicity": "African American",
+     "personality": "Direct and pragmatic, he appreciates efficient government and pays close attention to taxes, roads, and emergency services.",
+     "values": [
+      "fairness",
+      "economic security",
+      "family",
+      "accountability"
+     ],
+     "interests": [
+      "basketball",
+      "barbecuing",
+      "home repair",
+      "podcasts"
+     ],
+     "media_habits": "Uses YouTube, Reddit, and Facebook groups, while listening to news and sports podcasts during his commute.",
+     "shopping_behavior": "Researches major purchases online and uses coupons for groceries and household supplies.",
+     "tech_adoption": "Early Adopter",
+     "brand_loyalty": "Low",
+     "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, electronics: annually",
+     "survey_attitude": "Neutral",
+     "trust_level": "Low Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Democrat"
+      },
+      {
+       "name": "residency_status",
+       "value": "Year-round resident"
+      },
+      {
+       "name": "voting_behavior",
+       "value": "Regular local and general-election voter"
+      }
+     ]
+    }
+   ],
+   "artifact": {
+    "type": "panel",
+    "title": "AI Otis",
+    "summary": "50 personas",
+    "storage": {
+     "panel_id": "01a23d6a-7d89-7c13-a668-eddd68bca3ae",
+     "personas": [
+      {
+       "age": 24,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "Some College",
+       "income_bracket": "<25k",
+       "occupation": "Outdoor Recreation Assistant",
+       "household_size": 2,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Friendly and practical, he enjoys meeting visitors but is attentive to the limited opportunities available to young adults locally.",
+       "values": [
+        "community",
+        "independence",
+        "affordability",
+        "nature"
+       ],
+       "interests": [
+        "hiking",
+        "fishing",
+        "snowboarding",
+        "local music"
+       ],
+       "media_habits": "Uses Instagram, YouTube, and local Facebook groups daily and occasionally reads the Berkshire Eagle online.",
+       "shopping_behavior": "Shops online for specialty gear but buys groceries and basic items locally when convenient.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, outdoor gear: twice yearly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Regular local and general-election voter"
+        }
+       ]
+      },
+      {
+       "age": 67,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired Civil Engineer",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Orderly and fiscally conservative, he prefers gradual change and values responsible town administration.",
+       "values": [
+        "fiscal responsibility",
+        "property rights",
+        "stability",
+        "public safety"
+       ],
+       "interests": [
+        "woodworking",
+        "golf",
+        "gardening",
+        "local history"
+       ],
+       "media_habits": "Watches Fox News and public television, reads the Berkshire Eagle in print, and follows town notices online.",
+       "shopping_behavior": "Compares prices carefully and favors established local businesses for services and household purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, home improvement: monthly, electronics: every three years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Regular local and general-election voter"
+        }
+       ]
+      },
+      {
+       "age": 42,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Public School Speech-Language Pathologist",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Empathetic and organized, she looks for evidence while remaining strongly focused on children and community services.",
+       "values": [
+        "education",
+        "family",
+        "inclusion",
+        "health"
+       ],
+       "interests": [
+        "reading",
+        "running",
+        "school activities",
+        "cooking"
+       ],
+       "media_habits": "Reads the Berkshire Eagle and NPR newsletters, uses Facebook community groups, and streams shows in the evenings.",
+       "shopping_behavior": "Plans purchases around family needs, using both local stores and online retailers after checking reviews.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, children's items: monthly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Regular local and general-election voter"
+        }
+       ]
+      },
+      {
+       "age": 73,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Medical Receptionist",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Warm but cautious, she is protective of older residents and dislikes decisions made without local consultation.",
+       "values": [
+        "security",
+        "affordability",
+        "family",
+        "community"
+       ],
+       "interests": [
+        "birdwatching",
+        "church events",
+        "quilting",
+        "gardening"
+       ],
+       "media_habits": "Watches local and national television news, reads a weekly newspaper, and uses Facebook to keep up with relatives.",
+       "shopping_behavior": "Mostly shops in person, seeks senior discounts, and limits discretionary purchases.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: twice yearly, electronics: every five years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Regular local and general-election voter"
+        }
+       ]
+      },
+      {
+       "age": 35,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Insurance Claims Adjuster",
+       "household_size": 3,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Direct and pragmatic, he appreciates efficient government and pays close attention to taxes, roads, and emergency services.",
+       "values": [
+        "fairness",
+        "economic security",
+        "family",
+        "accountability"
+       ],
+       "interests": [
+        "basketball",
+        "barbecuing",
+        "home repair",
+        "podcasts"
+       ],
+       "media_habits": "Uses YouTube, Reddit, and Facebook groups, while listening to news and sports podcasts during his commute.",
+       "shopping_behavior": "Researches major purchases online and uses coupons for groceries and household supplies.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Regular local and general-election voter"
+        }
+       ]
+      },
+      {
+       "age": 59,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Self-Employed Building Contractor",
+       "household_size": 3,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent-minded and blunt, he trusts personal experience more than official statements and values low regulation.",
+       "values": [
+        "self-reliance",
+        "property rights",
+        "work ethic",
+        "local control"
+       ],
+       "interests": [
+        "hunting",
+        "trucks",
+        "ice fishing",
+        "home renovation"
+       ],
+       "media_habits": "Listens to talk radio, watches cable news, and participates in local Facebook discussions but rarely reads national outlets.",
+       "shopping_behavior": "Buys tools and materials from familiar suppliers and is willing to pay more for durable products.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, building supplies: weekly, electronics: every two years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Regular local and general-election voter"
+        }
+       ]
+      },
+      {
+       "age": 29,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Freelance Graphic Designer",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Creative and open-minded, she values the town's quiet character while wanting better broadband and more cultural activity.",
+       "values": [
+        "creativity",
+        "sustainability",
+        "community",
+        "flexibility"
+       ],
+       "interests": [
+        "illustration",
+        "yoga",
+        "farmers markets",
+        "live music"
+       ],
+       "media_habits": "Uses Instagram, TikTok, podcasts, and streaming services daily and follows Berkshire-area news online.",
+       "shopping_behavior": "Shops online for design supplies and clothing, but intentionally supports independent local businesses.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: monthly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Regular local and general-election voter"
+        }
+       ]
+      },
+      {
+       "age": 76,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "Some College",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Municipal Highway Worker",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Steady and neighborly, he is proud of practical public work and skeptical of plans that seem costly or distant from town needs.",
+       "values": [
+        "reliability",
+        "community",
+        "fiscal restraint",
+        "tradition"
+       ],
+       "interests": [
+        "hunting",
+        "fishing",
+        "classic cars",
+        "watching baseball"
+       ],
+       "media_habits": "Reads the Berkshire Eagle, watches television news, and relies on word of mouth at the diner and senior center.",
+       "shopping_behavior": "Prefers familiar stores and local service providers, buying only after comparing prices.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, automotive service: quarterly, electronics: rarely",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Regular local and general-election voter"
+        }
+       ]
+      },
+      {
+       "age": 51,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Hospital Administrator",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Asian",
+       "personality": "Analytical and civic-minded, she balances professional confidence with concern about healthcare access and school quality.",
+       "values": [
+        "education",
+        "health",
+        "competence",
+        "family"
+       ],
+       "interests": [
+        "hiking",
+        "piano",
+        "volunteering",
+        "travel"
+       ],
+       "media_habits": "Reads national newspapers and the Berkshire Eagle online, listens to NPR, and uses LinkedIn and Facebook.",
+       "shopping_behavior": "Researches quality carefully, buys household staples online, and supports local restaurants and farms.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, travel: twice yearly, electronics: every two years",
+       "survey_attitude": "Neutral",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Regular local and general-election voter"
+        }
+       ]
+      },
+      {
+       "age": 63,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Real Estate Broker",
+       "household_size": 2,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Sociable and entrepreneurial, she favors growth that protects property values and the town's rural character.",
+       "values": [
+        "economic opportunity",
+        "property ownership",
+        "community",
+        "independence"
+       ],
+       "interests": [
+        "real estate",
+        "gardening",
+        "skiing",
+        "local restaurants"
+       ],
+       "media_habits": "Uses Facebook and real-estate platforms heavily, reads local news online, and watches business news.",
+       "shopping_behavior": "Shops locally when possible but orders specialty clothing, furnishings, and professional supplies online.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, home furnishings: quarterly, electronics: annually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Regular local and general-election voter"
+        }
+       ]
+      },
+      {
+       "age": 22,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "Some College",
+       "income_bracket": "<25k",
+       "occupation": "Part-Time Caf\u00e9 Server",
+       "household_size": 3,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Hispanic",
+       "personality": "Energetic and socially aware, she wants more opportunities for young people and worries about transportation and housing costs.",
+       "values": [
+        "affordability",
+        "opportunity",
+        "inclusion",
+        "environment"
+       ],
+       "interests": [
+        "music",
+        "photography",
+        "hiking",
+        "social media"
+       ],
+       "media_habits": "Uses TikTok, Instagram, Spotify, and YouTube throughout the day and rarely reads print news.",
+       "shopping_behavior": "Price-checks online, buys secondhand clothing, and spends modestly at caf\u00e9s and convenience stores.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: monthly, electronics: every two years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Occasional voter who voted in the 2024 presidential election"
+        }
+       ]
+      },
+      {
+       "age": 81,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired College Professor",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Reflective and well-read, he favors public investment but questions simplistic political claims from either party.",
+       "values": [
+        "learning",
+        "civic responsibility",
+        "democracy",
+        "conservation"
+       ],
+       "interests": [
+        "history",
+        "classical music",
+        "birdwatching",
+        "reading"
+       ],
+       "media_habits": "Reads several newspapers, listens to public radio, and uses email and online town forums regularly.",
+       "shopping_behavior": "Buys books and household goods online while using local businesses for food and services.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, books: monthly, electronics: every three years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Regular local and general-election voter"
+        }
+       ]
+      },
+      {
+       "age": 46,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Home Health Aide",
+       "household_size": 5,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Resilient and family-centered, she is concerned with everyday costs and dependable roads, schools, and emergency response.",
+       "values": [
+        "family",
+        "security",
+        "affordability",
+        "hard work"
+       ],
+       "interests": [
+        "baking",
+        "church activities",
+        "gardening",
+        "country music"
+       ],
+       "media_habits": "Watches local television news, uses Facebook, and listens to radio while working and driving.",
+       "shopping_behavior": "Uses discount stores and coupons, with occasional online ordering for children's necessities.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: twice weekly, restaurants: monthly, children's clothing: quarterly, electronics: every three years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Regular local and general-election voter"
+        }
+       ]
+      },
+      {
+       "age": 38,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Environmental Consultant",
+       "household_size": 3,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Thoughtful and evidence-oriented, she is enthusiastic about conservation but tries to understand the financial effects on residents.",
+       "values": [
+        "conservation",
+        "science",
+        "family",
+        "long-term planning"
+       ],
+       "interests": [
+        "kayaking",
+        "trail running",
+        "gardening",
+        "volunteering"
+       ],
+       "media_habits": "Reads environmental and local news newsletters, listens to podcasts, and uses Instagram and community forums.",
+       "shopping_behavior": "Favors sustainable goods, buys many items online, and pays a premium for durable products.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, outdoor equipment: twice yearly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Regular local and general-election voter"
+        }
+       ]
+      },
+      {
+       "age": 58,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Landscape and Tree-Care Business Owner",
+       "household_size": 2,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Self-reliant and outspoken, he believes residents should solve problems locally rather than depend on state or federal programs.",
+       "values": [
+        "independence",
+        "work ethic",
+        "property rights",
+        "local control"
+       ],
+       "interests": [
+        "landscaping",
+        "motorcycles",
+        "hunting",
+        "country fairs"
+       ],
+       "media_habits": "Listens to conservative radio and podcasts, watches cable news, and reads local Facebook posts.",
+       "shopping_behavior": "Buys equipment from trusted suppliers and is willing to travel for better prices on large purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, work equipment: monthly, electronics: every two years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Regular local and general-election voter"
+        }
+       ]
+      },
+      {
+       "age": 31,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Software Product Manager",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Asian",
+       "personality": "Curious and pragmatic, he appreciates rural life but expects transparent administration and reliable high-speed internet.",
+       "values": [
+        "innovation",
+        "transparency",
+        "work-life balance",
+        "quality of life"
+       ],
+       "interests": [
+        "cycling",
+        "technology",
+        "cooking",
+        "board games"
+       ],
+       "media_habits": "Reads digital newspapers, Reddit, and technology newsletters, and streams podcasts and news daily.",
+       "shopping_behavior": "Does extensive online research, buys most electronics online, and spends selectively at local businesses.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, cycling equipment: quarterly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Regular local and general-election voter"
+        }
+       ]
+      },
+      {
+       "age": 70,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Long-Haul Truck Driver",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Plainspoken and skeptical, he values personal freedom and tends to judge policies by their effect on taxes and fuel costs.",
+       "values": [
+        "freedom",
+        "affordability",
+        "patriotism",
+        "family"
+       ],
+       "interests": [
+        "classic trucks",
+        "fishing",
+        "baseball",
+        "barbecuing"
+       ],
+       "media_habits": "Watches cable news and sports, listens to talk radio, and uses Facebook mainly to follow family and local events.",
+       "shopping_behavior": "Prefers in-person shopping and familiar brands, but carefully compares prices for large purchases.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, automotive service: quarterly, electronics: every four years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Regular local and general-election voter"
+        }
+       ]
+      },
+      {
+       "age": 49,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Library Director",
+       "household_size": 3,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Patient and community-oriented, she supports shared civic institutions and prefers practical compromise over partisan conflict.",
+       "values": [
+        "accessibility",
+        "education",
+        "community",
+        "fairness"
+       ],
+       "interests": [
+        "books",
+        "crafts",
+        "local theater",
+        "walking"
+       ],
+       "media_habits": "Reads the Berkshire Eagle and library publications, listens to public radio, and uses Facebook and email newsletters.",
+       "shopping_behavior": "Combines local shopping with online ordering and is willing to pay for independent booksellers and makers.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, books: monthly, clothing: quarterly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Regular local and general-election voter"
+        }
+       ]
+      },
+      {
+       "age": 66,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "Bachelor's",
+       "income_bracket": "100-150k",
+       "occupation": "Retired Financial Analyst",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent and financially careful, she values natural beauty and efficient services but resists unnecessary public spending.",
+       "values": [
+        "financial prudence",
+        "conservation",
+        "privacy",
+        "stability"
+       ],
+       "interests": [
+        "tennis",
+        "gardening",
+        "travel",
+        "investing"
+       ],
+       "media_habits": "Reads financial publications and the Berkshire Eagle online, watches public television, and follows local forums.",
+       "shopping_behavior": "Buys quality products after detailed comparisons and supports local restaurants and artisans.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, travel: quarterly, electronics: every two years",
+       "survey_attitude": "Neutral",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        },
+        {
+         "name": "residency_status",
+         "value": "Part-time/second-home resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Regular general-election voter; less involved in town meetings"
+        }
+       ]
+      },
+      {
+       "age": 27,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "Bachelor's",
+       "income_bracket": "25-50k",
+       "occupation": "Veterinary Technician",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Hispanic",
+       "personality": "Compassionate and energetic, she cares about animals, affordable housing, and making the town welcoming to younger workers.",
+       "values": [
+        "animal welfare",
+        "affordability",
+        "inclusion",
+        "community"
+       ],
+       "interests": [
+        "dogs",
+        "hiking",
+        "volunteering",
+        "cooking"
+       ],
+       "media_habits": "Uses Instagram, TikTok, podcasts, and local Facebook groups daily, with occasional online news reading.",
+       "shopping_behavior": "Shops at discount and local stores, buys pet supplies online, and looks for loyalty rewards.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, pet supplies: monthly, clothing: quarterly",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Occasional voter who voted in the 2024 presidential election"
+        }
+       ]
+      },
+      {
+       "age": 84,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Dairy Farmer",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Traditional and independent, he is proud of local self-sufficiency and wary of regulations he believes burden working landowners.",
+       "values": [
+        "tradition",
+        "self-reliance",
+        "land stewardship",
+        "family"
+       ],
+       "interests": [
+        "farming",
+        "maple sugaring",
+        "hunting",
+        "church activities"
+       ],
+       "media_habits": "Reads a local weekly paper, watches television news, and relies heavily on conversations with neighbors.",
+       "shopping_behavior": "Buys farm and household supplies locally, keeps purchases practical, and avoids frequent replacement of working goods.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, farm supplies: monthly, electronics: rarely",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Regular local and general-election voter"
+        }
+       ]
+      },
+      {
+       "age": 44,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "University Extension Educator",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Collaborative and evidence-driven, she is optimistic about civic problem-solving while recognizing the town's budget constraints.",
+       "values": [
+        "education",
+        "sustainability",
+        "family",
+        "public service"
+       ],
+       "interests": [
+        "gardening",
+        "cross-country skiing",
+        "cooking",
+        "community volunteering"
+       ],
+       "media_habits": "Reads public radio newsletters and local digital news, listens to podcasts, and uses Facebook community groups.",
+       "shopping_behavior": "Plans purchases, favors regional producers, and compares online reviews before buying durable goods.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, outdoor gear: annually, electronics: every two years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Regular local and general-election voter"
+        }
+       ]
+      },
+      {
+       "age": 57,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Regional Sales Representative",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Confident and sociable, he likes Otis's low-density character and believes residents should be cautious about expanding government services.",
+       "values": [
+        "independence",
+        "economic growth",
+        "property rights",
+        "stability"
+       ],
+       "interests": [
+        "golf",
+        "boating",
+        "hunting",
+        "local restaurants"
+       ],
+       "media_habits": "Uses Facebook and LinkedIn, watches business and political television, and listens to sports radio while driving.",
+       "shopping_behavior": "Uses trusted brands, shops both locally and online, and is willing to pay for convenience and reliability.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, electronics: every two years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Part-time/second-home resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Regular general-election voter; less involved in town meetings"
+        }
+       ]
+      },
+      {
+       "age": 72,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired municipal road-crew supervisor",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Practical, neighborly, and protective of local traditions. He prefers steady leadership and dislikes dramatic political rhetoric.",
+       "values": [
+        "community",
+        "fiscal responsibility",
+        "personal freedom",
+        "reliability"
+       ],
+       "interests": [
+        "fishing",
+        "woodworking",
+        "local history",
+        "gardening"
+       ],
+       "media_habits": "Reads the Berkshire Eagle and watches local television news, with occasional Facebook use.",
+       "shopping_behavior": "Shops locally when possible, compares prices on larger purchases, and rarely buys unfamiliar brands.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, hardware: monthly, restaurants: monthly, electronics: every 4-5 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 45,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Construction project manager",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent-minded and energetic, with a strong preference for practical solutions over ideological arguments. He is skeptical of policies that seem expensive or remote from town needs.",
+       "values": [
+        "self_reliance",
+        "family",
+        "affordability",
+        "property rights"
+       ],
+       "interests": [
+        "hiking",
+        "hockey",
+        "home renovation",
+        "camping"
+       ],
+       "media_habits": "Uses Facebook groups for local information, listens to conservative talk radio, and checks several online news sources.",
+       "shopping_behavior": "Researches major purchases online but favors regional businesses and contractors he already knows.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, sporting goods: quarterly, electronics: annually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 68,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Semi-retired self-employed logger",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Blunt, self-sufficient, and highly attached to rural life. He tends to challenge claims that conflict with his personal experience.",
+       "values": [
+        "independence",
+        "land stewardship",
+        "security",
+        "hard work"
+       ],
+       "interests": [
+        "hunting",
+        "trucks",
+        "maple sugaring",
+        "snowmobiling"
+       ],
+       "media_habits": "Watches cable news and outdoor programming, reads local newspapers, and rarely posts online.",
+       "shopping_behavior": "Prefers local hardware and farm-supply stores, buys durable products, and is highly price conscious.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, fuel: weekly, outdoor equipment: semiannually, restaurants: monthly",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 34,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Environmental consultant",
+       "household_size": 3,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Analytical and civic-minded, but cautious about simplistic environmental or economic claims. He wants local decisions backed by measurable evidence.",
+       "values": [
+        "sustainability",
+        "family",
+        "evidence",
+        "community"
+       ],
+       "interests": [
+        "trail running",
+        "birding",
+        "renewable energy",
+        "cooking"
+       ],
+       "media_habits": "Reads public-radio websites, local Facebook groups, and national news apps; streams podcasts during his commute.",
+       "shopping_behavior": "Usually shops online after comparing reviews, but deliberately supports Otis and Berkshire County businesses.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, outdoor gear: quarterly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 57,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Heating and plumbing contractor",
+       "household_size": 5,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Outgoing and service-oriented, with strong opinions about taxes, regulation, and the cost of maintaining a home. He is willing to listen but resists being lectured.",
+       "values": [
+        "family",
+        "competence",
+        "affordability",
+        "freedom"
+       ],
+       "interests": [
+        "fishing",
+        "motorcycles",
+        "barbecuing",
+        "local sports"
+       ],
+       "media_habits": "Listens to talk radio, watches evening news, and uses Facebook to keep up with customers and town events.",
+       "shopping_behavior": "Buys professional supplies from trusted local vendors and looks for sales on household goods.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, fuel: weekly, restaurants: weekly, tools: monthly",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 29,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "Master's",
+       "income_bracket": "50-75k",
+       "occupation": "Public-school speech-language pathologist",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Empathetic and organized, she pays close attention to how policies affect children, schools, and working families. She prefers evidence but is optimistic about civic cooperation.",
+       "values": [
+        "education",
+        "inclusion",
+        "health",
+        "community"
+       ],
+       "interests": [
+        "yoga",
+        "reading",
+        "farmers markets",
+        "volunteering"
+       ],
+       "media_habits": "Uses Instagram and Reddit, listens to public radio and podcasts, and follows local government updates online.",
+       "shopping_behavior": "Shops mostly online for convenience, reads sustainability information, and supports independent shops for gifts and food.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 63,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired insurance claims adjuster",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Measured and courteous, he values preparation and tends to evaluate candidates issue by issue. He is concerned about national polarization spilling into town government.",
+       "values": [
+        "stability",
+        "fairness",
+        "family",
+        "accountability"
+       ],
+       "interests": [
+        "golf",
+        "photography",
+        "history",
+        "volunteering"
+       ],
+       "media_habits": "Reads digital newspapers, watches network news, and participates in a small neighborhood email list.",
+       "shopping_behavior": "Compares prices online but favors reputable retailers and purchases replacement items before they are urgently needed.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, clothing: semiannually, electronics: every 3 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        }
+       ]
+      },
+      {
+       "age": 51,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Landscape maintenance business owner",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Hispanic",
+       "personality": "Entrepreneurial and personable, but impatient with bureaucracy. He emphasizes the cost of living and believes local officials should be directly accountable.",
+       "values": [
+        "hard work",
+        "family",
+        "opportunity",
+        "independence"
+       ],
+       "interests": [
+        "soccer",
+        "gardening",
+        "trucks",
+        "home improvement"
+       ],
+       "media_habits": "Uses YouTube and Facebook daily, watches Spanish- and English-language news, and follows local weather closely.",
+       "shopping_behavior": "Buys supplies in bulk, compares prices across stores, and relies on recommendations from other small-business owners.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, fuel: multiple times weekly, restaurants: weekly, equipment: quarterly",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 76,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired postal carrier",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Quiet, dependable, and deeply familiar with long-term residents across town. He favors continuity and is wary of rapid change.",
+       "values": [
+        "community",
+        "security",
+        "tradition",
+        "fairness"
+       ],
+       "interests": [
+        "gardening",
+        "birdwatching",
+        "crossword puzzles",
+        "veterans' events"
+       ],
+       "media_habits": "Reads a printed newspaper, watches local and national television news, and does not use social media.",
+       "shopping_behavior": "Shops at familiar local stores, uses coupons, and replaces products only when necessary.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, household goods: quarterly, electronics: rarely",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 39,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Healthcare practice manager",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Pragmatic and community-oriented, she is attentive to healthcare access, schools, and emergency services. She dislikes partisan conflict but votes consistently.",
+       "values": [
+        "family",
+        "health",
+        "competence",
+        "community"
+       ],
+       "interests": [
+        "skiing",
+        "baking",
+        "running",
+        "school activities"
+       ],
+       "media_habits": "Checks local Facebook groups and news apps, listens to podcasts, and watches streaming television in the evening.",
+       "shopping_behavior": "Combines online convenience with regular local shopping and pays more for products she believes are reliable.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 82,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "High School",
+       "income_bracket": "<25k",
+       "occupation": "Retired childcare aide",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Warm and socially connected, she values kindness and familiar routines. She tends to trust people she knows personally more than distant institutions.",
+       "values": [
+        "family",
+        "faith",
+        "neighborliness",
+        "security"
+       ],
+       "interests": [
+        "church activities",
+        "knitting",
+        "gardening",
+        "local fairs"
+       ],
+       "media_habits": "Watches daytime and evening television news, reads church bulletins, and has limited internet use.",
+       "shopping_behavior": "Shops in person, uses senior discounts, and relies on familiar brands and assistance from family.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: annually, electronics: rarely",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 48,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "College admissions counselor",
+       "household_size": 3,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Asian",
+       "personality": "Thoughtful and detail-oriented, she seeks nuance and dislikes broad political generalizations. She is especially concerned about education, housing, and maintaining a welcoming town.",
+       "values": [
+        "education",
+        "fairness",
+        "opportunity",
+        "cultural openness"
+       ],
+       "interests": [
+        "literature",
+        "cooking",
+        "tennis",
+        "travel"
+       ],
+       "media_habits": "Reads several digital newspapers, listens to public radio, and uses Instagram and local online forums.",
+       "shopping_behavior": "Researches extensively online, values quality and ethical sourcing, and supports independent restaurants and shops.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: monthly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 66,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Former dental office administrator",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Organized and candid, with a strong preference for responsible budgeting. She appreciates local institutions but questions promises that lack funding details.",
+       "values": [
+        "financial responsibility",
+        "family",
+        "health",
+        "stability"
+       ],
+       "interests": [
+        "antique collecting",
+        "walking",
+        "gardening",
+        "community theater"
+       ],
+       "media_habits": "Watches cable news, reads the Berkshire Eagle online, and uses Facebook to follow town organizations.",
+       "shopping_behavior": "Plans shopping trips carefully, uses loyalty programs, and buys higher-quality household goods when discounts are available.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, clothing: quarterly, home goods: semiannually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 31,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Nonprofit communications coordinator",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Expressive and socially engaged, she is motivated by fairness and environmental concerns. She is optimistic about local participation but critical of entrenched political habits.",
+       "values": [
+        "sustainability",
+        "equity",
+        "community",
+        "transparency"
+       ],
+       "interests": [
+        "kayaking",
+        "music",
+        "volunteering",
+        "photography"
+       ],
+       "media_habits": "Active on Instagram, TikTok, and local Facebook groups, while listening to podcasts and public radio most days.",
+       "shopping_behavior": "Shops online for convenience, buys secondhand frequently, and favors local businesses with transparent practices.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: monthly, electronics: every 2 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 59,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Part-time grocery cashier",
+       "household_size": 2,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Resilient and direct, she focuses on prices, transportation, and whether services actually work for working residents. She is wary of polished campaign messaging.",
+       "values": [
+        "affordability",
+        "family",
+        "honesty",
+        "security"
+       ],
+       "interests": [
+        "baking",
+        "television dramas",
+        "craft fairs",
+        "walking"
+       ],
+       "media_habits": "Watches local news and reality television, uses Facebook, and occasionally reads political posts shared by friends.",
+       "shopping_behavior": "Highly price conscious, uses coupons, buys store brands, and shops in person whenever possible.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: several times weekly, restaurants: monthly, clothing: semiannually, electronics: rarely",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        }
+       ]
+      },
+      {
+       "age": 70,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired elementary-school teacher",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Patient and civic-minded, she believes public institutions can work when residents participate. She is socially moderate and prefers respectful compromise.",
+       "values": [
+        "education",
+        "civility",
+        "community",
+        "service"
+       ],
+       "interests": [
+        "book clubs",
+        "gardening",
+        "walking",
+        "local arts"
+       ],
+       "media_habits": "Reads newspapers and public-radio newsletters, watches network news, and uses email and Facebook regularly.",
+       "shopping_behavior": "Plans purchases, supports local bookstores and farms, and pays for quality when it reduces waste.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, books: monthly, electronics: every 4 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 52,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Real-estate broker",
+       "household_size": 3,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Confident and personable, she knows the local housing market and prioritizes property values and predictable rules. She is skeptical of proposals she thinks could burden homeowners.",
+       "values": [
+        "property rights",
+        "prosperity",
+        "family",
+        "local control"
+       ],
+       "interests": [
+        "horseback riding",
+        "home design",
+        "golf",
+        "community fundraisers"
+       ],
+       "media_habits": "Uses Facebook and Instagram for work, follows business news, and watches evening cable news.",
+       "shopping_behavior": "Purchases premium products selectively, compares service providers, and prefers established local businesses.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, home furnishings: annually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 24,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "Some College",
+       "income_bracket": "<25k",
+       "occupation": "Childcare assistant",
+       "household_size": 3,
+       "marital_status": "Single",
+       "children": true,
+       "ethnicity": "Hispanic",
+       "personality": "Adaptable and ambitious, she is focused on affordable childcare, wages, and transportation. She is politically engaged online but still forming stable views on some local issues.",
+       "values": [
+        "family",
+        "affordability",
+        "opportunity",
+        "education"
+       ],
+       "interests": [
+        "music",
+        "dance",
+        "social media",
+        "cooking"
+       ],
+       "media_habits": "Uses TikTok, Instagram, and YouTube daily, with occasional local-news browsing on her phone.",
+       "shopping_behavior": "Mostly shops online or at discount stores, compares prices carefully, and buys secondhand clothing.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: monthly, electronics: every 2 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 74,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired motel housekeeper",
+       "household_size": 2,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Straightforward and independent, she values safety and low costs more than political labels. She is suspicious of claims from both parties and depends heavily on lived experience.",
+       "values": [
+        "security",
+        "affordability",
+        "family",
+        "honesty"
+       ],
+       "interests": [
+        "quilting",
+        "church suppers",
+        "gardening",
+        "television"
+       ],
+       "media_habits": "Watches cable news and local weather, listens to radio in the car, and uses Facebook occasionally.",
+       "shopping_behavior": "Shops at discount and local stores, buys familiar products, and avoids unnecessary subscriptions.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: annually, electronics: every 5 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 42,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Software product manager and seasonal resident",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Analytical and results-oriented, he spends part of the year in Otis and is attentive to broadband, taxes, and preserving the town's character. He challenges unsupported assumptions.",
+       "values": [
+        "innovation",
+        "privacy",
+        "family",
+        "fiscal responsibility"
+       ],
+       "interests": [
+        "cycling",
+        "technology",
+        "skiing",
+        "cooking"
+       ],
+       "media_habits": "Reads digital newspapers and technology newsletters, listens to podcasts, and participates in Otis community forums remotely.",
+       "shopping_behavior": "Researches extensively online, pays for convenience and quality, and uses local services during extended stays.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly while in town, restaurants: weekly while in town, electronics: quarterly, outdoor gear: semiannually",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        }
+       ]
+      },
+      {
+       "age": 61,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired state transportation engineer",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Methodical and reserved, he prefers competent administration and credible data. He is politically moderate and usually separates local concerns from national party conflict.",
+       "values": [
+        "competence",
+        "infrastructure",
+        "stability",
+        "public service"
+       ],
+       "interests": [
+        "canoeing",
+        "history",
+        "volunteering",
+        "home repair"
+       ],
+       "media_habits": "Reads the Berkshire Eagle and major newspapers online, watches public television, and checks town notices by email.",
+       "shopping_behavior": "Compares specifications and long-term costs, supports local tradespeople, and avoids impulse purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, tools: quarterly, electronics: every 3 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        }
+       ]
+      },
+      {
+       "age": 37,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Restaurant chef and co-owner",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Black",
+       "personality": "Creative, hardworking, and socially observant, he cares about small-business conditions and the availability of year-round jobs. He dislikes ideological certainty and wants practical results.",
+       "values": [
+        "entrepreneurship",
+        "community",
+        "fairness",
+        "creativity"
+       ],
+       "interests": [
+        "food",
+        "music",
+        "fishing",
+        "local events"
+       ],
+       "media_habits": "Uses Instagram and YouTube for work, listens to music and podcasts, and follows local business pages.",
+       "shopping_behavior": "Buys food and supplies from regional vendors, compares commercial prices, and supports independent restaurants.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: multiple times weekly, restaurants: weekly, clothing: quarterly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 68,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Retired municipal highway department supervisor",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Practical, steady, and community-minded; he prefers familiar solutions but listens respectfully to people with different views.",
+       "values": [
+        "self-reliance",
+        "public safety",
+        "community",
+        "fiscal responsibility"
+       ],
+       "interests": [
+        "fishing",
+        "woodworking",
+        "local history",
+        "hunting"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and local Facebook groups, watches evening cable news, and rarely uses national political podcasts.",
+       "shopping_behavior": "Mostly shops at nearby stores and hardware businesses, compares prices on larger purchases, and prefers brands he has used for years.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, hardware: monthly, restaurants: twice monthly, electronics: every 4-5 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "Very concerned about property taxes, road maintenance, and emergency services"
+        }
+       ]
+      },
+      {
+       "age": 42,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Elementary school teacher",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Organized and empathetic, she seeks practical compromise and is attentive to how town decisions affect families and schools.",
+       "values": [
+        "education",
+        "family",
+        "fairness",
+        "community"
+       ],
+       "interests": [
+        "hiking",
+        "gardening",
+        "reading",
+        "children's activities"
+       ],
+       "media_habits": "Uses Facebook and Instagram for local information, reads regional news online, and listens to public radio during her commute.",
+       "shopping_behavior": "Combines local shopping with online ordering, checks reviews carefully, and prioritizes dependable products over the absolute lowest price.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: every 2 months, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "Highly attentive to schools, childcare, road safety, and housing affordability"
+        }
+       ]
+      },
+      {
+       "age": 34,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Environmental consultant",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Asian",
+       "personality": "Analytical and independent, he wants evidence before accepting claims but is willing to change his mind when local facts are clear.",
+       "values": [
+        "environmental stewardship",
+        "evidence",
+        "independence",
+        "long-term planning"
+       ],
+       "interests": [
+        "cycling",
+        "birdwatching",
+        "camping",
+        "home improvement"
+       ],
+       "media_habits": "Reads digital newspapers and environmental newsletters, follows local forums, and uses YouTube for technical and civic content.",
+       "shopping_behavior": "Researches products extensively online, favors durable and energy-efficient goods, and supports small local businesses when prices are reasonable.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, outdoor equipment: quarterly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "Focused on lake health, conservation, broadband, and responsible development"
+        }
+       ]
+      },
+      {
+       "age": 76,
+       "gender": "Female",
+       "location": "Otis, USA",
+       "education": "Some College",
+       "income_bracket": "25-50k",
+       "occupation": "Retired medical office administrator",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Warm and observant, she is socially engaged but cautious about rapid change and political promises.",
+       "values": [
+        "family",
+        "stability",
+        "health",
+        "neighborliness"
+       ],
+       "interests": [
+        "knitting",
+        "church activities",
+        "birdwatching",
+        "baking"
+       ],
+       "media_habits": "Watches local television news, reads a weekly newspaper, and relies on telephone conversations and community bulletins for town information.",
+       "shopping_behavior": "Shops locally whenever possible, uses coupons, and tends to repurchase familiar household and personal-care brands.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "groceries: weekly, pharmacy items: monthly, restaurants: monthly, clothing: twice yearly",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "Very concerned about senior services, ambulance response, taxes, and road access"
+        }
+       ]
+      },
+      {
+       "age": 55,
+       "gender": "Male",
+       "location": "Otis, USA",
+       "education": "Bachelor's",
+       "income_bracket": "100-150k",
+       "occupation": "Construction project manager",
+       "household_size": 3,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Confident and direct, he values competence and dislikes what he sees as unnecessary bureaucracy.",
+       "values": [
+        "work ethic",
+        "property rights",
+        "family",
+        "accountability"
+       ],
+       "interests": [
+        "boating",
+        "golf",
+        "grilling",
+        "classic cars"
+       ],
+       "media_habits": "Follows regional talk radio, Facebook community groups, and several conservative news sites; he rarely reads national print media.",
+       "shopping_behavior": "Buys tools, vehicles, and outdoor equipment based on durability, often from local dealers, and is willing to pay more for service.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, home-improvement supplies: monthly, vehicles: every 6-8 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "Focused on taxes, zoning, property rights, road conditions, and local business regulation"
+        }
+       ]
+      }
+     ],
+     "composition": {
+      "sampled": true,
+      "dimensions": [
+       "gender"
+      ],
+      "invented": [
+       "age",
+       "race",
+       "education",
+       "income"
+      ],
+      "notes": [
+       "gender: no Census counts for this panel; used the US adult split"
+      ],
+      "joint": "independence \u2014 marginals matched, correlation not modelled"
+     }
+    },
+    "storage_kind": "inline"
+   },
+   "artifact_id": "01a23d6b-5c73-7aa0-acc7-036e18f18485",
+   "persisted": true
+  },
+  "error": null,
+  "conversation_id": "01a23d6a-7d7f-7681-8fea-63f1533b241f",
+  "message_id": null,
+  "trace_id": null,
+  "traceparent": null,
+  "completed_at": "2026-12-03T19:39:35.905616",
+  "duration_ms": 57048
+ },
+ "run_result": {
+  "task_id": "01a23d6b-5cbf-78d0-8218-d5a99b50be4e",
+  "task_name": "synthetic_panel_take_survey",
+  "status": "completed",
+  "result": {
+   "panel_id": "01a23d6b-5c73-7aa0-acc7-036e18f18485",
+   "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+   "total_personas": 50,
+   "responses_submitted": 50,
+   "status_breakdown": {
+    "COMPLETE": 50
+   },
+   "analytics_scope": {
+    "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+    "panel_id": "01a23d6b-5c73-7aa0-acc7-036e18f18485",
+    "calibration_version": "uncalibrated",
+    "run_id": "01a23d6b-5cbf-78d0-8218-d5a99b50be4e"
+   },
+   "analytics_note": "To analyse this run, scope every analytics call to panel_id=01a23d6b-5c73-7aa0-acc7-036e18f18485, run_id=01a23d6b-5cbf-78d0-8218-d5a99b50be4e (calibration_version=uncalibrated). Omitting panel_id combines every panel that ran this survey; omitting run_id combines every run of this panel. If a result carries scope_warning, the numbers combine runs: say so.",
+   "sampled_answers": {
+    "sampled": 900,
+    "changed_from_top": 463
+   },
+   "artifact": {
+    "type": "survey_results",
+    "title": "Results \u2014 Survey \u00b7 AI Otis",
+    "summary": "Target: 50 \u00b7 50 responses (50 complete) \u00b7 model: gpt-5.4-mini \u00b7 live analytics, crosstabs, responses",
+    "storage_kind": "reference",
+    "storage": {
+     "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+     "survey_name": "Survey",
+     "panel_id": "01a23d6b-5c73-7aa0-acc7-036e18f18485",
+     "panel_name": "AI Otis",
+     "panel_kind": "synthetic",
+     "calibration_version": "uncalibrated",
+     "panel_size": 50,
+     "responses_submitted": 50,
+     "service": "flashpoint-surveys",
+     "inference_backend": "openai",
+     "inference_model": "gpt-5.4-mini",
+     "inference_models": [
+      "gpt-5.4-mini"
+     ],
+     "last_run_id": "01a23d6b-5cbf-78d0-8218-d5a99b50be4e",
+     "fit_run_id": null
+    }
+   }
+  },
+  "error": null,
+  "conversation_id": "01a23d6a-7d7f-7681-8fea-63f1533b241f",
+  "message_id": null,
+  "trace_id": null,
+  "traceparent": null,
+  "completed_at": "2026-12-03T19:40:15.079691",
+  "duration_ms": 39069
+ }
+}

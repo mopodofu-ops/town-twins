@@ -1,0 +1,2656 @@
+{
+ "panel_id": "01a23d73-7102-7eed-9317-c115b63fcb3f",
+ "create_result": {
+  "task_id": "01a23d72-43a1-79c2-ba00-1538576fba7d",
+  "task_name": "create_panel",
+  "status": "completed",
+  "result": {
+   "panel_id": "01a23d73-7102-7eed-9317-c115b63fcb3f",
+   "name": "AI Lenox",
+   "num_respondents": 50,
+   "summary": "Panel 'AI Lenox': 50/50 personas generated\nAge range: 23-86, median 58\nGender: Male: 25, Female: 25\nIncome: 50-75k: 16, 75-100k: 16, 100-150k: 10, 25-50k: 5, <25k: 3\nTop locations: Lenox, USA (50)\nTop roles: Retired Insurance Executive (2), Retired Public School Principal (1), Museum Education Director (1), Independent Mental Health Counselor (1), Landscape Contractor (1)\nCOMPOSITION: sampled to real population marginals on gender. Invented by the generator, not sampled: age, race, education, income. Do not describe the panel as matching Census data on those. independence \u2014 marginals matched, correlation not modelled. Caveats: gender: no Census counts for this panel; used the US adult split.",
+   "composition": {
+    "sampled": true,
+    "dimensions": [
+     "gender"
+    ],
+    "invented": [
+     "age",
+     "race",
+     "education",
+     "income"
+    ],
+    "notes": [
+     "gender: no Census counts for this panel; used the US adult split"
+    ],
+    "joint": "independence \u2014 marginals matched, correlation not modelled"
+   },
+   "brief_check": null,
+   "brief_check_text": null,
+   "sample_personas": [
+    {
+     "age": 72,
+     "gender": "Male",
+     "location": "Lenox, USA",
+     "education": "Bachelor's",
+     "income_bracket": "50-75k",
+     "occupation": "Retired Insurance Executive",
+     "household_size": 2,
+     "marital_status": "Married",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Measured and civic-minded, he prefers practical solutions and follows local government closely. He is courteous but cautious about sweeping political claims.",
+     "values": [
+      "community stability",
+      "fiscal responsibility",
+      "heritage",
+      "public safety"
+     ],
+     "interests": [
+      "classical music",
+      "gardening",
+      "local history",
+      "golf"
+     ],
+     "media_habits": "Reads The Berkshire Eagle and The New York Times in print or online, listens to public radio, and watches evening news.",
+     "shopping_behavior": "Shops locally when possible, compares prices for major purchases, and favors established businesses he knows.",
+     "tech_adoption": "Late Adopter",
+     "brand_loyalty": "High",
+     "purchase_frequency": "groceries: weekly, restaurants: weekly, home improvement: monthly, electronics: every 3-5 years",
+     "survey_attitude": "Neutral",
+     "trust_level": "Moderate Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Republican"
+      },
+      {
+       "name": "2024_presidential_vote",
+       "value": "Trump"
+      },
+      {
+       "name": "residency_status",
+       "value": "Year-round resident"
+      }
+     ]
+    },
+    {
+     "age": 64,
+     "gender": "Male",
+     "location": "Lenox, USA",
+     "education": "Master's",
+     "income_bracket": "75-100k",
+     "occupation": "Retired Public School Principal",
+     "household_size": 2,
+     "marital_status": "Married",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Thoughtful and analytical, he listens carefully before forming an opinion. He is concerned about schools, taxes, and maintaining Lenox's civic institutions.",
+     "values": [
+      "education",
+      "community service",
+      "fairness",
+      "accountability"
+     ],
+     "interests": [
+      "hiking",
+      "reading",
+      "volunteering",
+      "local theater"
+     ],
+     "media_habits": "Regularly reads local newspapers, watches PBS and national cable news, and uses Facebook to follow town discussions.",
+     "shopping_behavior": "Uses independent local shops for services but researches larger purchases online before buying.",
+     "tech_adoption": "Mainstream",
+     "brand_loyalty": "Medium",
+     "purchase_frequency": "groceries: weekly, restaurants: weekly, books: monthly, electronics: annually",
+     "survey_attitude": "Agreeable",
+     "trust_level": "Moderate Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Democrat"
+      },
+      {
+       "name": "2024_presidential_vote",
+       "value": "Harris"
+      },
+      {
+       "name": "residency_status",
+       "value": "Year-round resident"
+      }
+     ]
+    },
+    {
+     "age": 38,
+     "gender": "Female",
+     "location": "Lenox, USA",
+     "education": "Bachelor's",
+     "income_bracket": "75-100k",
+     "occupation": "Museum Education Director",
+     "household_size": 3,
+     "marital_status": "Partnered",
+     "children": true,
+     "ethnicity": "Mixed",
+     "personality": "Engaged and empathetic, she enjoys connecting people with local cultural institutions. She is optimistic about community collaboration but wants evidence behind policy promises.",
+     "values": [
+      "arts and culture",
+      "inclusion",
+      "education",
+      "sustainability"
+     ],
+     "interests": [
+      "museum programs",
+      "cycling",
+      "cooking",
+      "live music"
+     ],
+     "media_habits": "Uses Instagram and local Facebook groups, listens to podcasts, and reads digital versions of regional and national newspapers.",
+     "shopping_behavior": "Mixes farmers' markets and local stores with online shopping, prioritizing quality and ethical sourcing.",
+     "tech_adoption": "Early Adopter",
+     "brand_loyalty": "Medium",
+     "purchase_frequency": "groceries: twice weekly, restaurants: weekly, clothing: quarterly, electronics: annually",
+     "survey_attitude": "Agreeable",
+     "trust_level": "Moderate Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Democrat"
+      },
+      {
+       "name": "2024_presidential_vote",
+       "value": "Harris"
+      },
+      {
+       "name": "residency_status",
+       "value": "Year-round resident"
+      }
+     ]
+    },
+    {
+     "age": 58,
+     "gender": "Female",
+     "location": "Lenox, USA",
+     "education": "Master's",
+     "income_bracket": "100-150k",
+     "occupation": "Independent Mental Health Counselor",
+     "household_size": 2,
+     "marital_status": "Divorced",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Independent and reflective, she values privacy and personal responsibility. She is progressive on social issues but skeptical of political messaging from either party.",
+     "values": [
+      "personal freedom",
+      "health",
+      "compassion",
+      "privacy"
+     ],
+     "interests": [
+      "yoga",
+      "gardening",
+      "memoir writing",
+      "hiking"
+     ],
+     "media_habits": "Reads several online news sources, listens to public-radio podcasts, and avoids most televised political commentary.",
+     "shopping_behavior": "Prefers local and specialty businesses, but carefully compares reviews and prices for household services.",
+     "tech_adoption": "Mainstream",
+     "brand_loyalty": "Low",
+     "purchase_frequency": "groceries: weekly, restaurants: twice monthly, wellness services: monthly, electronics: every 3 years",
+     "survey_attitude": "Skeptical",
+     "trust_level": "Low Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Independent"
+      },
+      {
+       "name": "2024_presidential_vote",
+       "value": "Harris"
+      },
+      {
+       "name": "residency_status",
+       "value": "Year-round resident"
+      }
+     ]
+    },
+    {
+     "age": 46,
+     "gender": "Male",
+     "location": "Lenox, USA",
+     "education": "Some College",
+     "income_bracket": "50-75k",
+     "occupation": "Landscape Contractor",
+     "household_size": 4,
+     "marital_status": "Married",
+     "children": true,
+     "ethnicity": "Hispanic",
+     "personality": "Friendly and pragmatic, he is proud of his work and prefers straightforward conversation. He tends to judge politics by its effects on costs, jobs, and town services.",
+     "values": [
+      "family",
+      "self-reliance",
+      "work ethic",
+      "affordability"
+     ],
+     "interests": [
+      "fishing",
+      "woodworking",
+      "motor sports",
+      "youth sports"
+     ],
+     "media_habits": "Uses YouTube and Facebook, listens to talk radio while working, and occasionally reads local news online.",
+     "shopping_behavior": "Shops at local hardware and grocery stores, looks for value, and relies on recommendations from friends and clients.",
+     "tech_adoption": "Mainstream",
+     "brand_loyalty": "Medium",
+     "purchase_frequency": "groceries: weekly, restaurants: twice monthly, tools: monthly, clothing: seasonally",
+     "survey_attitude": "Neutral",
+     "trust_level": "Low Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Republican"
+      },
+      {
+       "name": "2024_presidential_vote",
+       "value": "Trump"
+      },
+      {
+       "name": "residency_status",
+       "value": "Year-round resident"
+      }
+     ]
+    }
+   ],
+   "artifact": {
+    "type": "panel",
+    "title": "AI Lenox",
+    "summary": "50 personas",
+    "storage": {
+     "panel_id": "01a23d72-7ba3-79c0-8a84-94f950dbc9dc",
+     "personas": [
+      {
+       "age": 72,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired Insurance Executive",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Measured and civic-minded, he prefers practical solutions and follows local government closely. He is courteous but cautious about sweeping political claims.",
+       "values": [
+        "community stability",
+        "fiscal responsibility",
+        "heritage",
+        "public safety"
+       ],
+       "interests": [
+        "classical music",
+        "gardening",
+        "local history",
+        "golf"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and The New York Times in print or online, listens to public radio, and watches evening news.",
+       "shopping_behavior": "Shops locally when possible, compares prices for major purchases, and favors established businesses he knows.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, home improvement: monthly, electronics: every 3-5 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Trump"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 64,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired Public School Principal",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Thoughtful and analytical, he listens carefully before forming an opinion. He is concerned about schools, taxes, and maintaining Lenox's civic institutions.",
+       "values": [
+        "education",
+        "community service",
+        "fairness",
+        "accountability"
+       ],
+       "interests": [
+        "hiking",
+        "reading",
+        "volunteering",
+        "local theater"
+       ],
+       "media_habits": "Regularly reads local newspapers, watches PBS and national cable news, and uses Facebook to follow town discussions.",
+       "shopping_behavior": "Uses independent local shops for services but researches larger purchases online before buying.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, books: monthly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Harris"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 38,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Museum Education Director",
+       "household_size": 3,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "Mixed",
+       "personality": "Engaged and empathetic, she enjoys connecting people with local cultural institutions. She is optimistic about community collaboration but wants evidence behind policy promises.",
+       "values": [
+        "arts and culture",
+        "inclusion",
+        "education",
+        "sustainability"
+       ],
+       "interests": [
+        "museum programs",
+        "cycling",
+        "cooking",
+        "live music"
+       ],
+       "media_habits": "Uses Instagram and local Facebook groups, listens to podcasts, and reads digital versions of regional and national newspapers.",
+       "shopping_behavior": "Mixes farmers' markets and local stores with online shopping, prioritizing quality and ethical sourcing.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: twice weekly, restaurants: weekly, clothing: quarterly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Harris"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 58,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Independent Mental Health Counselor",
+       "household_size": 2,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent and reflective, she values privacy and personal responsibility. She is progressive on social issues but skeptical of political messaging from either party.",
+       "values": [
+        "personal freedom",
+        "health",
+        "compassion",
+        "privacy"
+       ],
+       "interests": [
+        "yoga",
+        "gardening",
+        "memoir writing",
+        "hiking"
+       ],
+       "media_habits": "Reads several online news sources, listens to public-radio podcasts, and avoids most televised political commentary.",
+       "shopping_behavior": "Prefers local and specialty businesses, but carefully compares reviews and prices for household services.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, wellness services: monthly, electronics: every 3 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Harris"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 46,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Landscape Contractor",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Hispanic",
+       "personality": "Friendly and pragmatic, he is proud of his work and prefers straightforward conversation. He tends to judge politics by its effects on costs, jobs, and town services.",
+       "values": [
+        "family",
+        "self-reliance",
+        "work ethic",
+        "affordability"
+       ],
+       "interests": [
+        "fishing",
+        "woodworking",
+        "motor sports",
+        "youth sports"
+       ],
+       "media_habits": "Uses YouTube and Facebook, listens to talk radio while working, and occasionally reads local news online.",
+       "shopping_behavior": "Shops at local hardware and grocery stores, looks for value, and relies on recommendations from friends and clients.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, tools: monthly, clothing: seasonally",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Trump"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 81,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired Civil Engineer",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent and detail-oriented, he dislikes being rushed into conclusions. He remains active in neighborhood affairs and is protective of Lenox's historic character.",
+       "values": [
+        "stewardship",
+        "order",
+        "local control",
+        "frugality"
+       ],
+       "interests": [
+        "birdwatching",
+        "classical radio",
+        "history",
+        "walking"
+       ],
+       "media_habits": "Reads a print newspaper, watches public television, and has limited but regular internet use for email and local notices.",
+       "shopping_behavior": "Prefers in-person shopping, buys durable products, and seeks advice from trusted local merchants.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, home maintenance: seasonally, electronics: every 5 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Trump"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 29,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Hospitality Operations Manager",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "African American",
+       "personality": "Energetic and socially observant, she is attentive to how tourism affects year-round workers. She supports inclusive civic participation but questions whether local leaders hear younger residents.",
+       "values": [
+        "economic opportunity",
+        "belonging",
+        "fairness",
+        "work-life balance"
+       ],
+       "interests": [
+        "food culture",
+        "dance",
+        "travel",
+        "fitness"
+       ],
+       "media_habits": "Active on Instagram, TikTok, and local Facebook groups; streams news explainers and follows regional creators.",
+       "shopping_behavior": "Shops online for convenience but deliberately uses local restaurants, markets, and service providers.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, clothing: monthly, electronics: annually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Harris"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 67,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Building Maintenance Worker",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Reserved and practical, he values neighbors who help one another. He is wary of expensive projects and believes town officials should focus on basic services.",
+       "values": [
+        "affordability",
+        "reliability",
+        "family",
+        "self-sufficiency"
+       ],
+       "interests": [
+        "hunting",
+        "gardening",
+        "classic cars",
+        "baseball"
+       ],
+       "media_habits": "Watches local television news, listens to conservative radio, and uses Facebook mainly to keep up with family.",
+       "shopping_behavior": "Mostly shops in person, uses coupons, and favors stores with dependable prices over premium brands.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, auto maintenance: quarterly, clothing: twice yearly",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Trump"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 52,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "PhD",
+       "income_bracket": "100-150k",
+       "occupation": "College History Professor",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": false,
+       "ethnicity": "Asian",
+       "personality": "Intellectually curious and civically engaged, she enjoys examining competing evidence. She is strongly attentive to preservation, housing, and the relationship between tourism and local life.",
+       "values": [
+        "knowledge",
+        "historic preservation",
+        "pluralism",
+        "sustainability"
+       ],
+       "interests": [
+        "archives",
+        "classical music",
+        "gardening",
+        "international travel"
+       ],
+       "media_habits": "Reads several newspapers and academic newsletters, listens to public-radio podcasts, and participates in online community forums.",
+       "shopping_behavior": "Researches purchases extensively, supports independent businesses, and pays more for durable or responsibly sourced products.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, books: monthly, electronics: every 2 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Harris"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 44,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "Some College",
+       "income_bracket": "25-50k",
+       "occupation": "Home Health Aide",
+       "household_size": 3,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Hispanic",
+       "personality": "Resilient and warm, she is highly aware of the pressures facing working families. She appreciates practical assistance but is skeptical that elected officials understand everyday expenses.",
+       "values": [
+        "family",
+        "security",
+        "affordability",
+        "dignity"
+       ],
+       "interests": [
+        "church activities",
+        "cooking",
+        "gardening",
+        "soap operas"
+       ],
+       "media_habits": "Uses Facebook and WhatsApp daily, watches Spanish-language and local television, and listens to music while working.",
+       "shopping_behavior": "Primarily shops at nearby supermarkets and discount stores, plans purchases carefully, and limits nonessential spending.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: twice weekly, restaurants: monthly, clothing: seasonally, household goods: monthly",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Harris"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 75,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired Nonprofit Development Director",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Sociable and community-oriented, she enjoys bringing people together around local causes. She generally trusts civic institutions but wants transparency about spending and development.",
+       "values": [
+        "community",
+        "philanthropy",
+        "arts and culture",
+        "responsibility"
+       ],
+       "interests": [
+        "choral music",
+        "volunteering",
+        "gardening",
+        "theater"
+       ],
+       "media_habits": "Reads local and national newspapers online, watches PBS, and uses email newsletters to track cultural events.",
+       "shopping_behavior": "Frequently uses local shops and nonprofits, while comparing prices online for household and travel purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, cultural events: monthly, clothing: quarterly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Harris"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 33,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Outdoor Recreation Guide",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Adventurous and independent, he enjoys talking with visitors but is focused on maintaining a livable year-round town. He is politically progressive yet dislikes rigid partisan arguments.",
+       "values": [
+        "environment",
+        "independence",
+        "local economy",
+        "health"
+       ],
+       "interests": [
+        "trail running",
+        "climbing",
+        "camping",
+        "photography"
+       ],
+       "media_habits": "Uses Reddit, Instagram, podcasts, and digital local news; rarely watches broadcast television.",
+       "shopping_behavior": "Buys outdoor gear online after extensive research and spends regularly at local cafes, markets, and repair shops.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, outdoor gear: quarterly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Harris"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 61,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Private School Administrator",
+       "household_size": 3,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Organized and composed, she is comfortable with institutions but attentive to their blind spots. She favors incremental improvements and evidence-based local planning.",
+       "values": [
+        "education",
+        "stability",
+        "civic responsibility",
+        "quality"
+       ],
+       "interests": [
+        "reading",
+        "tennis",
+        "music festivals",
+        "travel"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and national news websites, listens to NPR, and uses LinkedIn and Facebook.",
+       "shopping_behavior": "Combines local specialty stores with online retailers, prioritizing convenience and dependable service.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, travel: several times yearly, electronics: every 2 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Harris"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 24,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "Some College",
+       "income_bracket": "<25k",
+       "occupation": "Part-Time Cafe Worker",
+       "household_size": 3,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "African American",
+       "personality": "Curious and outspoken, she is concerned about wages, transportation, and whether young workers can remain in the area. She is willing to challenge older residents' assumptions.",
+       "values": [
+        "economic mobility",
+        "fairness",
+        "community",
+        "independence"
+       ],
+       "interests": [
+        "music",
+        "social media",
+        "baking",
+        "volleyball"
+       ],
+       "media_habits": "Uses TikTok, Instagram, and YouTube heavily, follows local accounts, and gets news from podcasts and mobile alerts.",
+       "shopping_behavior": "Highly price-conscious, uses discount apps, and shops locally when transportation allows.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "restaurants: monthly, groceries: weekly, clothing: quarterly, electronics: every 2 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Harris"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 70,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Retired Construction Supervisor",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Blunt and self-reliant, he values people who keep their promises. He is concerned about taxes and regulation and tends to question official projections.",
+       "values": [
+        "work ethic",
+        "low taxes",
+        "family",
+        "local control"
+       ],
+       "interests": [
+        "fishing",
+        "woodworking",
+        "college sports",
+        "barbecuing"
+       ],
+       "media_habits": "Watches cable news and local television, listens to talk radio, and reads occasional online articles shared by friends.",
+       "shopping_behavior": "Prefers local hardware stores and practical products, compares prices, and avoids unnecessary subscriptions.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, tools: monthly, vehicle maintenance: quarterly",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Trump"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 57,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Landscape Architect",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Creative and pragmatic, he cares about the visual character and environmental health of the town. He is politically independent and resistant to simplistic partisan framing.",
+       "values": [
+        "design",
+        "environmental stewardship",
+        "local character",
+        "competence"
+       ],
+       "interests": [
+        "architecture",
+        "cycling",
+        "gardening",
+        "photography"
+       ],
+       "media_habits": "Reads design and regional publications, listens to public radio and podcasts, and follows town discussions online.",
+       "shopping_behavior": "Supports independent businesses, researches materials carefully, and pays for quality when it reduces long-term waste.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, home supplies: monthly, electronics: every 3 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Harris"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 49,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Nonprofit Program Manager",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Collaborative and energetic, she is comfortable organizing neighbors around shared goals. She favors progressive policies but expects measurable results and responsible budgeting.",
+       "values": [
+        "service",
+        "equity",
+        "family",
+        "sustainability"
+       ],
+       "interests": [
+        "community gardening",
+        "running",
+        "volunteering",
+        "cooking"
+       ],
+       "media_habits": "Uses Facebook and Instagram, reads local digital news, and listens to NPR and issue-oriented podcasts.",
+       "shopping_behavior": "Plans family purchases, uses local businesses frequently, and compares online prices for clothing and household goods.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: twice weekly, restaurants: weekly, clothing: quarterly, household goods: monthly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Harris"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 86,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired Small Business Owner",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent and skeptical, he believes local knowledge matters more than national talking points. He is socially conservative but dislikes political extremes.",
+       "values": [
+        "independence",
+        "tradition",
+        "fiscal prudence",
+        "neighborliness"
+       ],
+       "interests": [
+        "history",
+        "birdwatching",
+        "baseball",
+        "woodworking"
+       ],
+       "media_habits": "Reads a print newspaper, watches evening television news, and relies on family for help with newer digital media.",
+       "shopping_behavior": "Shops locally and in person, values personal service, and repairs items rather than replacing them.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, hardware: monthly, electronics: every 5 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Trump"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 41,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Public Library Librarian",
+       "household_size": 2,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Asian",
+       "personality": "Patient and observant, she values access to information and respectful disagreement. She tends to support community investments but notices when proposals overlook affordability.",
+       "values": [
+        "access to knowledge",
+        "inclusion",
+        "community",
+        "independence"
+       ],
+       "interests": [
+        "fiction",
+        "yoga",
+        "film",
+        "book clubs"
+       ],
+       "media_habits": "Reads digital newspapers and library publications, listens to podcasts, and uses Instagram and local online groups.",
+       "shopping_behavior": "Buys books and specialty items online but intentionally supports local cafes, bookstores, and cultural events.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, books: monthly, clothing: quarterly",
+       "survey_attitude": "Neutral",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Harris"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 68,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired Art Gallery Manager",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Warm and culturally engaged, she appreciates Lenox's arts economy while worrying about its effects on local costs. She is generally open-minded but wants town decisions explained clearly.",
+       "values": [
+        "arts and culture",
+        "community",
+        "beauty",
+        "responsible growth"
+       ],
+       "interests": [
+        "painting",
+        "concerts",
+        "gardening",
+        "travel"
+       ],
+       "media_habits": "Reads arts publications and local news, watches streaming documentaries, and uses Facebook for event information.",
+       "shopping_behavior": "Regularly visits local galleries and restaurants, while comparing prices online for household and travel purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: weekly, cultural events: monthly, groceries: weekly, clothing: quarterly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Harris"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 55,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Hotel Maintenance Technician",
+       "household_size": 5,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Hispanic",
+       "personality": "Hardworking and family-focused, he is concerned about housing and transportation for service workers. He is politically cautious and evaluates issues through immediate household effects.",
+       "values": [
+        "family",
+        "job security",
+        "affordability",
+        "respect"
+       ],
+       "interests": [
+        "soccer",
+        "barbecuing",
+        "car repair",
+        "music"
+       ],
+       "media_habits": "Uses YouTube and Facebook, watches local and Spanish-language news, and listens to music and talk radio during commutes.",
+       "shopping_behavior": "Shops at discount and neighborhood stores, buys in bulk, and rarely makes purchases without comparing prices.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: twice weekly, restaurants: monthly, vehicle maintenance: quarterly, clothing: seasonally",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Harris"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 76,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Retired University Administrator",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Well-read and civically engaged, she is comfortable with complexity and prefers deliberative decision-making. She strongly supports cultural and environmental investments but monitors costs.",
+       "values": [
+        "education",
+        "culture",
+        "stewardship",
+        "civic participation"
+       ],
+       "interests": [
+        "opera",
+        "gardening",
+        "travel",
+        "volunteering"
+       ],
+       "media_habits": "Reads national and regional newspapers daily, listens to public radio, and follows nonprofit and town newsletters online.",
+       "shopping_behavior": "Uses local businesses for services and cultural spending, while researching quality and sustainability before larger purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: weekly, cultural events: monthly, groceries: weekly, travel: several times yearly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Harris"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 47,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Real Estate Broker",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Persuasive and socially connected, he understands both seasonal property owners and year-round families. He is politically moderate and tends to prioritize economic practicality.",
+       "values": [
+        "economic growth",
+        "property rights",
+        "family",
+        "community stability"
+       ],
+       "interests": [
+        "skiing",
+        "golf",
+        "local restaurants",
+        "coaching youth sports"
+       ],
+       "media_habits": "Uses Facebook and LinkedIn, follows real-estate and local news sites, and listens to business podcasts.",
+       "shopping_behavior": "Researches purchases online, values responsive service, and spends locally on dining, recreation, and home maintenance.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, home services: monthly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Harris"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 72,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired Insurance Executive",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Civic-minded and reflective, with a strong preference for orderly local government and evidence-based decisions.",
+       "values": [
+        "community",
+        "fiscal responsibility",
+        "reliability",
+        "cultural preservation"
+       ],
+       "interests": [
+        "classical music",
+        "hiking",
+        "local history",
+        "gardening"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and The New York Times, listens to public radio, and watches evening news.",
+       "shopping_behavior": "Shops at local businesses when possible, compares prices for household purchases, and prefers established brands.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, cultural events: monthly, electronics: every 3-4 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 45,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Public School Administrator",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Pragmatic and organized, he supports public services but is attentive to taxes and administrative efficiency.",
+       "values": [
+        "education",
+        "family",
+        "pragmatism",
+        "community"
+       ],
+       "interests": [
+        "youth sports",
+        "cycling",
+        "cooking",
+        "volunteering"
+       ],
+       "media_habits": "Uses Facebook and local online groups, reads regional news, and follows national news through podcasts.",
+       "shopping_behavior": "Plans purchases carefully, shops both online and locally, and pays more for durable products.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: twice monthly, groceries: weekly, sporting goods: quarterly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 68,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Retired Building Contractor",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent and direct, he dislikes political labels and focuses on whether local officials deliver practical results.",
+       "values": [
+        "self-reliance",
+        "low taxes",
+        "family",
+        "practicality"
+       ],
+       "interests": [
+        "fishing",
+        "woodworking",
+        "classic cars",
+        "college basketball"
+       ],
+       "media_habits": "Watches cable news and local television, reads print newspapers, and rarely uses social media.",
+       "shopping_behavior": "Prefers local stores and hardware suppliers, seeks value, and repairs items rather than replacing them.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, hardware: monthly, vehicles: every 8-10 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 34,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Environmental Consultant",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Asian",
+       "personality": "Analytical and environmentally conscious, he is enthusiastic about sustainability but wary of unsupported claims.",
+       "values": [
+        "sustainability",
+        "science",
+        "fairness",
+        "innovation"
+       ],
+       "interests": [
+        "trail running",
+        "photography",
+        "renewable energy",
+        "travel"
+       ],
+       "media_habits": "Reads digital newspapers, listens to climate and politics podcasts, and uses Instagram and Reddit daily.",
+       "shopping_behavior": "Researches reviews extensively, shops online for specialty items, and favors environmentally responsible companies.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, outdoor gear: quarterly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 79,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Retired College Professor",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Thoughtful and scholarly, he values civic institutions but challenges simplistic political arguments.",
+       "values": [
+        "education",
+        "democracy",
+        "culture",
+        "independence"
+       ],
+       "interests": [
+        "opera",
+        "reading",
+        "gardening",
+        "museum visits"
+       ],
+       "media_habits": "Reads several newspapers, listens to public radio, and watches documentary programming.",
+       "shopping_behavior": "Buys fewer, higher-quality items and supports independent bookstores, restaurants, and cultural organizations.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, books: monthly, cultural events: monthly",
+       "survey_attitude": "Skeptical",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 53,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Nonprofit Development Director",
+       "household_size": 3,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Warm and community-oriented, she is optimistic about collective action and attentive to economic inclusion.",
+       "values": [
+        "equity",
+        "family",
+        "community",
+        "service"
+       ],
+       "interests": [
+        "volunteering",
+        "theater",
+        "cooking",
+        "walking"
+       ],
+       "media_habits": "Uses Facebook and Instagram, reads nonprofit and local news, and listens to public radio during commutes.",
+       "shopping_behavior": "Combines online convenience with local shopping and actively looks for small and minority-owned businesses.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "restaurants: twice monthly, groceries: weekly, clothing: quarterly, cultural events: monthly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 61,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Restaurant Operations Manager",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Hispanic",
+       "personality": "Sociable and hardworking, he supports local business and is cautious about policies that increase operating costs.",
+       "values": [
+        "family",
+        "hard work",
+        "local business",
+        "stability"
+       ],
+       "interests": [
+        "baseball",
+        "barbecuing",
+        "music",
+        "motorcycling"
+       ],
+       "media_habits": "Watches local television and sports, uses Facebook, and gets political news from radio and family conversations.",
+       "shopping_behavior": "Shops locally for food and supplies, looks for promotions, and values personal service.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, clothing: quarterly, electronics: every 3 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 41,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Healthcare Physician Assistant",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Mixed",
+       "personality": "Calm and service-oriented, he favors competent government and tends to assess claims through professional evidence.",
+       "values": [
+        "health",
+        "family",
+        "competence",
+        "community"
+       ],
+       "interests": [
+        "skiing",
+        "fitness",
+        "medicine",
+        "gardening"
+       ],
+       "media_habits": "Reads medical and regional news online, listens to podcasts, and uses LinkedIn more than entertainment platforms.",
+       "shopping_behavior": "Pays for quality and convenience, orders many necessities online, and compares health and safety information.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, fitness gear: quarterly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 57,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Heating and Plumbing Contractor",
+       "household_size": 3,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Blunt and self-reliant, he is suspicious of distant institutions and prioritizes affordability for working households.",
+       "values": [
+        "independence",
+        "affordability",
+        "family",
+        "honesty"
+       ],
+       "interests": [
+        "hunting",
+        "home improvement",
+        "country music",
+        "trucks"
+       ],
+       "media_habits": "Follows conservative talk radio and local television, with occasional use of Facebook.",
+       "shopping_behavior": "Buys practical goods locally, compares prices, and strongly prefers brands he has personally tested.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, tools: monthly, vehicles: every 7 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 29,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Museum Education Coordinator",
+       "household_size": 1,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Curious and socially engaged, she is enthusiastic about arts and climate issues but mindful of housing costs.",
+       "values": [
+        "culture",
+        "sustainability",
+        "inclusion",
+        "creativity"
+       ],
+       "interests": [
+        "art exhibitions",
+        "yoga",
+        "hiking",
+        "independent film"
+       ],
+       "media_habits": "Uses Instagram, TikTok, and podcasts daily while following local news through digital newsletters.",
+       "shopping_behavior": "Shops online for convenience, buys secondhand clothing, and supports local cafes and arts venues.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, clothing: monthly, cultural events: monthly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 74,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired Elementary School Teacher",
+       "household_size": 2,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Patient and compassionate, she strongly values public education and neighborhood relationships.",
+       "values": [
+        "children",
+        "service",
+        "community",
+        "fairness"
+       ],
+       "interests": [
+        "quilting",
+        "book clubs",
+        "gardening",
+        "church activities"
+       ],
+       "media_habits": "Reads local newspapers, watches public television, and uses Facebook to keep up with friends and community groups.",
+       "shopping_behavior": "Prefers local stores and familiar brands, but compares prices carefully on a fixed retirement budget.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "restaurants: twice monthly, groceries: weekly, crafts: monthly, books: quarterly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 38,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Architect",
+       "household_size": 3,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "Mixed",
+       "personality": "Creative and detail-oriented, she supports thoughtful development that protects Lenox's character and environment.",
+       "values": [
+        "design",
+        "sustainability",
+        "family",
+        "preservation"
+       ],
+       "interests": [
+        "architecture",
+        "cycling",
+        "cooking",
+        "farmers markets"
+       ],
+       "media_habits": "Reads design and local news websites, uses Instagram and Pinterest, and listens to public-affairs podcasts.",
+       "shopping_behavior": "Researches products carefully, favors local and sustainable vendors, and pays more for craftsmanship.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: twice monthly, groceries: weekly, home goods: quarterly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 66,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Home Health Aide",
+       "household_size": 1,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Resilient and practical, she cares deeply about affordability, transportation, and access to healthcare.",
+       "values": [
+        "security",
+        "family",
+        "dignity",
+        "affordability"
+       ],
+       "interests": [
+        "church",
+        "soap operas",
+        "gardening",
+        "community meals"
+       ],
+       "media_habits": "Watches local and cable television, listens to gospel radio, and uses Facebook occasionally.",
+       "shopping_behavior": "Budget-conscious, she shops at discount stores and local groceries and limits unnecessary purchases.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: monthly, groceries: weekly, clothing: twice yearly, electronics: every 5 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 50,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Hotel General Manager",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": false,
+       "ethnicity": "Hispanic",
+       "personality": "Energetic and diplomatic, she supports tourism while worrying about seasonal congestion and the cost of living.",
+       "values": [
+        "hospitality",
+        "economic opportunity",
+        "stability",
+        "community"
+       ],
+       "interests": [
+        "travel",
+        "cooking",
+        "live music",
+        "fitness"
+       ],
+       "media_habits": "Uses Instagram and Facebook for work and news, reads local business coverage, and streams television nightly.",
+       "shopping_behavior": "Values convenience and service, shops online for household items, and buys locally when schedules permit.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, clothing: monthly, travel: several times yearly",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 82,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "100-150k",
+       "occupation": "Retired Nonprofit Executive",
+       "household_size": 2,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Cultured and considerate, she is strongly attached to Lenox's civic and artistic life but dislikes partisan hostility.",
+       "values": [
+        "culture",
+        "civility",
+        "community",
+        "philanthropy"
+       ],
+       "interests": [
+        "opera",
+        "reading",
+        "gardening",
+        "charitable events"
+       ],
+       "media_habits": "Reads print newspapers and magazines, listens to public radio, and watches streaming documentaries.",
+       "shopping_behavior": "Supports independent shops and cultural institutions and is willing to pay for quality and ethical sourcing.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, cultural events: monthly, clothing: quarterly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 23,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "Some College",
+       "income_bracket": "<25k",
+       "occupation": "Part-Time Cafe Worker and Community College Student",
+       "household_size": 3,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Idealistic and outspoken, she is engaged with housing and climate concerns but frustrated by political institutions.",
+       "values": [
+        "affordability",
+        "climate",
+        "equality",
+        "independence"
+       ],
+       "interests": [
+        "music",
+        "social media",
+        "hiking",
+        "thrift shopping"
+       ],
+       "media_habits": "Uses TikTok, Instagram, and YouTube daily and follows local issues through activist accounts.",
+       "shopping_behavior": "Primarily shops online or secondhand, watches prices closely, and spends discretionary money on concerts and coffee.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, clothing: monthly, electronics: every 2 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 59,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Clinical Social Worker",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Empathetic and observant, she favors social supports but wants local proposals grounded in realistic budgets.",
+       "values": [
+        "mental health",
+        "compassion",
+        "family",
+        "evidence"
+       ],
+       "interests": [
+        "counseling advocacy",
+        "walking",
+        "books",
+        "community theater"
+       ],
+       "media_habits": "Reads regional and public-affairs news, listens to psychology podcasts, and uses Facebook and email groups.",
+       "shopping_behavior": "Makes deliberate purchases, supports local providers, and compares quality rather than choosing solely by price.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "restaurants: twice monthly, groceries: weekly, books: monthly, clothing: quarterly",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 47,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Freelance Graphic Designer",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Independent and creative, she appreciates Lenox's character and questions conventional political messaging.",
+       "values": [
+        "creativity",
+        "freedom",
+        "localism",
+        "beauty"
+       ],
+       "interests": [
+        "design",
+        "photography",
+        "farmers markets",
+        "independent music"
+       ],
+       "media_habits": "Uses Instagram and Pinterest heavily, reads newsletters and online magazines, and limits cable news.",
+       "shopping_behavior": "Buys specialty goods online, frequents local cafes and markets, and chooses products for design and durability.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, home decor: quarterly, electronics: annually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 70,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Retired Retail Store Manager",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Friendly and traditional, she values predictability and local relationships and is cautious about rapid change.",
+       "values": [
+        "family",
+        "stability",
+        "community",
+        "personal responsibility"
+       ],
+       "interests": [
+        "baking",
+        "church",
+        "craft fairs",
+        "television dramas"
+       ],
+       "media_habits": "Watches local and cable news, reads a weekly newspaper, and uses Facebook to communicate with relatives.",
+       "shopping_behavior": "Prefers familiar retailers and brands, uses coupons, and shops in person whenever possible.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "restaurants: monthly, groceries: weekly, clothing: quarterly, household goods: monthly",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 36,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "PhD",
+       "income_bracket": "75-100k",
+       "occupation": "College Research Scientist",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": false,
+       "ethnicity": "Asian",
+       "personality": "Methodical and quietly engaged, she values scientific evidence and tends to resist emotionally framed claims.",
+       "values": [
+        "science",
+        "education",
+        "integrity",
+        "sustainability"
+       ],
+       "interests": [
+        "birdwatching",
+        "research",
+        "classical music",
+        "trail hiking"
+       ],
+       "media_habits": "Reads academic and local digital publications, listens to science podcasts, and uses LinkedIn and Reddit.",
+       "shopping_behavior": "Researches specifications and reviews extensively, buys online, and favors long-lasting products.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "restaurants: twice monthly, groceries: weekly, outdoor equipment: annually, electronics: every 2 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 64,
+       "gender": "Female",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Second-Home Property Manager",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Practical and locally invested, she divides time between Lenox and another state and is attentive to property taxes and services.",
+       "values": [
+        "property stewardship",
+        "financial security",
+        "community",
+        "convenience"
+       ],
+       "interests": [
+        "gardening",
+        "antiques",
+        "travel",
+        "theater"
+       ],
+       "media_habits": "Reads local digital news and national newspapers, watches streaming news, and uses Facebook for neighborhood updates.",
+       "shopping_behavior": "Uses local service providers, shops online for household goods, and pays for convenience and reliability.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: monthly, groceries: weekly when in town, home maintenance: monthly, cultural events: quarterly",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Seasonal resident"
+        }
+       ]
+      },
+      {
+       "age": 52,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "100-150k",
+       "occupation": "Small Business Owner, Landscaping Company",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Ambitious and personable, he supports business-friendly policies while caring about the town's appearance and traditions.",
+       "values": [
+        "entrepreneurship",
+        "family",
+        "hard work",
+        "local pride"
+       ],
+       "interests": [
+        "hockey",
+        "landscaping",
+        "barbecuing",
+        "home renovation"
+       ],
+       "media_habits": "Uses Facebook and YouTube, listens to talk radio while working, and reads local business news.",
+       "shopping_behavior": "Buys supplies from local vendors, values dependable brands, and negotiates on major purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, business supplies: weekly, vehicles: every 6 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "voting_status",
+         "value": "Regular Lenox voter"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 72,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired Museum Administrator",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Thoughtful and civic-minded, he prefers careful deliberation and values continuity in town institutions. He is socially moderate and attentive to local quality-of-life issues.",
+       "values": [
+        "community",
+        "cultural preservation",
+        "environmental stewardship",
+        "civic responsibility"
+       ],
+       "interests": [
+        "classical music",
+        "gardening",
+        "local history",
+        "walking"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and The New York Times, listens to public radio, and occasionally follows local Facebook groups.",
+       "shopping_behavior": "Shops at independent Lenox businesses when possible, uses online retailers for specialty items, and prioritizes quality over the lowest price.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, cultural events: monthly, electronics: every 3-5 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democratic"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High"
+        }
+       ]
+      },
+      {
+       "age": 67,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired Facilities Manager",
+       "household_size": 1,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Independent and direct, he respects practical experience more than political rhetoric. He is protective of fixed-income residents and wary of policies that increase costs.",
+       "values": [
+        "affordability",
+        "self-reliance",
+        "fairness",
+        "public safety"
+       ],
+       "interests": [
+        "fishing",
+        "woodworking",
+        "baseball",
+        "home repair"
+       ],
+       "media_habits": "Watches cable news and baseball, reads local print news, and occasionally uses YouTube for repair tutorials.",
+       "shopping_behavior": "Usually shops in person, favors familiar stores, and compares prices carefully before larger purchases.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, hardware: monthly, electronics: every 5 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High"
+        }
+       ]
+      },
+      {
+       "age": 58,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Owner of a Landscaping Company",
+       "household_size": 3,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Practical and sociable, he prefers local solutions and dislikes ideological arguments. He is proud of being self-employed and evaluates proposals by their effect on small businesses.",
+       "values": [
+        "independence",
+        "small business",
+        "property rights",
+        "reliability"
+       ],
+       "interests": [
+        "hunting",
+        "landscaping",
+        "classic cars",
+        "local sports"
+       ],
+       "media_habits": "Listens to talk radio and country music, watches local television news, and uses Facebook to keep up with customers and neighbors.",
+       "shopping_behavior": "Buys supplies from local hardware and farm stores, prefers durable brands, and rarely changes products that work well.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "business supplies: weekly, groceries: weekly, restaurants: weekly, vehicles: every 5-7 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High"
+        }
+       ]
+      },
+      {
+       "age": 23,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "Some College",
+       "income_bracket": "<25k",
+       "occupation": "Hotel Front Desk Associate",
+       "household_size": 3,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Curious and ambitious, he is politically engaged but still forming firm views. He is concerned about finding stable housing and year-round employment in the area.",
+       "values": [
+        "opportunity",
+        "affordability",
+        "personal freedom",
+        "community"
+       ],
+       "interests": [
+        "gaming",
+        "live music",
+        "snowboarding",
+        "social media"
+       ],
+       "media_habits": "Uses TikTok, Reddit, and YouTube daily, follows local issues through friends and online groups, and rarely reads print newspapers.",
+       "shopping_behavior": "Primarily shops online, looks for discounts, and compares user reviews before buying electronics or clothing.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "restaurants: weekly, clothing: every 2 months, entertainment: weekly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democratic"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "Moderate"
+        }
+       ]
+      },
+      {
+       "age": 79,
+       "gender": "Male",
+       "location": "Lenox, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Postal Worker",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Reserved, dependable, and traditional, he values direct answers and familiar institutions. He is skeptical of rapid change and believes local officials should focus on basic services.",
+       "values": [
+        "stability",
+        "fiscal responsibility",
+        "neighborliness",
+        "public services"
+       ],
+       "interests": [
+        "gardening",
+        "birdwatching",
+        "veterans' groups",
+        "television news"
+       ],
+       "media_habits": "Reads a local weekly paper, watches evening television news, and uses email more often than social media.",
+       "shopping_behavior": "Shops locally and plans purchases carefully, favors established brands, and avoids unnecessary online transactions.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, household goods: quarterly, electronics: every 6-8 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democratic"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High"
+        }
+       ]
+      }
+     ],
+     "composition": {
+      "sampled": true,
+      "dimensions": [
+       "gender"
+      ],
+      "invented": [
+       "age",
+       "race",
+       "education",
+       "income"
+      ],
+      "notes": [
+       "gender: no Census counts for this panel; used the US adult split"
+      ],
+      "joint": "independence \u2014 marginals matched, correlation not modelled"
+     }
+    },
+    "storage_kind": "inline"
+   },
+   "artifact_id": "01a23d73-70fd-7f37-a666-e2e1593063d5",
+   "persisted": true
+  },
+  "error": null,
+  "conversation_id": "01a23d72-43a1-79c2-ba00-1525a00cd7a9",
+  "message_id": null,
+  "trace_id": null,
+  "traceparent": null,
+  "completed_at": "2026-12-03T19:48:25.460161",
+  "duration_ms": 62801
+ },
+ "run_result": {
+  "task_id": "01a23d73-7106-7ee0-86d2-763b509c1554",
+  "task_name": "synthetic_panel_take_survey",
+  "status": "completed",
+  "result": {
+   "panel_id": "01a23d73-70fd-7f37-a666-e2e1593063d5",
+   "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+   "total_personas": 50,
+   "responses_submitted": 50,
+   "status_breakdown": {
+    "COMPLETE": 50
+   },
+   "analytics_scope": {
+    "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+    "panel_id": "01a23d73-70fd-7f37-a666-e2e1593063d5",
+    "calibration_version": "uncalibrated",
+    "run_id": "01a23d73-7106-7ee0-86d2-763b509c1554"
+   },
+   "analytics_note": "To analyse this run, scope every analytics call to panel_id=01a23d73-70fd-7f37-a666-e2e1593063d5, run_id=01a23d73-7106-7ee0-86d2-763b509c1554 (calibration_version=uncalibrated). Omitting panel_id combines every panel that ran this survey; omitting run_id combines every run of this panel. If a result carries scope_warning, the numbers combine runs: say so.",
+   "sampled_answers": {
+    "sampled": 900,
+    "changed_from_top": 426
+   },
+   "artifact": {
+    "type": "survey_results",
+    "title": "Results \u2014 Survey \u00b7 AI Lenox",
+    "summary": "Target: 50 \u00b7 50 responses (50 complete) \u00b7 model: gpt-5.4-mini \u00b7 live analytics, crosstabs, responses",
+    "storage_kind": "reference",
+    "storage": {
+     "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+     "survey_name": "Survey",
+     "panel_id": "01a23d73-70fd-7f37-a666-e2e1593063d5",
+     "panel_name": "AI Lenox",
+     "panel_kind": "synthetic",
+     "calibration_version": "uncalibrated",
+     "panel_size": 50,
+     "responses_submitted": 50,
+     "service": "flashpoint-surveys",
+     "inference_backend": "openai",
+     "inference_model": "gpt-5.4-mini",
+     "inference_models": [
+      "gpt-5.4-mini"
+     ],
+     "last_run_id": "01a23d73-7106-7ee0-86d2-763b509c1554",
+     "fit_run_id": null
+    }
+   }
+  },
+  "error": null,
+  "conversation_id": "01a23d72-43a1-79c2-ba00-1525a00cd7a9",
+  "message_id": null,
+  "trace_id": null,
+  "traceparent": null,
+  "completed_at": "2026-12-03T19:49:08.990258",
+  "duration_ms": 43500
+ }
+}

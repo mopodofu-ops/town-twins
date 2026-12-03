@@ -1,0 +1,2536 @@
+{
+ "panel_id": "01a23d75-73e4-704f-8c15-d42d65e2b8c3",
+ "create_result": {
+  "task_id": "01a23d72-43d9-74e1-a5ee-2eadaf8573ab",
+  "task_name": "create_panel",
+  "status": "completed",
+  "result": {
+   "panel_id": "01a23d75-73e4-704f-8c15-d42d65e2b8c3",
+   "name": "AI Williamstown",
+   "num_respondents": 50,
+   "summary": "Panel 'AI Williamstown': 50/50 personas generated\nAge range: 23-82, median 52\nGender: Male: 25, Female: 25\nIncome: 50-75k: 16, 75-100k: 12, 100-150k: 11, 25-50k: 9, <25k: 2\nTop locations: Williamstown, USA (29), Williamstown, Massachusetts (21)\nTop roles: Home health aide (2), Retired public-school principal (1), College admissions counselor (1), Retired professor of comparative literature (1), Nonprofit development director (1)\nCOMPOSITION: sampled to real population marginals on gender. Invented by the generator, not sampled: age, race, education, income. Do not describe the panel as matching Census data on those. independence \u2014 marginals matched, correlation not modelled. Caveats: gender: no Census counts for this panel; used the US adult split.",
+   "composition": {
+    "sampled": true,
+    "dimensions": [
+     "gender"
+    ],
+    "invented": [
+     "age",
+     "race",
+     "education",
+     "income"
+    ],
+    "notes": [
+     "gender: no Census counts for this panel; used the US adult split"
+    ],
+    "joint": "independence \u2014 marginals matched, correlation not modelled"
+   },
+   "brief_check": null,
+   "brief_check_text": null,
+   "sample_personas": [
+    {
+     "age": 72,
+     "gender": "Male",
+     "location": "Williamstown, Massachusetts",
+     "education": "Bachelor's",
+     "income_bracket": "50-75k",
+     "occupation": "Retired public-school principal",
+     "household_size": 2,
+     "marital_status": "Married",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Civic-minded and steady, he prefers practical discussion over ideological arguments and follows local government closely.",
+     "values": [
+      "community",
+      "education",
+      "stability",
+      "environmental stewardship"
+     ],
+     "interests": [
+      "gardening",
+      "local history",
+      "hiking",
+      "town meetings"
+     ],
+     "media_habits": "Reads The Berkshire Eagle and the New York Times, listens to public radio, and watches evening news several times a week.",
+     "shopping_behavior": "Shops locally when possible, uses online retailers for specialty items, and favors durable products over bargain brands.",
+     "tech_adoption": "Mainstream",
+     "brand_loyalty": "Medium",
+     "purchase_frequency": "groceries: weekly, restaurants: twice monthly, books: monthly, electronics: every 3-4 years",
+     "survey_attitude": "Agreeable",
+     "trust_level": "High Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Democrat"
+      },
+      {
+       "name": "residency_status",
+       "value": "Year-round resident"
+      }
+     ]
+    },
+    {
+     "age": 34,
+     "gender": "Male",
+     "location": "Williamstown, Massachusetts",
+     "education": "Master's",
+     "income_bracket": "75-100k",
+     "occupation": "College admissions counselor",
+     "household_size": 3,
+     "marital_status": "Partnered",
+     "children": true,
+     "ethnicity": "Asian",
+     "personality": "Analytical and empathetic, he wants evidence but is generally optimistic about civic institutions and public investment.",
+     "values": [
+      "accessibility",
+      "education",
+      "fairness",
+      "sustainability"
+     ],
+     "interests": [
+      "cycling",
+      "podcasts",
+      "cooking",
+      "community volunteering"
+     ],
+     "media_habits": "Uses NPR, local email newsletters, Reddit, and Instagram, with limited cable news consumption.",
+     "shopping_behavior": "Primarily shops online, compares reviews carefully, and pays more for ethical or repairable goods.",
+     "tech_adoption": "Early Adopter",
+     "brand_loyalty": "Low",
+     "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, electronics: annually",
+     "survey_attitude": "Neutral",
+     "trust_level": "Moderate Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Democrat"
+      },
+      {
+       "name": "residency_status",
+       "value": "Year-round resident"
+      }
+     ]
+    },
+    {
+     "age": 67,
+     "gender": "Female",
+     "location": "Williamstown, Massachusetts",
+     "education": "PhD",
+     "income_bracket": "100-150k",
+     "occupation": "Retired professor of comparative literature",
+     "household_size": 1,
+     "marital_status": "Divorced",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Intellectually curious and independent, she welcomes nuance and is impatient with simplistic political claims.",
+     "values": [
+      "intellectual freedom",
+      "arts",
+      "social justice",
+      "privacy"
+     ],
+     "interests": [
+      "theater",
+      "reading",
+      "classical music",
+      "birding"
+     ],
+     "media_habits": "Reads several newspapers and literary journals, listens to public radio, and follows arts organizations online.",
+     "shopping_behavior": "Buys books and cultural tickets regularly, researches major purchases, and supports independent retailers.",
+     "tech_adoption": "Mainstream",
+     "brand_loyalty": "Low",
+     "purchase_frequency": "books: monthly, restaurants: weekly, cultural events: monthly, electronics: every 4 years",
+     "survey_attitude": "Skeptical",
+     "trust_level": "Moderate Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Democrat"
+      },
+      {
+       "name": "residency_status",
+       "value": "Year-round resident"
+      }
+     ]
+    },
+    {
+     "age": 45,
+     "gender": "Female",
+     "location": "Williamstown, Massachusetts",
+     "education": "Bachelor's",
+     "income_bracket": "75-100k",
+     "occupation": "Nonprofit development director",
+     "household_size": 4,
+     "marital_status": "Married",
+     "children": true,
+     "ethnicity": "Hispanic",
+     "personality": "Warm, organized, and highly community-oriented, she tends to support initiatives that visibly help families and local institutions.",
+     "values": [
+      "family",
+      "community",
+      "equity",
+      "reliability"
+     ],
+     "interests": [
+      "school activities",
+      "baking",
+      "fundraising",
+      "walking"
+     ],
+     "media_habits": "Uses Facebook and local community groups, reads local news online, and watches streaming television in the evening.",
+     "shopping_behavior": "Combines supermarket trips with online household orders, seeks sales, and favors businesses that support local causes.",
+     "tech_adoption": "Mainstream",
+     "brand_loyalty": "Medium",
+     "purchase_frequency": "groceries: twice weekly, restaurants: twice monthly, clothing: quarterly, household goods: monthly",
+     "survey_attitude": "Agreeable",
+     "trust_level": "Moderate Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Democrat"
+      },
+      {
+       "name": "residency_status",
+       "value": "Year-round resident"
+      }
+     ]
+    },
+    {
+     "age": 29,
+     "gender": "Male",
+     "location": "Williamstown, Massachusetts",
+     "education": "Some College",
+     "income_bracket": "25-50k",
+     "occupation": "Restaurant line cook",
+     "household_size": 2,
+     "marital_status": "Single",
+     "children": false,
+     "ethnicity": "Mixed",
+     "personality": "Independent and blunt, he is focused on affordability and skeptical that elected officials understand service workers.",
+     "values": [
+      "affordability",
+      "independence",
+      "fair wages",
+      "loyalty"
+     ],
+     "interests": [
+      "music",
+      "snowboarding",
+      "gaming",
+      "cooking"
+     ],
+     "media_habits": "Gets news from YouTube, podcasts, TikTok, and conversations with coworkers rather than newspapers.",
+     "shopping_behavior": "Price-conscious and mostly online for clothing, while buying food and basic goods locally or at discount stores.",
+     "tech_adoption": "Early Adopter",
+     "brand_loyalty": "Very Low",
+     "purchase_frequency": "restaurants: weekly, groceries: weekly, entertainment: weekly, electronics: every 2 years",
+     "survey_attitude": "Skeptical",
+     "trust_level": "Low Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Independent-leaning Democrat"
+      },
+      {
+       "name": "residency_status",
+       "value": "Year-round resident"
+      }
+     ]
+    }
+   ],
+   "artifact": {
+    "type": "panel",
+    "title": "AI Williamstown",
+    "summary": "50 personas",
+    "storage": {
+     "panel_id": "01a23d74-57f7-71a3-83bc-8be831012304",
+     "personas": [
+      {
+       "age": 72,
+       "gender": "Male",
+       "location": "Williamstown, Massachusetts",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired public-school principal",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Civic-minded and steady, he prefers practical discussion over ideological arguments and follows local government closely.",
+       "values": [
+        "community",
+        "education",
+        "stability",
+        "environmental stewardship"
+       ],
+       "interests": [
+        "gardening",
+        "local history",
+        "hiking",
+        "town meetings"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and the New York Times, listens to public radio, and watches evening news several times a week.",
+       "shopping_behavior": "Shops locally when possible, uses online retailers for specialty items, and favors durable products over bargain brands.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, books: monthly, electronics: every 3-4 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 34,
+       "gender": "Male",
+       "location": "Williamstown, Massachusetts",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "College admissions counselor",
+       "household_size": 3,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "Asian",
+       "personality": "Analytical and empathetic, he wants evidence but is generally optimistic about civic institutions and public investment.",
+       "values": [
+        "accessibility",
+        "education",
+        "fairness",
+        "sustainability"
+       ],
+       "interests": [
+        "cycling",
+        "podcasts",
+        "cooking",
+        "community volunteering"
+       ],
+       "media_habits": "Uses NPR, local email newsletters, Reddit, and Instagram, with limited cable news consumption.",
+       "shopping_behavior": "Primarily shops online, compares reviews carefully, and pays more for ethical or repairable goods.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 67,
+       "gender": "Female",
+       "location": "Williamstown, Massachusetts",
+       "education": "PhD",
+       "income_bracket": "100-150k",
+       "occupation": "Retired professor of comparative literature",
+       "household_size": 1,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Intellectually curious and independent, she welcomes nuance and is impatient with simplistic political claims.",
+       "values": [
+        "intellectual freedom",
+        "arts",
+        "social justice",
+        "privacy"
+       ],
+       "interests": [
+        "theater",
+        "reading",
+        "classical music",
+        "birding"
+       ],
+       "media_habits": "Reads several newspapers and literary journals, listens to public radio, and follows arts organizations online.",
+       "shopping_behavior": "Buys books and cultural tickets regularly, researches major purchases, and supports independent retailers.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "books: monthly, restaurants: weekly, cultural events: monthly, electronics: every 4 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 45,
+       "gender": "Female",
+       "location": "Williamstown, Massachusetts",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Nonprofit development director",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Hispanic",
+       "personality": "Warm, organized, and highly community-oriented, she tends to support initiatives that visibly help families and local institutions.",
+       "values": [
+        "family",
+        "community",
+        "equity",
+        "reliability"
+       ],
+       "interests": [
+        "school activities",
+        "baking",
+        "fundraising",
+        "walking"
+       ],
+       "media_habits": "Uses Facebook and local community groups, reads local news online, and watches streaming television in the evening.",
+       "shopping_behavior": "Combines supermarket trips with online household orders, seeks sales, and favors businesses that support local causes.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: twice weekly, restaurants: twice monthly, clothing: quarterly, household goods: monthly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 29,
+       "gender": "Male",
+       "location": "Williamstown, Massachusetts",
+       "education": "Some College",
+       "income_bracket": "25-50k",
+       "occupation": "Restaurant line cook",
+       "household_size": 2,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Independent and blunt, he is focused on affordability and skeptical that elected officials understand service workers.",
+       "values": [
+        "affordability",
+        "independence",
+        "fair wages",
+        "loyalty"
+       ],
+       "interests": [
+        "music",
+        "snowboarding",
+        "gaming",
+        "cooking"
+       ],
+       "media_habits": "Gets news from YouTube, podcasts, TikTok, and conversations with coworkers rather than newspapers.",
+       "shopping_behavior": "Price-conscious and mostly online for clothing, while buying food and basic goods locally or at discount stores.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, entertainment: weekly, electronics: every 2 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent-leaning Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 78,
+       "gender": "Male",
+       "location": "Williamstown, Massachusetts",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Retired building contractor",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Practical and plainspoken, he values self-reliance and dislikes what he sees as excessive political partisanship.",
+       "values": [
+        "self-reliance",
+        "fiscal responsibility",
+        "family",
+        "public safety"
+       ],
+       "interests": [
+        "woodworking",
+        "fishing",
+        "local sports",
+        "car maintenance"
+       ],
+       "media_habits": "Reads a daily newspaper, watches local television news, and occasionally uses Facebook to keep up with neighbors.",
+       "shopping_behavior": "Prefers local stores and familiar tradespeople, compares prices for major purchases, and rarely buys trendy products.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, hardware: monthly, vehicles: every 8 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 52,
+       "gender": "Female",
+       "location": "Williamstown, Massachusetts",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Museum education curator",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "African American",
+       "personality": "Thoughtful and collaborative, she is attentive to representation and expects institutions to demonstrate their values through action.",
+       "values": [
+        "inclusion",
+        "arts",
+        "education",
+        "accountability"
+       ],
+       "interests": [
+        "museums",
+        "photography",
+        "yoga",
+        "travel"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and national newspapers, follows museum and civic accounts on Instagram, and listens to podcasts.",
+       "shopping_behavior": "Researches purchases online, supports independent and minority-owned businesses, and is willing to pay for quality.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: weekly, cultural events: monthly, clothing: quarterly, electronics: every 2 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 61,
+       "gender": "Male",
+       "location": "Williamstown, Massachusetts",
+       "education": "Bachelor's",
+       "income_bracket": "100-150k",
+       "occupation": "Financial planner",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Measured and financially cautious, he prefers incremental solutions and evaluates proposals through their local tax impact.",
+       "values": [
+        "fiscal prudence",
+        "family",
+        "property rights",
+        "stewardship"
+       ],
+       "interests": [
+        "golf",
+        "investing",
+        "skiing",
+        "home improvement"
+       ],
+       "media_habits": "Reads financial publications and local newspapers, watches cable news selectively, and uses LinkedIn professionally.",
+       "shopping_behavior": "Compares high-value purchases extensively, prefers established brands, and uses local professionals for home projects.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, sporting goods: quarterly, electronics: every 3 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 23,
+       "gender": "Female",
+       "location": "Williamstown, Massachusetts",
+       "education": "Bachelor's",
+       "income_bracket": "<25k",
+       "occupation": "Graduate student and campus research assistant",
+       "household_size": 3,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Black",
+       "personality": "Idealistic and energetic, she is highly engaged with climate and social issues but still learning how town-level government works.",
+       "values": [
+        "climate action",
+        "social justice",
+        "affordability",
+        "creativity"
+       ],
+       "interests": [
+        "activism",
+        "film",
+        "cycling",
+        "live music"
+       ],
+       "media_habits": "Uses TikTok, Instagram, podcasts, and online student publications, with little traditional television.",
+       "shopping_behavior": "Primarily shops online or at thrift stores, compares prices, and avoids brands perceived as wasteful.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: monthly, electronics: every 2 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 40,
+       "gender": "Female",
+       "location": "Williamstown, Massachusetts",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Elementary school teacher",
+       "household_size": 5,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Patient and community-focused, she tries to hear opposing views but is especially attentive to schools, childcare, and housing costs.",
+       "values": [
+        "children",
+        "education",
+        "community",
+        "security"
+       ],
+       "interests": [
+        "reading",
+        "hiking",
+        "school events",
+        "crafts"
+       ],
+       "media_habits": "Reads local news and education newsletters, uses Facebook, and watches streaming dramas after work.",
+       "shopping_behavior": "Plans purchases around a household budget, shops at supermarkets and local stores, and uses online subscriptions for convenience.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: twice weekly, restaurants: twice monthly, children's items: monthly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 70,
+       "gender": "Male",
+       "location": "Williamstown, Massachusetts",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Retired environmental consultant",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Evidence-driven and reserved, he supports conservation but questions whether proposed plans are financially and scientifically sound.",
+       "values": [
+        "conservation",
+        "independence",
+        "competence",
+        "long-term planning"
+       ],
+       "interests": [
+        "cross-country skiing",
+        "fly-fishing",
+        "mapmaking",
+        "gardening"
+       ],
+       "media_habits": "Reads environmental journals and local newspapers, listens to public radio, and rarely uses social media.",
+       "shopping_behavior": "Buys fewer, higher-quality goods, prefers local suppliers, and researches technical products carefully.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, outdoor equipment: annually, restaurants: monthly, electronics: every 4 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 57,
+       "gender": "Female",
+       "location": "Williamstown, Massachusetts",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Home health aide",
+       "household_size": 3,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Resilient and warm, she is politically aware through lived experience and wants local officials to focus on practical services.",
+       "values": [
+        "family",
+        "affordability",
+        "health",
+        "respect"
+       ],
+       "interests": [
+        "church activities",
+        "cooking",
+        "gardening",
+        "R&B music"
+       ],
+       "media_habits": "Watches local television news, uses Facebook daily, and listens to radio while working and commuting.",
+       "shopping_behavior": "Shops carefully around sales and coupons, uses neighborhood businesses, and buys online only when prices are clearly lower.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: quarterly, household goods: monthly",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 48,
+       "gender": "Female",
+       "location": "Williamstown, Massachusetts",
+       "education": "PhD",
+       "income_bracket": "100-150k",
+       "occupation": "College historian",
+       "household_size": 1,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "South Asian",
+       "personality": "Independent and exacting, she enjoys debate and is quick to distinguish well-supported claims from rhetoric.",
+       "values": [
+        "knowledge",
+        "democracy",
+        "pluralism",
+        "cultural preservation"
+       ],
+       "interests": [
+        "archives",
+        "theater",
+        "walking",
+        "international cooking"
+       ],
+       "media_habits": "Reads multiple newspapers and academic publications, listens to long-form podcasts, and follows local discussions online.",
+       "shopping_behavior": "Researches extensively, buys books and specialty food online, and favors independent sellers over large chains.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "books: monthly, restaurants: weekly, cultural events: monthly, electronics: every 3 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 82,
+       "gender": "Male",
+       "location": "Williamstown, Massachusetts",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired postal worker",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Neighborly and routine-oriented, he is proud of his voting record and tends to trust people he knows locally more than distant institutions.",
+       "values": [
+        "community",
+        "honesty",
+        "security",
+        "tradition"
+       ],
+       "interests": [
+        "baseball",
+        "birdwatching",
+        "woodworking",
+        "community lunches"
+       ],
+       "media_habits": "Reads print newspapers, watches local news and sports, and uses a basic tablet for email and weather.",
+       "shopping_behavior": "Shops mostly in person, sticks with familiar products, and seeks senior discounts and straightforward prices.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, hardware: quarterly, electronics: every 6 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 36,
+       "gender": "Male",
+       "location": "Williamstown, Massachusetts",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Software product manager",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Fast-moving and pragmatic, he values innovation but becomes skeptical when local proposals lack measurable outcomes.",
+       "values": [
+        "innovation",
+        "efficiency",
+        "privacy",
+        "quality of life"
+       ],
+       "interests": [
+        "mountain biking",
+        "technology",
+        "board games",
+        "home brewing"
+       ],
+       "media_habits": "Uses podcasts, Reddit, YouTube, and digital newspapers, checking local updates through town email lists.",
+       "shopping_behavior": "Shops online, reads technical reviews, and pays for convenience while avoiding unnecessary subscriptions.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, hobby equipment: quarterly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent-leaning Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 64,
+       "gender": "Male",
+       "location": "Williamstown, Massachusetts",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired union electrician",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Direct and skeptical of elites, he is supportive of workers and public services but wary of expensive symbolic projects.",
+       "values": [
+        "fair wages",
+        "work ethic",
+        "community",
+        "affordability"
+       ],
+       "interests": [
+        "hunting",
+        "home repair",
+        "local sports",
+        "classic rock"
+       ],
+       "media_habits": "Watches cable and local news, reads online headlines, and follows union and community pages on Facebook.",
+       "shopping_behavior": "Prefers local hardware and grocery stores, compares prices, and chooses practical products with strong warranties.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, hardware: monthly, vehicles: every 7 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 31,
+       "gender": "Female",
+       "location": "Williamstown, Massachusetts",
+       "education": "Master's",
+       "income_bracket": "50-75k",
+       "occupation": "Public library program coordinator",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Latina",
+       "personality": "Friendly and collaborative, she is attentive to underserved residents and generally assumes good faith while checking facts.",
+       "values": [
+        "access",
+        "literacy",
+        "inclusion",
+        "community"
+       ],
+       "interests": [
+        "books",
+        "volunteering",
+        "dance",
+        "hiking"
+       ],
+       "media_habits": "Reads local digital news, follows libraries and nonprofits on Instagram, and listens to public radio and podcasts.",
+       "shopping_behavior": "Uses online price comparison, buys secondhand when practical, and intentionally supports local bookstores and caf\u00e9s.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "books: monthly, restaurants: weekly, groceries: weekly, clothing: quarterly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 74,
+       "gender": "Female",
+       "location": "Williamstown, Massachusetts",
+       "education": "Bachelor's",
+       "income_bracket": "100-150k",
+       "occupation": "Retired nonprofit executive",
+       "household_size": 2,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Civic-minded but cautious, she supports social programs and cultural institutions while wanting clear accountability for spending.",
+       "values": [
+        "service",
+        "arts",
+        "fiscal responsibility",
+        "compassion"
+       ],
+       "interests": [
+        "gardening",
+        "chamber music",
+        "volunteering",
+        "travel"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and national newspapers, listens to public radio, and uses Facebook for local groups.",
+       "shopping_behavior": "Favors independent shops and quality goods, donates regularly, and researches large household purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: weekly, cultural events: monthly, groceries: weekly, clothing: quarterly",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 55,
+       "gender": "Female",
+       "location": "Williamstown, Massachusetts",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Private-school head of admissions",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Polished and community-connected, she is socially liberal but prefers gradual change and carefully managed municipal budgets.",
+       "values": [
+        "education",
+        "community",
+        "tradition",
+        "cultural life"
+       ],
+       "interests": [
+        "tennis",
+        "theater",
+        "travel",
+        "fundraising"
+       ],
+       "media_habits": "Reads national and local newspapers, watches public television, and uses Instagram and professional networks.",
+       "shopping_behavior": "Shops both locally and online, values service and presentation, and is relatively willing to pay for established brands.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "restaurants: weekly, clothing: monthly, travel: several times yearly, electronics: every 3 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 43,
+       "gender": "Male",
+       "location": "Williamstown, Massachusetts",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Landscaping and tree-care business owner",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent and hardworking, he dislikes partisan labels and evaluates town issues through property taxes, roads, and local employment.",
+       "values": [
+        "independence",
+        "work ethic",
+        "family",
+        "practicality"
+       ],
+       "interests": [
+        "fishing",
+        "trucks",
+        "gardening",
+        "local hockey"
+       ],
+       "media_habits": "Listens to talk radio and podcasts while working, watches local news, and occasionally uses Facebook for business.",
+       "shopping_behavior": "Buys tools and supplies locally, compares commercial prices, and replaces equipment only when necessary.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, hardware and supplies: weekly, restaurants: twice monthly, electronics: every 3 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 26,
+       "gender": "Female",
+       "location": "Williamstown, Massachusetts",
+       "education": "Bachelor's",
+       "income_bracket": "25-50k",
+       "occupation": "Museum visitor-services associate",
+       "household_size": 1,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Curious and socially engaged, she cares about housing and transportation but is wary of institutional promises that do not include younger residents.",
+       "values": [
+        "affordability",
+        "arts",
+        "mobility",
+        "inclusion"
+       ],
+       "interests": [
+        "illustration",
+        "museums",
+        "cycling",
+        "indie music"
+       ],
+       "media_habits": "Uses Instagram, TikTok, podcasts, and local online newsletters, rarely watching broadcast news.",
+       "shopping_behavior": "Primarily shops online and at thrift stores, tracks prices closely, and spends selectively on experiences and local caf\u00e9s.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "restaurants: weekly, cultural events: monthly, clothing: monthly, electronics: every 2 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 68,
+       "gender": "Male",
+       "location": "Williamstown, USA",
+       "education": "PhD",
+       "income_bracket": "75-100k",
+       "occupation": "Retired Williams College history professor",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Reflective, civically engaged, and patient in discussion, though he strongly prefers evidence-based policy. He follows town affairs closely and participates in local meetings.",
+       "values": [
+        "education",
+        "civic participation",
+        "environmental stewardship",
+        "social equality"
+       ],
+       "interests": [
+        "history",
+        "hiking",
+        "classical music",
+        "local government"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and The New York Times, listens to public radio, and follows local civic discussions online.",
+       "shopping_behavior": "Shops at independent Williamstown businesses when possible, compares prices for household goods, and buys books frequently.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, books: monthly, electronics: every 3-4 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Consistently votes in local, state, and federal elections"
+        }
+       ]
+      },
+      {
+       "age": 44,
+       "gender": "Male",
+       "location": "Williamstown, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Public school principal",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Organized and community-minded, with a practical approach to disagreements. He wants local government to be ambitious but financially responsible.",
+       "values": [
+        "public education",
+        "family",
+        "fairness",
+        "fiscal responsibility"
+       ],
+       "interests": [
+        "basketball",
+        "cooking",
+        "reading",
+        "youth programs"
+       ],
+       "media_habits": "Uses Facebook and local news sites daily, listens to NPR during commuting, and occasionally watches cable news.",
+       "shopping_behavior": "Plans family purchases carefully, shops at supermarkets and online retailers, and supports local restaurants.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: twice weekly, restaurants: twice monthly, clothing: quarterly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Consistently votes in local, state, and federal elections"
+        }
+       ]
+      },
+      {
+       "age": 31,
+       "gender": "Male",
+       "location": "Williamstown, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Software developer for a small educational technology company",
+       "household_size": 1,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Asian",
+       "personality": "Analytical and independent, he is interested in policy but dislikes partisan rhetoric. He tends to investigate claims before forming an opinion.",
+       "values": [
+        "innovation",
+        "privacy",
+        "economic opportunity",
+        "sustainability"
+       ],
+       "interests": [
+        "cycling",
+        "computer programming",
+        "board games",
+        "live music"
+       ],
+       "media_habits": "Gets news from podcasts, Reddit, digital newspapers, and YouTube, while rarely watching broadcast television.",
+       "shopping_behavior": "Primarily shops online, reads technical reviews, and pays more for durable or ethically produced products.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, entertainment: monthly, electronics: 1-2 times yearly",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Usually votes, but researches candidates and occasionally skips uncontested local races"
+        }
+       ]
+      },
+      {
+       "age": 74,
+       "gender": "Male",
+       "location": "Williamstown, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired manufacturing operations manager",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Plainspoken and dependable, with a strong preference for gradual change. He is proud of the town but worries about taxes and housing costs.",
+       "values": [
+        "community stability",
+        "self-reliance",
+        "public safety",
+        "affordability"
+       ],
+       "interests": [
+        "fishing",
+        "woodworking",
+        "baseball",
+        "gardening"
+       ],
+       "media_habits": "Reads a printed newspaper, watches local television news, and uses Facebook mainly to keep up with relatives.",
+       "shopping_behavior": "Prefers local stores and familiar brands, but compares prices carefully on larger purchases.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, home improvement: monthly, electronics: every 5 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Consistently votes, including in local elections"
+        }
+       ]
+      },
+      {
+       "age": 57,
+       "gender": "Male",
+       "location": "Williamstown, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Owner of a small landscaping business",
+       "household_size": 3,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Hispanic",
+       "personality": "Sociable and hardworking, he is generous with neighbors but wary of policies that increase operating costs. He prefers practical local improvements over symbolic debates.",
+       "values": [
+        "family",
+        "small business",
+        "independence",
+        "community service"
+       ],
+       "interests": [
+        "hunting",
+        "automobiles",
+        "gardening",
+        "local sports"
+       ],
+       "media_habits": "Watches local and conservative-leaning television commentary, uses Facebook, and gets town information by word of mouth.",
+       "shopping_behavior": "Shops locally for supplies, seeks contractor discounts, and is price-conscious about household purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, tools and supplies: weekly, electronics: every 3 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Usually votes in federal elections and sometimes votes in local elections"
+        }
+       ]
+      },
+      {
+       "age": 39,
+       "gender": "Female",
+       "location": "Williamstown, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Nonprofit program director",
+       "household_size": 3,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Empathetic and energetic, she enjoys bringing people together around community projects. She is optimistic about public institutions but expects transparency.",
+       "values": [
+        "social justice",
+        "community inclusion",
+        "environmental sustainability",
+        "family"
+       ],
+       "interests": [
+        "volunteering",
+        "trail running",
+        "farmers markets",
+        "theater"
+       ],
+       "media_habits": "Reads local and national digital news, listens to podcasts, and is active on Instagram and neighborhood Facebook groups.",
+       "shopping_behavior": "Mixes online shopping with local businesses, prioritizing sustainable products and independent retailers when prices are reasonable.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, cultural events: monthly, clothing: quarterly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Consistently votes in local, state, and federal elections"
+        }
+       ]
+      },
+      {
+       "age": 52,
+       "gender": "Male",
+       "location": "Williamstown, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Independent carpenter and historic-home contractor",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Self-reliant and observant, he values craftsmanship and dislikes bureaucratic complexity. He is politically independent and can be persuaded by specific local proposals.",
+       "values": [
+        "craftsmanship",
+        "property rights",
+        "local character",
+        "financial prudence"
+       ],
+       "interests": [
+        "woodworking",
+        "skiing",
+        "architecture",
+        "camping"
+       ],
+       "media_habits": "Reads local newspapers and trade publications, listens to talk radio in his truck, and rarely posts on social media.",
+       "shopping_behavior": "Buys durable tools and materials from local suppliers, researches major purchases, and avoids unnecessary upgrades.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, tools: monthly, electronics: every 4 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Usually votes, with turnout highest in presidential elections"
+        }
+       ]
+      },
+      {
+       "age": 23,
+       "gender": "Male",
+       "location": "Williamstown, USA",
+       "education": "Some College",
+       "income_bracket": "<25k",
+       "occupation": "Restaurant server and part-time community college student",
+       "household_size": 3,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Curious and socially aware, but still developing firm views on local government. He is especially attentive to wages, transportation, and rental housing.",
+       "values": [
+        "affordability",
+        "personal freedom",
+        "opportunity",
+        "inclusion"
+       ],
+       "interests": [
+        "music",
+        "gaming",
+        "cooking",
+        "basketball"
+       ],
+       "media_habits": "Uses TikTok, Instagram, podcasts, and group chats for news, with occasional local reporting from online sources.",
+       "shopping_behavior": "Primarily shops online and at discount stores, compares prices closely, and spends selectively on dining and entertainment.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Votes in presidential elections and is becoming more consistent in local elections"
+        }
+       ]
+      },
+      {
+       "age": 63,
+       "gender": "Male",
+       "location": "Williamstown, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Retired medical researcher",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Methodical and skeptical of unsupported claims, he appreciates expertise but wants experts to acknowledge uncertainty. He takes a long-term view of town planning.",
+       "values": [
+        "evidence",
+        "public health",
+        "conservation",
+        "responsible governance"
+       ],
+       "interests": [
+        "birdwatching",
+        "classical literature",
+        "cross-country skiing",
+        "volunteering"
+       ],
+       "media_habits": "Reads The New York Times and The Berkshire Eagle, listens to science and public-affairs podcasts, and follows town documents online.",
+       "shopping_behavior": "Researches purchases extensively, favors quality and repairability, and supports local service providers.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, outdoor equipment: annually, electronics: every 3 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Consistently votes in local, state, and federal elections"
+        }
+       ]
+      },
+      {
+       "age": 48,
+       "gender": "Male",
+       "location": "Williamstown, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Building maintenance technician",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Practical and reserved, he cares about whether policies produce visible results. He is concerned about the cost of living and keeping working families in town.",
+       "values": [
+        "family",
+        "affordability",
+        "reliability",
+        "job security"
+       ],
+       "interests": [
+        "fishing",
+        "home repair",
+        "football",
+        "barbecuing"
+       ],
+       "media_habits": "Watches local television news and sports, uses Facebook, and hears much of his town news through coworkers and neighbors.",
+       "shopping_behavior": "Shops at supermarkets and chain stores for value, with occasional purchases from local hardware shops.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, home supplies: monthly, electronics: every 5 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Usually votes in presidential elections and occasionally in town elections"
+        }
+       ]
+      },
+      {
+       "age": 71,
+       "gender": "Female",
+       "location": "Williamstown, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired elementary school teacher",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Warm and community-oriented, she remembers local history and is quick to help neighbors. She generally favors inclusive public services but watches spending.",
+       "values": [
+        "education",
+        "neighborliness",
+        "fiscal responsibility",
+        "tradition"
+       ],
+       "interests": [
+        "gardening",
+        "quilting",
+        "book clubs",
+        "church activities"
+       ],
+       "media_habits": "Reads the local newspaper, watches public television and evening news, and uses email and Facebook regularly.",
+       "shopping_behavior": "Shops locally for groceries and gifts, uses coupons, and prefers brands she has trusted for years.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, books: monthly, clothing: twice yearly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Consistently votes in local, state, and federal elections"
+        }
+       ]
+      },
+      {
+       "age": 36,
+       "gender": "Female",
+       "location": "Williamstown, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Museum collections manager",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Asian",
+       "personality": "Thoughtful and detail-oriented, she values cultural institutions and careful planning. She is progressive on social issues but dislikes simplistic political messaging.",
+       "values": [
+        "culture",
+        "preservation",
+        "equity",
+        "professional integrity"
+       ],
+       "interests": [
+        "museums",
+        "photography",
+        "cycling",
+        "independent film"
+       ],
+       "media_habits": "Uses Instagram and digital newspapers, listens to arts and politics podcasts, and follows local cultural organizations.",
+       "shopping_behavior": "Buys specialty goods online and locally, researches provenance, and pays more for well-made products.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, cultural events: monthly, electronics: every 2 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Consistently votes, including in local elections"
+        }
+       ]
+      },
+      {
+       "age": 59,
+       "gender": "Female",
+       "location": "Williamstown, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Home health aide",
+       "household_size": 2,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Hispanic",
+       "personality": "Resilient and compassionate, she is attentive to the needs of older residents and working families. She is cautious about promises that do not address immediate household costs.",
+       "values": [
+        "family",
+        "healthcare access",
+        "economic security",
+        "respect"
+       ],
+       "interests": [
+        "cooking",
+        "church gatherings",
+        "soap operas",
+        "walking"
+       ],
+       "media_habits": "Watches local television and Spanish-language programming, uses Facebook, and relies on family and coworkers for local information.",
+       "shopping_behavior": "Shops at discount supermarkets, buys necessities in planned trips, and rarely makes impulse purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: twice yearly, electronics: every 4-5 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Usually votes in presidential and state elections, with occasional local participation"
+        }
+       ]
+      },
+      {
+       "age": 67,
+       "gender": "Female",
+       "location": "Williamstown, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Retired college administrator",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Confident and highly informed, she enjoys civic debate and expects competent administration. She is protective of Williamstown\u2019s cultural and natural assets.",
+       "values": [
+        "education",
+        "cultural vitality",
+        "environmental protection",
+        "good governance"
+       ],
+       "interests": [
+        "opera",
+        "hiking",
+        "travel",
+        "local philanthropy"
+       ],
+       "media_habits": "Reads several newspapers digitally, watches public-affairs programs, and follows town boards and nonprofit newsletters.",
+       "shopping_behavior": "Uses local businesses and higher-end online retailers, emphasizing quality and ethical sourcing over the lowest price.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, travel: several times yearly, cultural events: monthly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Consistently votes in every election"
+        }
+       ]
+      },
+      {
+       "age": 42,
+       "gender": "Female",
+       "location": "Williamstown, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Landscape architect",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Mixed",
+       "personality": "Creative and pragmatic, she looks for compromise between development and conservation. She is attentive to land use, housing, and climate resilience.",
+       "values": [
+        "sustainability",
+        "family",
+        "design",
+        "community planning"
+       ],
+       "interests": [
+        "gardening",
+        "skiing",
+        "architecture",
+        "farmers markets"
+       ],
+       "media_habits": "Reads design and local-news websites, uses Instagram and Facebook, and listens to podcasts while working.",
+       "shopping_behavior": "Researches purchases online, favors local food and durable goods, and avoids disposable products.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, garden supplies: monthly, clothing: quarterly",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Consistently votes in local, state, and federal elections"
+        }
+       ]
+      },
+      {
+       "age": 80,
+       "gender": "Female",
+       "location": "Williamstown, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired hospital dietary aide",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent and direct, she values familiar routines and personal kindness. She is concerned about senior services, transportation, and rising property-related costs.",
+       "values": [
+        "independence",
+        "healthcare",
+        "community safety",
+        "affordability"
+       ],
+       "interests": [
+        "gardening",
+        "crossword puzzles",
+        "day trips",
+        "television dramas"
+       ],
+       "media_habits": "Watches local evening news and daytime television, reads mailers and a local paper, and uses a basic tablet for email.",
+       "shopping_behavior": "Primarily shops in person, uses coupons, and prefers familiar stores and brands.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: annually, electronics: every 6 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Consistently votes, using absentee or early voting when needed"
+        }
+       ]
+      },
+      {
+       "age": 29,
+       "gender": "Female",
+       "location": "Williamstown, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Freelance graphic designer",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "African American",
+       "personality": "Expressive and entrepreneurial, she is enthusiastic about local arts and inclusive community life. She is skeptical of institutions that lack visible accountability.",
+       "values": [
+        "creativity",
+        "racial equity",
+        "economic independence",
+        "community inclusion"
+       ],
+       "interests": [
+        "illustration",
+        "live music",
+        "yoga",
+        "local restaurants"
+       ],
+       "media_habits": "Active on Instagram, TikTok, and local Facebook groups, while also listening to independent news and culture podcasts.",
+       "shopping_behavior": "Shops online and at independent stores, supports local makers, and compares reviews before buying technology.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, entertainment: monthly, electronics: annually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Consistently votes in presidential and state elections and usually votes locally"
+        }
+       ]
+      },
+      {
+       "age": 55,
+       "gender": "Female",
+       "location": "Williamstown, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Private-school college counselor",
+       "household_size": 5,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Polished and diplomatic, she seeks consensus but has strong views about educational opportunity. She is attentive to how town decisions affect both permanent residents and seasonal property owners.",
+       "values": [
+        "education",
+        "family",
+        "civic responsibility",
+        "opportunity"
+       ],
+       "interests": [
+        "tennis",
+        "reading",
+        "travel",
+        "volunteering"
+       ],
+       "media_habits": "Reads national newspapers and local newsletters, watches streaming news programs, and uses LinkedIn and Facebook.",
+       "shopping_behavior": "Combines online convenience with local specialty shops, values service, and is willing to pay for quality.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: monthly, travel: several times yearly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Consistently votes in every election"
+        }
+       ]
+      },
+      {
+       "age": 46,
+       "gender": "Female",
+       "location": "Williamstown, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Library services coordinator",
+       "household_size": 3,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Quietly observant and service-oriented, she values access to information and public resources. She is cautious about political claims and prefers reading original documents.",
+       "values": [
+        "accessibility",
+        "public services",
+        "literacy",
+        "fairness"
+       ],
+       "interests": [
+        "books",
+        "birdwatching",
+        "knitting",
+        "community events"
+       ],
+       "media_habits": "Reads digital and print newspapers, listens to public radio, and uses Facebook groups for town announcements.",
+       "shopping_behavior": "Compares prices online but deliberately supports independent bookstores, local food sellers, and repair shops.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, books: monthly, restaurants: twice monthly, electronics: every 4 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Usually votes in all major elections and many town elections"
+        }
+       ]
+      },
+      {
+       "age": 61,
+       "gender": "Female",
+       "location": "Williamstown, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired nonprofit finance manager",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Careful and financially disciplined, she supports social programs but wants measurable results. She is willing to challenge popular proposals if the funding is unclear.",
+       "values": [
+        "accountability",
+        "community stability",
+        "social responsibility",
+        "fiscal prudence"
+       ],
+       "interests": [
+        "gardening",
+        "chamber music",
+        "tax policy",
+        "walking"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and financial news, listens to public radio, and follows local government websites.",
+       "shopping_behavior": "Plans purchases, compares total costs, and favors reliable midrange brands and local service providers.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, home goods: quarterly, electronics: every 4 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Consistently votes in local, state, and federal elections"
+        }
+       ]
+      },
+      {
+       "age": 34,
+       "gender": "Female",
+       "location": "Williamstown, USA",
+       "education": "PhD",
+       "income_bracket": "75-100k",
+       "occupation": "Williams College research scientist",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "South Asian",
+       "personality": "Evidence-driven and intellectually curious, she is open to changing her mind when presented with credible data. She is particularly sensitive to climate, housing, and transportation issues.",
+       "values": [
+        "research",
+        "sustainability",
+        "equal opportunity",
+        "innovation"
+       ],
+       "interests": [
+        "running",
+        "science outreach",
+        "cooking",
+        "international travel"
+       ],
+       "media_habits": "Reads academic and digital news sources, listens to science podcasts, and uses Reddit and professional networks.",
+       "shopping_behavior": "Shops online for convenience, evaluates product evidence and reviews, and seeks environmentally responsible options.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, travel: several times yearly, electronics: annually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Consistently votes in local, state, and federal elections"
+        }
+       ]
+      },
+      {
+       "age": 69,
+       "gender": "Male",
+       "location": "Williamstown, USA",
+       "education": "Bachelor's",
+       "income_bracket": "100-150k",
+       "occupation": "Retired corporate attorney and seasonal property owner",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Self-assured and argumentative, he enjoys testing assumptions and is wary of one-party consensus. He cares about preserving the town\u2019s character while limiting unnecessary regulation.",
+       "values": [
+        "property rights",
+        "fiscal restraint",
+        "local character",
+        "personal responsibility"
+       ],
+       "interests": [
+        "golf",
+        "fly-fishing",
+        "history",
+        "home renovation"
+       ],
+       "media_habits": "Reads national newspapers and business news, watches cable political commentary, and checks town notices online when in residence.",
+       "shopping_behavior": "Purchases higher-quality goods, uses local contractors, and researches major home and property expenses carefully.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly when in town, restaurants: weekly, home improvement: quarterly, electronics: every 3 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Seasonal resident with second home"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Consistently votes in federal elections and votes locally when eligible and present"
+        }
+       ]
+      },
+      {
+       "age": 27,
+       "gender": "Male",
+       "location": "Williamstown, USA",
+       "education": "Bachelor's",
+       "income_bracket": "25-50k",
+       "occupation": "Outdoor education instructor",
+       "household_size": 3,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Adventurous and community-minded, he is enthusiastic about conservation and outdoor access. He is somewhat distrustful of political institutions but engaged with local issues affecting renters and young workers.",
+       "values": [
+        "environmental protection",
+        "affordability",
+        "community",
+        "personal freedom"
+       ],
+       "interests": [
+        "rock climbing",
+        "skiing",
+        "camping",
+        "live music"
+       ],
+       "media_habits": "Uses Instagram, Reddit, podcasts, and local online groups, with little interest in cable news.",
+       "shopping_behavior": "Buys used gear when possible, shops online for specialty equipment, and supports local cafes and outdoor businesses.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, outdoor gear: quarterly, electronics: every 2 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Votes selectively, mainly in presidential and high-salience local elections"
+        }
+       ]
+      },
+      {
+       "age": 76,
+       "gender": "Male",
+       "location": "Williamstown, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired postal carrier",
+       "household_size": 2,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Friendly and routine-oriented, he knows many neighbors and trusts personal experience more than abstract promises. He supports practical services for seniors and working residents.",
+       "values": [
+        "neighborliness",
+        "reliability",
+        "public safety",
+        "affordability"
+       ],
+       "interests": [
+        "woodworking",
+        "bowling",
+        "gardening",
+        "local history"
+       ],
+       "media_habits": "Reads the printed local paper, watches local news and sports, and uses a simple smartphone for calls and messages.",
+       "shopping_behavior": "Prefers in-person shopping, buys familiar brands, and uses local stores for repairs and household needs.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, home supplies: monthly, electronics: every 6 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Consistently votes in local, state, and federal elections"
+        }
+       ]
+      },
+      {
+       "age": 50,
+       "gender": "Male",
+       "location": "Williamstown, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "College admissions consultant",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Analytical and competitive, he appreciates efficient administration and strong schools. He is politically moderate in tone but skeptical of proposals he sees as financially unrealistic.",
+       "values": [
+        "education",
+        "efficiency",
+        "family",
+        "economic opportunity"
+       ],
+       "interests": [
+        "tennis",
+        "podcasts",
+        "travel",
+        "cooking"
+       ],
+       "media_habits": "Reads national and local digital newspapers, listens to business podcasts, and uses LinkedIn and Facebook.",
+       "shopping_behavior": "Researches purchases, pays for convenience, and alternates between local businesses and major online retailers.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, electronics: every 2 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Consistently votes, including in local elections"
+        }
+       ]
+      },
+      {
+       "age": 72,
+       "gender": "Male",
+       "location": "Williamstown, USA",
+       "education": "PhD",
+       "income_bracket": "75-100k",
+       "occupation": "Retired Williams College History Professor",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Thoughtful, civic-minded, and accustomed to weighing evidence carefully. He is socially liberal but fiscally attentive and dislikes overheated political rhetoric.",
+       "values": [
+        "education",
+        "community",
+        "environmental stewardship",
+        "democratic institutions"
+       ],
+       "interests": [
+        "local history",
+        "classical music",
+        "hiking",
+        "public lectures"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and The New York Times, listens to public radio, and follows Williams College and town-government news online.",
+       "shopping_behavior": "Shops locally when possible, uses independent retailers for books and food, and compares prices online for larger purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, books: monthly, electronics: every 3-5 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Harris"
+        }
+       ]
+      },
+      {
+       "age": 34,
+       "gender": "Female",
+       "location": "Williamstown, USA",
+       "education": "Master's",
+       "income_bracket": "50-75k",
+       "occupation": "Public School Special Education Teacher",
+       "household_size": 3,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "Mixed",
+       "personality": "Empathetic and practical, with strong concern for children and accessible public services. She is politically engaged but skeptical of promises that lack funding details.",
+       "values": [
+        "family",
+        "inclusion",
+        "public education",
+        "fairness"
+       ],
+       "interests": [
+        "trail running",
+        "children's activities",
+        "baking",
+        "community volunteering"
+       ],
+       "media_habits": "Uses Instagram and local Facebook groups, listens to NPR during her commute, and checks regional news several times a week.",
+       "shopping_behavior": "Combines local shopping with online purchases, prioritizing durability and teacher discounts over prestige brands.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, clothing: quarterly, electronics: every 3 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Harris"
+        }
+       ]
+      },
+      {
+       "age": 46,
+       "gender": "Male",
+       "location": "Williamstown, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Landscape Contractor and Small-Business Owner",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent-minded and direct, preferring practical local solutions to ideological arguments. He is proud of his business and wary of regulations that increase operating costs.",
+       "values": [
+        "self-reliance",
+        "family",
+        "property rights",
+        "work ethic"
+       ],
+       "interests": [
+        "fishing",
+        "hunting",
+        "home improvement",
+        "college basketball"
+       ],
+       "media_habits": "Reads local newspapers, watches cable news clips, and follows conservative and small-business commentators on Facebook and YouTube.",
+       "shopping_behavior": "Buys tools and supplies from local hardware stores, seeks contractor discounts, and researches expensive equipment before purchasing.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "fuel and work supplies: weekly, groceries: weekly, restaurants: weekly, equipment: annually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Trump"
+        }
+       ]
+      },
+      {
+       "age": 68,
+       "gender": "Female",
+       "location": "Williamstown, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired Nonprofit Development Director",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Warm and organized, with a strong sense of responsibility toward neighbors and local institutions. She supports progressive causes but prefers respectful, fact-based discussion.",
+       "values": [
+        "community",
+        "racial equity",
+        "financial security",
+        "service"
+       ],
+       "interests": [
+        "gardening",
+        "book clubs",
+        "church activities",
+        "theater"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and national newspapers, watches PBS, and participates in neighborhood email lists rather than short-form social media.",
+       "shopping_behavior": "Shops at local markets and regional chains, plans purchases carefully, and favors brands with reliable customer service.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: twice yearly, cultural events: monthly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "2024_presidential_vote",
+         "value": "Harris"
+        }
+       ]
+      }
+     ],
+     "composition": {
+      "sampled": true,
+      "dimensions": [
+       "gender"
+      ],
+      "invented": [
+       "age",
+       "race",
+       "education",
+       "income"
+      ],
+      "notes": [
+       "gender: no Census counts for this panel; used the US adult split"
+      ],
+      "joint": "independence \u2014 marginals matched, correlation not modelled"
+     }
+    },
+    "storage_kind": "inline"
+   },
+   "artifact_id": "01a23d75-73e0-7c47-8300-7dc25bbef29c",
+   "persisted": true
+  },
+  "error": null,
+  "conversation_id": "01a23d72-43d9-74e1-a5ee-2e953958a965",
+  "message_id": null,
+  "trace_id": null,
+  "traceparent": null,
+  "completed_at": "2026-12-03T19:50:37.271588",
+  "duration_ms": 72671
+ },
+ "run_result": {
+  "task_id": "01a23d75-73ea-7cc2-96dc-885b4467dfcb",
+  "task_name": "synthetic_panel_take_survey",
+  "status": "completed",
+  "result": {
+   "panel_id": "01a23d75-73e0-7c47-8300-7dc25bbef29c",
+   "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+   "total_personas": 50,
+   "responses_submitted": 50,
+   "status_breakdown": {
+    "COMPLETE": 50
+   },
+   "analytics_scope": {
+    "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+    "panel_id": "01a23d75-73e0-7c47-8300-7dc25bbef29c",
+    "calibration_version": "uncalibrated",
+    "run_id": "01a23d75-73ea-7cc2-96dc-885b4467dfcb"
+   },
+   "analytics_note": "To analyse this run, scope every analytics call to panel_id=01a23d75-73e0-7c47-8300-7dc25bbef29c, run_id=01a23d75-73ea-7cc2-96dc-885b4467dfcb (calibration_version=uncalibrated). Omitting panel_id combines every panel that ran this survey; omitting run_id combines every run of this panel. If a result carries scope_warning, the numbers combine runs: say so.",
+   "sampled_answers": {
+    "sampled": 900,
+    "changed_from_top": 385
+   },
+   "artifact": {
+    "type": "survey_results",
+    "title": "Results \u2014 Survey \u00b7 AI Williamstown",
+    "summary": "Target: 50 \u00b7 50 responses (50 complete) \u00b7 model: gpt-5.4-mini \u00b7 live analytics, crosstabs, responses",
+    "storage_kind": "reference",
+    "storage": {
+     "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+     "survey_name": "Survey",
+     "panel_id": "01a23d75-73e0-7c47-8300-7dc25bbef29c",
+     "panel_name": "AI Williamstown",
+     "panel_kind": "synthetic",
+     "calibration_version": "uncalibrated",
+     "panel_size": 50,
+     "responses_submitted": 50,
+     "service": "flashpoint-surveys",
+     "inference_backend": "openai",
+     "inference_model": "gpt-5.4-mini",
+     "inference_models": [
+      "gpt-5.4-mini"
+     ],
+     "last_run_id": "01a23d75-73ea-7cc2-96dc-885b4467dfcb",
+     "fit_run_id": null
+    }
+   }
+  },
+  "error": null,
+  "conversation_id": "01a23d72-43d9-74e1-a5ee-2e953958a965",
+  "message_id": null,
+  "trace_id": null,
+  "traceparent": null,
+  "completed_at": "2026-12-03T19:51:20.947796",
+  "duration_ms": 43647
+ }
+}

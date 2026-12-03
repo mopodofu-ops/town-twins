@@ -1,0 +1,2242 @@
+{
+ "panel_id": "01a23d74-61f7-78bb-a181-d6e37904cc5d",
+ "create_result": {
+  "task_id": "01a23d72-43ad-7312-8f1c-deb78bfb2ec8",
+  "task_name": "create_panel",
+  "status": "completed",
+  "result": {
+   "panel_id": "01a23d74-61f7-78bb-a181-d6e37904cc5d",
+   "name": "AI Lee",
+   "num_respondents": 50,
+   "summary": "Panel 'AI Lee': 50/50 personas generated\nAge range: 24-87, median 55\nGender: Male: 25, Female: 25\nIncome: 50-75k: 20, 75-100k: 14, 25-50k: 10, 100-150k: 6\nTop locations: Lee, USA (50)\nTop roles: Retired paper mill maintenance supervisor (1), Retired municipal administrator (1), Public school guidance counselor (1), Registered nurse at a regional hospital (1), Licensed building contractor (1)\nCOMPOSITION: sampled to real population marginals on gender. Invented by the generator, not sampled: age, race, education, income. Do not describe the panel as matching Census data on those. independence \u2014 marginals matched, correlation not modelled. Caveats: gender: no Census counts for this panel; used the US adult split.",
+   "composition": {
+    "sampled": true,
+    "dimensions": [
+     "gender"
+    ],
+    "invented": [
+     "age",
+     "race",
+     "education",
+     "income"
+    ],
+    "notes": [
+     "gender: no Census counts for this panel; used the US adult split"
+    ],
+    "joint": "independence \u2014 marginals matched, correlation not modelled"
+   },
+   "brief_check": null,
+   "brief_check_text": null,
+   "sample_personas": [
+    {
+     "age": 72,
+     "gender": "Male",
+     "location": "Lee, USA",
+     "education": "High School",
+     "income_bracket": "50-75k",
+     "occupation": "Retired paper mill maintenance supervisor",
+     "household_size": 2,
+     "marital_status": "Married",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Steady and community-minded, he prefers practical evidence and dislikes political theatrics.",
+     "values": [
+      "family",
+      "community",
+      "financial security",
+      "tradition"
+     ],
+     "interests": [
+      "fishing",
+      "woodworking",
+      "local history",
+      "baseball"
+     ],
+     "media_habits": "Reads The Berkshire Eagle and watches local television news, with occasional Facebook use.",
+     "shopping_behavior": "Usually shops locally and compares prices for major purchases, but favors familiar businesses.",
+     "tech_adoption": "Late Adopter",
+     "brand_loyalty": "High",
+     "purchase_frequency": "groceries: weekly, restaurants: twice monthly, household goods: monthly, electronics: every 4-5 years",
+     "survey_attitude": "Neutral",
+     "trust_level": "Moderate Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Republican"
+      }
+     ]
+    },
+    {
+     "age": 64,
+     "gender": "Male",
+     "location": "Lee, USA",
+     "education": "Bachelor's",
+     "income_bracket": "75-100k",
+     "occupation": "Retired municipal administrator",
+     "household_size": 2,
+     "marital_status": "Married",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Analytical and civically engaged, he tends to separate local concerns from national partisan disputes.",
+     "values": [
+      "good governance",
+      "fiscal responsibility",
+      "public safety",
+      "fairness"
+     ],
+     "interests": [
+      "hiking",
+      "town meetings",
+      "gardening",
+      "history"
+     ],
+     "media_habits": "Follows local newspapers, public radio, and national cable news while checking community Facebook groups.",
+     "shopping_behavior": "Researches purchases online but spends at independent Berkshire County stores when possible.",
+     "tech_adoption": "Mainstream",
+     "brand_loyalty": "Medium",
+     "purchase_frequency": "groceries: weekly, restaurants: weekly, home improvement: monthly, electronics: annually",
+     "survey_attitude": "Skeptical",
+     "trust_level": "Low Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Independent"
+      }
+     ]
+    },
+    {
+     "age": 39,
+     "gender": "Female",
+     "location": "Lee, USA",
+     "education": "Master's",
+     "income_bracket": "100-150k",
+     "occupation": "Public school guidance counselor",
+     "household_size": 4,
+     "marital_status": "Married",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Empathetic and organized, she values inclusion and tends to consider several sides before deciding.",
+     "values": [
+      "education",
+      "community",
+      "equality",
+      "family"
+     ],
+     "interests": [
+      "reading",
+      "yoga",
+      "school activities",
+      "hiking"
+     ],
+     "media_habits": "Uses Instagram and Facebook, listens to NPR, and reads regional news online several times a week.",
+     "shopping_behavior": "Primarily shops online for convenience but supports local farms, bookstores, and small retailers.",
+     "tech_adoption": "Early Adopter",
+     "brand_loyalty": "Medium",
+     "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: monthly, electronics: annually",
+     "survey_attitude": "Agreeable",
+     "trust_level": "High Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Democrat"
+      }
+     ]
+    },
+    {
+     "age": 58,
+     "gender": "Female",
+     "location": "Lee, USA",
+     "education": "Bachelor's",
+     "income_bracket": "75-100k",
+     "occupation": "Registered nurse at a regional hospital",
+     "household_size": 3,
+     "marital_status": "Divorced",
+     "children": true,
+     "ethnicity": "African American",
+     "personality": "Direct but compassionate, she is attentive to practical impacts on working families and older residents.",
+     "values": [
+      "healthcare",
+      "security",
+      "family",
+      "fairness"
+     ],
+     "interests": [
+      "cooking",
+      "church activities",
+      "gardening",
+      "walking"
+     ],
+     "media_habits": "Watches local news, follows health information on Facebook, and listens to podcasts during commutes.",
+     "shopping_behavior": "Combines discount-chain shopping with online ordering and checks reviews before buying unfamiliar products.",
+     "tech_adoption": "Mainstream",
+     "brand_loyalty": "Low",
+     "purchase_frequency": "groceries: weekly, restaurants: twice monthly, clothing: quarterly, electronics: every 3 years",
+     "survey_attitude": "Neutral",
+     "trust_level": "Moderate Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Democrat"
+      }
+     ]
+    },
+    {
+     "age": 47,
+     "gender": "Male",
+     "location": "Lee, USA",
+     "education": "Some College",
+     "income_bracket": "50-75k",
+     "occupation": "Licensed building contractor",
+     "household_size": 4,
+     "marital_status": "Married",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Independent and hands-on, he is skeptical of broad promises but responsive to visible local results.",
+     "values": [
+      "self-reliance",
+      "family",
+      "property rights",
+      "hard work"
+     ],
+     "interests": [
+      "hunting",
+      "home renovation",
+      "fishing",
+      "motorcycles"
+     ],
+     "media_habits": "Uses YouTube for project advice, listens to conservative talk radio, and checks local Facebook groups.",
+     "shopping_behavior": "Prefers hardware stores and local suppliers, comparing prices for materials and tools.",
+     "tech_adoption": "Mainstream",
+     "brand_loyalty": "High",
+     "purchase_frequency": "groceries: weekly, restaurants: weekly, tools: monthly, electronics: annually",
+     "survey_attitude": "Skeptical",
+     "trust_level": "Low Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Republican"
+      }
+     ]
+    }
+   ],
+   "artifact": {
+    "type": "panel",
+    "title": "AI Lee",
+    "summary": "50 personas",
+    "storage": {
+     "panel_id": "01a23d73-70fc-7260-9fa9-fb507bc13cdf",
+     "personas": [
+      {
+       "age": 72,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Retired paper mill maintenance supervisor",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Steady and community-minded, he prefers practical evidence and dislikes political theatrics.",
+       "values": [
+        "family",
+        "community",
+        "financial security",
+        "tradition"
+       ],
+       "interests": [
+        "fishing",
+        "woodworking",
+        "local history",
+        "baseball"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and watches local television news, with occasional Facebook use.",
+       "shopping_behavior": "Usually shops locally and compares prices for major purchases, but favors familiar businesses.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, household goods: monthly, electronics: every 4-5 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 64,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired municipal administrator",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Analytical and civically engaged, he tends to separate local concerns from national partisan disputes.",
+       "values": [
+        "good governance",
+        "fiscal responsibility",
+        "public safety",
+        "fairness"
+       ],
+       "interests": [
+        "hiking",
+        "town meetings",
+        "gardening",
+        "history"
+       ],
+       "media_habits": "Follows local newspapers, public radio, and national cable news while checking community Facebook groups.",
+       "shopping_behavior": "Researches purchases online but spends at independent Berkshire County stores when possible.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, home improvement: monthly, electronics: annually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        }
+       ]
+      },
+      {
+       "age": 39,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Public school guidance counselor",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Empathetic and organized, she values inclusion and tends to consider several sides before deciding.",
+       "values": [
+        "education",
+        "community",
+        "equality",
+        "family"
+       ],
+       "interests": [
+        "reading",
+        "yoga",
+        "school activities",
+        "hiking"
+       ],
+       "media_habits": "Uses Instagram and Facebook, listens to NPR, and reads regional news online several times a week.",
+       "shopping_behavior": "Primarily shops online for convenience but supports local farms, bookstores, and small retailers.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: monthly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 58,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Registered nurse at a regional hospital",
+       "household_size": 3,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Direct but compassionate, she is attentive to practical impacts on working families and older residents.",
+       "values": [
+        "healthcare",
+        "security",
+        "family",
+        "fairness"
+       ],
+       "interests": [
+        "cooking",
+        "church activities",
+        "gardening",
+        "walking"
+       ],
+       "media_habits": "Watches local news, follows health information on Facebook, and listens to podcasts during commutes.",
+       "shopping_behavior": "Combines discount-chain shopping with online ordering and checks reviews before buying unfamiliar products.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, clothing: quarterly, electronics: every 3 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 47,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Licensed building contractor",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent and hands-on, he is skeptical of broad promises but responsive to visible local results.",
+       "values": [
+        "self-reliance",
+        "family",
+        "property rights",
+        "hard work"
+       ],
+       "interests": [
+        "hunting",
+        "home renovation",
+        "fishing",
+        "motorcycles"
+       ],
+       "media_habits": "Uses YouTube for project advice, listens to conservative talk radio, and checks local Facebook groups.",
+       "shopping_behavior": "Prefers hardware stores and local suppliers, comparing prices for materials and tools.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, tools: monthly, electronics: annually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 81,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired postal worker",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Reserved and routine-oriented, he appreciates familiar institutions and concrete answers.",
+       "values": [
+        "independence",
+        "family",
+        "stability",
+        "community"
+       ],
+       "interests": [
+        "gardening",
+        "crossword puzzles",
+        "veterans' events",
+        "radio"
+       ],
+       "media_habits": "Reads a print newspaper, watches evening television news, and rarely uses the internet.",
+       "shopping_behavior": "Shops in person, favors established brands, and avoids complicated online purchasing.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: annually, electronics: every 6-8 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 34,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Environmental project coordinator",
+       "household_size": 3,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "Mixed",
+       "personality": "Curious and socially conscious, she is optimistic about civic problem-solving but wants measurable commitments.",
+       "values": [
+        "sustainability",
+        "equity",
+        "community",
+        "health"
+       ],
+       "interests": [
+        "cycling",
+        "farmers markets",
+        "photography",
+        "volunteering"
+       ],
+       "media_habits": "Active on Instagram and Reddit, listens to podcasts, and follows local environmental groups online.",
+       "shopping_behavior": "Researches products carefully, buys secondhand when feasible, and supports local businesses.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, electronics: every 2 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 52,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Software engineering manager",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": false,
+       "ethnicity": "Asian",
+       "personality": "Data-driven and pragmatic, he questions emotional claims but is willing to revise his view with credible evidence.",
+       "values": [
+        "innovation",
+        "privacy",
+        "competence",
+        "financial security"
+       ],
+       "interests": [
+        "technology",
+        "skiing",
+        "cooking",
+        "investing"
+       ],
+       "media_habits": "Reads digital newspapers, technology newsletters, and national news, with limited social-media use.",
+       "shopping_behavior": "Researches extensively online, prioritizes quality and warranties, and rarely impulse-buys.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, electronics: twice yearly, home goods: quarterly",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        }
+       ]
+      },
+      {
+       "age": 68,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired elementary school teacher",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Warm and community-oriented, she tends to look for compassionate solutions and consensus.",
+       "values": [
+        "education",
+        "service",
+        "family",
+        "inclusion"
+       ],
+       "interests": [
+        "book clubs",
+        "quilting",
+        "theater",
+        "gardening"
+       ],
+       "media_habits": "Reads local and public-radio news, watches streaming dramas, and uses Facebook to keep up with friends.",
+       "shopping_behavior": "Shops at local stores and online, often choosing products recommended by friends.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, crafts: monthly, clothing: quarterly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 29,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "Some College",
+       "income_bracket": "25-50k",
+       "occupation": "Restaurant shift manager",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Hispanic",
+       "personality": "Energetic and candid, she is focused on affordability and may distrust opinions that overlook service workers.",
+       "values": [
+        "economic opportunity",
+        "family",
+        "respect",
+        "independence"
+       ],
+       "interests": [
+        "music",
+        "fitness",
+        "cooking",
+        "local events"
+       ],
+       "media_habits": "Uses TikTok, Instagram, and YouTube daily and occasionally reads local news online.",
+       "shopping_behavior": "Price-conscious and mobile-oriented, she compares deals and buys necessities from discount retailers.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: monthly, electronics: every 2 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 44,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Real estate office manager",
+       "household_size": 3,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Practical and outspoken, she values local control and is quick to challenge claims she sees as ideological.",
+       "values": [
+        "property ownership",
+        "family",
+        "personal responsibility",
+        "community"
+       ],
+       "interests": [
+        "decorating",
+        "country music",
+        "real estate",
+        "baking"
+       ],
+       "media_habits": "Watches cable news, uses Facebook heavily, and follows local property and town groups.",
+       "shopping_behavior": "Shops both online and in stores, emphasizing sales, durability, and familiar retailers.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, home goods: monthly, electronics: annually",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 76,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired bookkeeper",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Frugal and observant, she is polite but cautious about institutions and unfamiliar proposals.",
+       "values": [
+        "security",
+        "family",
+        "thrift",
+        "tradition"
+       ],
+       "interests": [
+        "knitting",
+        "church",
+        "gardening",
+        "television"
+       ],
+       "media_habits": "Watches local evening news, reads mail newsletters, and uses Facebook occasionally.",
+       "shopping_behavior": "Plans purchases carefully, uses coupons, and prefers in-person shopping at dependable stores.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: twice yearly, electronics: every 5 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 41,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Nonprofit program director",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Collaborative and reflective, she is strongly motivated by social outcomes and tends to give institutions the benefit of the doubt.",
+       "values": [
+        "equity",
+        "service",
+        "education",
+        "sustainability"
+       ],
+       "interests": [
+        "volunteering",
+        "trail running",
+        "reading",
+        "farmers markets"
+       ],
+       "media_habits": "Reads nonprofit and local news newsletters, listens to public radio, and uses Instagram and LinkedIn.",
+       "shopping_behavior": "Buys online for convenience, favors ethical brands, and pays more for products with credible sourcing.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 62,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Self-employed insurance broker",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Persuasive and sociable, he is politically conservative and wary of policies that appear costly or centrally imposed.",
+       "values": [
+        "entrepreneurship",
+        "family",
+        "low taxes",
+        "personal responsibility"
+       ],
+       "interests": [
+        "golf",
+        "fishing",
+        "local politics",
+        "classic cars"
+       ],
+       "media_habits": "Listens to talk radio, watches cable news, and participates in local Facebook discussions.",
+       "shopping_behavior": "Prefers local service providers and established brands, though he compares prices for larger purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, automotive: quarterly, electronics: annually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 37,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Carpenter and historic-home renovator",
+       "household_size": 3,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent and creative, he is more interested in local character and affordability than party labels.",
+       "values": [
+        "craftsmanship",
+        "independence",
+        "community",
+        "preservation"
+       ],
+       "interests": [
+        "woodworking",
+        "music",
+        "hiking",
+        "historic architecture"
+       ],
+       "media_habits": "Uses YouTube and Instagram, listens to alternative music, and checks local news on his phone.",
+       "shopping_behavior": "Buys materials locally, researches specialty tools online, and favors durable products over fashionable ones.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, tools: monthly, electronics: every 3 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        }
+       ]
+      },
+      {
+       "age": 55,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Hospital billing specialist",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": false,
+       "ethnicity": "African American",
+       "personality": "Methodical and reserved, she wants policies explained clearly and is skeptical when official claims lack transparency.",
+       "values": [
+        "security",
+        "healthcare",
+        "fairness",
+        "financial stability"
+       ],
+       "interests": [
+        "cooking",
+        "church choir",
+        "television dramas",
+        "walking"
+       ],
+       "media_habits": "Watches local news, uses Facebook, and listens to gospel and news podcasts.",
+       "shopping_behavior": "Uses a mix of discount stores and online shopping, reading customer reviews before committing.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, clothing: quarterly, electronics: every 3 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 73,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Retired library assistant",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Thoughtful and dependable, she enjoys civic discussion but avoids extreme positions.",
+       "values": [
+        "community",
+        "literacy",
+        "family",
+        "stability"
+       ],
+       "interests": [
+        "books",
+        "birdwatching",
+        "crafts",
+        "local theater"
+       ],
+       "media_habits": "Reads print and digital local news, listens to public radio, and uses Facebook several times a week.",
+       "shopping_behavior": "Supports independent shops and libraries, while using online retailers for household basics.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, books: monthly, electronics: every 5 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 26,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "Bachelor's",
+       "income_bracket": "25-50k",
+       "occupation": "Veterinary technician",
+       "household_size": 2,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Caring and independent, she is politically engaged on environmental and social issues but questions conventional authority.",
+       "values": [
+        "animal welfare",
+        "sustainability",
+        "affordability",
+        "compassion"
+       ],
+       "interests": [
+        "pets",
+        "climbing",
+        "concerts",
+        "volunteering"
+       ],
+       "media_habits": "Active on TikTok, Instagram, and podcasts, with occasional reading of local digital news.",
+       "shopping_behavior": "Uses online comparison tools, buys secondhand clothing, and pays attention to ethical production.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: monthly, electronics: every 2 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 48,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Public works equipment operator",
+       "household_size": 5,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Blunt and loyal, he prioritizes dependable services and believes local officials should be held accountable.",
+       "values": [
+        "family",
+        "public safety",
+        "hard work",
+        "local control"
+       ],
+       "interests": [
+        "camping",
+        "hockey",
+        "hunting",
+        "home repair"
+       ],
+       "media_habits": "Watches sports and cable news, listens to talk radio, and uses Facebook for town updates.",
+       "shopping_behavior": "Shops at local hardware and grocery stores, seeking discounts but sticking with proven products.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, home repair: monthly, electronics: every 4 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 66,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Retired college administrator",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Well-read and measured, he favors evidence-based civic decisions and is comfortable with political complexity.",
+       "values": [
+        "education",
+        "democratic participation",
+        "culture",
+        "stewardship"
+       ],
+       "interests": [
+        "classical music",
+        "travel",
+        "reading",
+        "community boards"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and national newspapers, listens to public radio, and uses online forums.",
+       "shopping_behavior": "Researches purchases carefully, supports independent retailers, and prioritizes quality over low price.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, books: monthly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 31,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Graphic designer and freelance illustrator",
+       "household_size": 1,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Hispanic",
+       "personality": "Expressive and independent-minded, she is enthusiastic about community improvements but challenges assumptions and slogans.",
+       "values": [
+        "creativity",
+        "inclusion",
+        "independence",
+        "sustainability"
+       ],
+       "interests": [
+        "art",
+        "live music",
+        "cycling",
+        "cooking"
+       ],
+       "media_habits": "Uses Instagram, TikTok, and YouTube daily, and follows local events through digital newsletters.",
+       "shopping_behavior": "Shops online and at vintage stores, compares reviews, and supports small creative businesses.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: monthly, electronics: annually",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 72,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired Insurance Underwriter",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Thoughtful and community-minded, he prefers practical evidence over political rhetoric and is dependable about civic obligations.",
+       "values": [
+        "community",
+        "financial security",
+        "personal responsibility",
+        "preservation"
+       ],
+       "interests": [
+        "hiking",
+        "local history",
+        "gardening",
+        "classical music"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and local newsletters, watches evening cable news, and occasionally follows town discussions on Facebook.",
+       "shopping_behavior": "Mostly shops locally for groceries and household needs, comparing prices for larger purchases but favoring familiar stores.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, clothing: seasonally, electronics: every 4-5 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        }
+       ]
+      },
+      {
+       "age": 46,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Building Contractor",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Direct, self-reliant, and skeptical of distant institutions, he is proud of supporting local customers and employees.",
+       "values": [
+        "independence",
+        "family",
+        "hard work",
+        "local control"
+       ],
+       "interests": [
+        "hunting",
+        "fishing",
+        "home improvement",
+        "Boston sports"
+       ],
+       "media_habits": "Listens to talk radio and podcasts while working, watches Fox News and local television, and uses Facebook for community updates.",
+       "shopping_behavior": "Buys tools and supplies from local hardware businesses, seeks value, and rarely changes brands once a product has proved reliable.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, tools: monthly, electronics: annually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Trump-aligned Republican"
+        }
+       ]
+      },
+      {
+       "age": 29,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Environmental Consultant",
+       "household_size": 1,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Analytical and environmentally conscious, he is enthusiastic about improvements but wary of simplistic claims.",
+       "values": [
+        "sustainability",
+        "evidence",
+        "independence",
+        "fairness"
+       ],
+       "interests": [
+        "cycling",
+        "skiing",
+        "photography",
+        "local conservation"
+       ],
+       "media_habits": "Uses public radio, digital newspapers, Reddit, and Instagram, checking multiple sources before forming opinions.",
+       "shopping_behavior": "Shops online for specialty goods, buys local produce when possible, and compares sustainability claims and reviews carefully.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, outdoor gear: quarterly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        }
+       ]
+      },
+      {
+       "age": 64,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired Public School Principal",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Patient and civic-oriented, he listens carefully and tends to support policies that strengthen schools and public services.",
+       "values": [
+        "education",
+        "civic responsibility",
+        "stability",
+        "inclusion"
+       ],
+       "interests": [
+        "reading",
+        "community theater",
+        "walking",
+        "volunteering"
+       ],
+       "media_habits": "Reads The New York Times and The Berkshire Eagle, listens to NPR, and participates in local Facebook groups.",
+       "shopping_behavior": "Balances local shopping with online convenience, emphasizing quality and durability over the lowest price.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, books: monthly, electronics: every 3 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        }
+       ]
+      },
+      {
+       "age": 38,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Utility Line Technician",
+       "household_size": 3,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Practical and protective of his family, he is politically engaged but dislikes partisan arguments and grand promises.",
+       "values": [
+        "family",
+        "reliability",
+        "fair wages",
+        "safety"
+       ],
+       "interests": [
+        "fishing",
+        "barbecuing",
+        "basketball",
+        "car maintenance"
+       ],
+       "media_habits": "Uses YouTube and Facebook, listens to sports and news radio, and follows local weather and utility information closely.",
+       "shopping_behavior": "Primarily shops in person for essentials, uses online reviews for equipment, and looks for sales on family purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, work equipment: quarterly, electronics: every 2 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Trump-aligned Republican"
+        }
+       ]
+      },
+      {
+       "age": 55,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Hospital Registered Nurse",
+       "household_size": 2,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Compassionate and organized, she is attentive to vulnerable residents and expects public claims to be supported by facts.",
+       "values": [
+        "health",
+        "service",
+        "fairness",
+        "family"
+       ],
+       "interests": [
+        "gardening",
+        "baking",
+        "walking",
+        "volunteering"
+       ],
+       "media_habits": "Reads local and national news online, listens to NPR during commutes, and uses Facebook for neighborhood information.",
+       "shopping_behavior": "Combines grocery trips with local shopping, uses coupons selectively, and researches health-related products before buying.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, clothing: quarterly, electronics: every 3 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        }
+       ]
+      },
+      {
+       "age": 81,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Mill Machine Operator",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent and plainspoken, he values continuity and is suspicious of rapid change or fashionable political language.",
+       "values": [
+        "self-reliance",
+        "tradition",
+        "security",
+        "community"
+       ],
+       "interests": [
+        "woodworking",
+        "local history",
+        "fishing",
+        "baseball"
+       ],
+       "media_habits": "Watches cable news and local television, reads a print newspaper, and rarely uses social media.",
+       "shopping_behavior": "Shops locally and sticks with products he knows, prioritizing affordability and straightforward service.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: annually, electronics: every 6 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Trump-aligned Republican"
+        }
+       ]
+      },
+      {
+       "age": 34,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Architectural Designer",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Asian",
+       "personality": "Creative and detail-oriented, he is open to innovation but wants local decisions to respect historic character and affordability.",
+       "values": [
+        "design",
+        "sustainability",
+        "affordability",
+        "community"
+       ],
+       "interests": [
+        "architecture",
+        "cycling",
+        "cooking",
+        "live music"
+       ],
+       "media_habits": "Reads digital publications, listens to podcasts, and uses Instagram and YouTube for design and local cultural content.",
+       "shopping_behavior": "Researches extensively online, supports independent businesses, and pays more for durable or responsibly produced goods.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        }
+       ]
+      },
+      {
+       "age": 68,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "Bachelor's",
+       "income_bracket": "100-150k",
+       "occupation": "Retired Pharmaceutical Sales Representative",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Sociable and financially comfortable, he appreciates business-friendly policies and is confident in his own judgment.",
+       "values": [
+        "economic growth",
+        "family",
+        "property rights",
+        "independence"
+       ],
+       "interests": [
+        "golf",
+        "travel",
+        "classic cars",
+        "cooking"
+       ],
+       "media_habits": "Reads business news and newspapers online, watches cable news, and follows local issues through civic associations.",
+       "shopping_behavior": "Shops both online and at specialty stores, values service, and is willing to pay for recognized quality.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, travel: quarterly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Trump-aligned Republican"
+        }
+       ]
+      },
+      {
+       "age": 24,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "Bachelor's",
+       "income_bracket": "25-50k",
+       "occupation": "Museum Education Coordinator",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Hispanic",
+       "personality": "Curious and community-focused, she is enthusiastic about cultural programs and attentive to affordability for younger residents.",
+       "values": [
+        "inclusion",
+        "arts",
+        "affordability",
+        "sustainability"
+       ],
+       "interests": [
+        "museums",
+        "hiking",
+        "crafts",
+        "music"
+       ],
+       "media_habits": "Uses TikTok and Instagram daily, listens to podcasts, and follows local organizations through email and social media.",
+       "shopping_behavior": "Shops online for convenience, buys secondhand clothing, and supports local cafes and independent artists.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: monthly, electronics: every 2 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        }
+       ]
+      },
+      {
+       "age": 76,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Library Assistant",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Warm but cautious, she values neighborliness and public services while remaining unconvinced by sweeping campaign claims.",
+       "values": [
+        "community",
+        "security",
+        "libraries",
+        "frugality"
+       ],
+       "interests": [
+        "reading",
+        "quilting",
+        "gardening",
+        "church activities"
+       ],
+       "media_habits": "Reads the local newspaper, watches evening news, listens to public radio, and uses Facebook occasionally.",
+       "shopping_behavior": "Plans purchases carefully, shops at nearby stores, and favors sales and products with dependable warranties.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, books: monthly, clothing: twice yearly",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        }
+       ]
+      },
+      {
+       "age": 43,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "University Extension Program Manager",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Well-informed and collaborative, she seeks balanced solutions and becomes firm when she believes evidence or equity is being ignored.",
+       "values": [
+        "education",
+        "equity",
+        "family",
+        "environment"
+       ],
+       "interests": [
+        "running",
+        "local government",
+        "gardening",
+        "travel"
+       ],
+       "media_habits": "Reads several online news sources, listens to NPR and policy podcasts, and uses Facebook for town information.",
+       "shopping_behavior": "Researches purchases online, buys local food when possible, and considers environmental impact alongside price.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, outdoor gear: quarterly, electronics: every 2 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        }
+       ]
+      },
+      {
+       "age": 61,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Owner of a Small Home-Care Agency",
+       "household_size": 3,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Enterprising and empathetic, she wants government to be practical and is frustrated by policies that overlook small employers.",
+       "values": [
+        "independence",
+        "caregiving",
+        "work ethic",
+        "local business"
+       ],
+       "interests": [
+        "cooking",
+        "craft fairs",
+        "gardening",
+        "small-business networking"
+       ],
+       "media_habits": "Watches local and cable news, listens to business radio, and uses Facebook groups to promote and learn about local services.",
+       "shopping_behavior": "Uses local vendors whenever possible, negotiates for business supplies, and compares prices before larger household purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, business supplies: monthly, clothing: quarterly",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Trump-aligned Republican"
+        }
+       ]
+      },
+      {
+       "age": 31,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Elementary School Teacher",
+       "household_size": 3,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Black",
+       "personality": "Patient and idealistic, she is attentive to children and working families but dislikes unsupported political certainty.",
+       "values": [
+        "education",
+        "family",
+        "fairness",
+        "belonging"
+       ],
+       "interests": [
+        "children's literature",
+        "running",
+        "baking",
+        "community events"
+       ],
+       "media_habits": "Uses Instagram and Facebook, listens to podcasts, and reads education and local news online.",
+       "shopping_behavior": "Combines discount shopping with purchases from local businesses, checking reviews and seeking durable family products.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, clothing: quarterly, electronics: every 2 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        }
+       ]
+      },
+      {
+       "age": 58,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Inn Manager",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Outgoing and pragmatic, she values tourism and local employment but is wary of proposals that could raise operating costs.",
+       "values": [
+        "hospitality",
+        "economic stability",
+        "community",
+        "independence"
+       ],
+       "interests": [
+        "cooking",
+        "antiques",
+        "gardening",
+        "regional tourism"
+       ],
+       "media_habits": "Uses Facebook and Instagram for work, listens to local radio, and reads regional news and business coverage.",
+       "shopping_behavior": "Buys supplies from nearby businesses when dependable, monitors prices closely, and favors practical products over prestige brands.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, business supplies: weekly, clothing: quarterly",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Trump-aligned Republican"
+        }
+       ]
+      },
+      {
+       "age": 87,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Seamstress",
+       "household_size": 2,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Gentle and traditional, she prefers familiar routines and listens more than she speaks, but votes according to long-held convictions.",
+       "values": [
+        "family",
+        "faith",
+        "security",
+        "tradition"
+       ],
+       "interests": [
+        "sewing",
+        "church socials",
+        "television dramas",
+        "birdwatching"
+       ],
+       "media_habits": "Watches broadcast and cable news, reads printed mail and local notices, and does not use social media.",
+       "shopping_behavior": "Shops at nearby stores with family assistance, looks for discounts, and stays loyal to familiar household products.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: annually, electronics: every 8 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        }
+       ]
+      },
+      {
+       "age": 49,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Mental Health Counselor",
+       "household_size": 3,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Mixed",
+       "personality": "Reflective and empathetic, she is concerned about social well-being and tends to question arguments that reduce complex problems to slogans.",
+       "values": [
+        "mental health",
+        "compassion",
+        "evidence",
+        "family"
+       ],
+       "interests": [
+        "yoga",
+        "reading",
+        "hiking",
+        "community volunteering"
+       ],
+       "media_habits": "Reads digital newspapers, listens to public radio and psychology podcasts, and uses Facebook for local announcements.",
+       "shopping_behavior": "Researches products carefully, supports ethical businesses, and pays for quality when it affects health or household longevity.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, wellness services: monthly, electronics: every 3 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        }
+       ]
+      },
+      {
+       "age": 67,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "Some College",
+       "income_bracket": "25-50k",
+       "occupation": "Seasonal Antique Shop Clerk",
+       "household_size": 1,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent and outspoken, she distrusts political elites and is quick to challenge assumptions about small-town residents.",
+       "values": [
+        "independence",
+        "tradition",
+        "affordability",
+        "local identity"
+       ],
+       "interests": [
+        "antiques",
+        "crafts",
+        "baking",
+        "town history"
+       ],
+       "media_habits": "Watches cable news, listens to conservative radio, and uses Facebook to follow local sales and town debates.",
+       "shopping_behavior": "Prefers local stores and thrift shops, bargains when possible, and buys familiar brands for household basics.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, antiques: monthly, clothing: quarterly",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Trump-aligned Republican"
+        }
+       ]
+      },
+      {
+       "age": 36,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Public Relations Specialist",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Asian",
+       "personality": "Socially confident and energetic, she favors inclusive growth and is comfortable changing her mind when credible information changes.",
+       "values": [
+        "innovation",
+        "inclusion",
+        "professionalism",
+        "sustainability"
+       ],
+       "interests": [
+        "photography",
+        "restaurants",
+        "fitness",
+        "local arts"
+       ],
+       "media_habits": "Active on Instagram and LinkedIn, listens to news podcasts, and follows local organizations through email newsletters.",
+       "shopping_behavior": "Shops online for convenience but deliberately spends at independent restaurants, markets, and cultural businesses.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: monthly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        }
+       ]
+      },
+      {
+       "age": 73,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired Nonprofit Development Director",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Civic-minded and measured, she enjoys constructive discussion but is concerned about taxes and maintaining the town's character.",
+       "values": [
+        "community",
+        "preservation",
+        "civic participation",
+        "fiscal responsibility"
+       ],
+       "interests": [
+        "volunteering",
+        "gardening",
+        "theater",
+        "reading"
+       ],
+       "media_habits": "Reads regional newspapers and nonprofit newsletters, listens to NPR, and checks town information on Facebook.",
+       "shopping_behavior": "Supports local businesses, buys fewer higher-quality goods, and compares prices for routine purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, cultural events: monthly, electronics: every 4 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        }
+       ]
+      },
+      {
+       "age": 52,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Automotive Parts Manager",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Blunt and hardworking, he is focused on household costs and local jobs, and he assumes officials often miss everyday realities.",
+       "values": [
+        "family",
+        "affordability",
+        "employment",
+        "self-reliance"
+       ],
+       "interests": [
+        "cars",
+        "ice hockey",
+        "camping",
+        "barbecuing"
+       ],
+       "media_habits": "Listens to sports and talk radio, watches cable news, and uses YouTube for automotive information.",
+       "shopping_behavior": "Compares prices online before buying, prefers local service for repairs, and remains loyal to brands that perform reliably.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, automotive parts: monthly, electronics: every 2 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Trump-aligned Republican"
+        }
+       ]
+      },
+      {
+       "age": 72,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired public-school principal",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Civic-minded and measured, he prefers practical discussion over partisan confrontation. He is attentive to local government and tends to evaluate candidates through their competence and character.",
+       "values": [
+        "community",
+        "fiscal responsibility",
+        "education",
+        "stability"
+       ],
+       "interests": [
+        "gardening",
+        "local history",
+        "hiking",
+        "volunteering"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and local town notices, watches PBS and evening news, and occasionally follows local discussions on Facebook.",
+       "shopping_behavior": "Shops locally when possible, compares prices for household goods, and prefers established businesses he knows.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, home improvement: monthly, electronics: every 3-5 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 39,
+       "gender": "Female",
+       "location": "Lee, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Occupational therapist",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Empathetic and organized, she is socially progressive but pragmatic about taxes and municipal budgets. She likes evidence but is willing to support ambitious community improvements.",
+       "values": [
+        "family",
+        "health",
+        "inclusion",
+        "education"
+       ],
+       "interests": [
+        "yoga",
+        "children's activities",
+        "cooking",
+        "community events"
+       ],
+       "media_habits": "Uses Instagram and Facebook daily, listens to public-radio podcasts, and reads local news online several times a week.",
+       "shopping_behavior": "Mixes online convenience with local shopping, reads reviews carefully, and pays somewhat more for dependable or sustainable products.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, clothing: every 2 months, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 61,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Self-employed building contractor",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent and blunt, he values self-reliance and dislikes what he sees as unnecessary government interference. He is willing to revise his view when a proposal has clear local benefits.",
+       "values": [
+        "independence",
+        "lower taxes",
+        "work ethic",
+        "community"
+       ],
+       "interests": [
+        "fishing",
+        "hunting",
+        "woodworking",
+        "college sports"
+       ],
+       "media_habits": "Watches cable news and sports, listens to conservative talk radio while driving, and checks local Facebook groups for road and town updates.",
+       "shopping_behavior": "Prefers hardware stores and local service providers, looks for durable value, and rarely changes brands without a reason.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, tools: monthly, electronics: every 4 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 47,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "Some College",
+       "income_bracket": "75-100k",
+       "occupation": "Regional insurance claims adjuster",
+       "household_size": 3,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Practical and cautious, he is politically independent in conversation and dislikes being pressured to adopt a team identity. He focuses on household costs, public safety, and whether local officials follow through.",
+       "values": [
+        "security",
+        "fairness",
+        "financial prudence",
+        "family"
+       ],
+       "interests": [
+        "automotive repair",
+        "basketball",
+        "barbecuing",
+        "camping"
+       ],
+       "media_habits": "Uses YouTube and Facebook, listens to news radio during commutes, and occasionally reads competing political viewpoints online.",
+       "shopping_behavior": "Compares prices and warranties across stores, buys essentials in bulk, and is willing to switch brands for a meaningful discount.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, automotive supplies: monthly, electronics: every 2 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        }
+       ]
+      },
+      {
+       "age": 80,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired textile mill maintenance supervisor",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Tradition-minded and reserved, he appreciates familiar institutions and straightforward public communication. He is proud of Lee's history and is wary of rapid changes that seem imposed from outside.",
+       "values": [
+        "tradition",
+        "community",
+        "affordability",
+        "personal responsibility"
+       ],
+       "interests": [
+        "woodworking",
+        "veterans' events",
+        "baseball",
+        "gardening"
+       ],
+       "media_habits": "Reads a print newspaper, watches local television news and baseball, and relies on family members for occasional internet information.",
+       "shopping_behavior": "Mostly shops in person, favors familiar local merchants, and postpones nonessential purchases until they are necessary.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, household repairs: as needed, electronics: every 6-8 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 34,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Software product manager working remotely",
+       "household_size": 3,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "Asian",
+       "personality": "Analytical and efficiency-oriented, he wants local decisions supported by data and transparent cost estimates. He is socially liberal but sometimes disconnected from traditional town networks.",
+       "values": [
+        "innovation",
+        "transparency",
+        "family",
+        "sustainability"
+       ],
+       "interests": [
+        "hiking",
+        "home automation",
+        "board games",
+        "cooking"
+       ],
+       "media_habits": "Reads digital newspapers and newsletters, listens to technology and politics podcasts, and participates in neighborhood discussions through online platforms.",
+       "shopping_behavior": "Researches extensively online, favors highly rated products, and pays for convenience, energy efficiency, and reliable delivery.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, outdoor gear: quarterly, electronics: quarterly",
+       "survey_attitude": "Neutral",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 46,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Town public-works project coordinator",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Community-minded and pragmatic, he prefers practical improvements over ideological arguments. He is approachable but wants local claims supported by clear evidence and realistic costs.",
+       "values": [
+        "community stability",
+        "fiscal responsibility",
+        "environmental stewardship",
+        "family",
+        "reliability"
+       ],
+       "interests": [
+        "hiking",
+        "local history",
+        "home improvement",
+        "youth sports"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and local Facebook groups, listens to public radio during his commute, and occasionally watches national cable news.",
+       "shopping_behavior": "Primarily shops at nearby independent stores and regional chains, compares prices for household purchases, and prefers dependable brands for tools and appliances.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, home-improvement supplies: monthly, electronics: every 3-5 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_preference_2024",
+         "value": "Harris"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "Very concerned about property taxes, school funding, road maintenance, and protecting local natural areas"
+        }
+       ]
+      },
+      {
+       "age": 73,
+       "gender": "Male",
+       "location": "Lee, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Retired paper-mill maintenance supervisor",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent-minded and direct, he values personal responsibility and long-term familiarity with local institutions. He is friendly in conversation but distrusts political promises and outside organizations that appear unfamiliar with Lee.",
+       "values": [
+        "self-reliance",
+        "public safety",
+        "tradition",
+        "affordability",
+        "family"
+       ],
+       "interests": [
+        "fishing",
+        "woodworking",
+        "gardening",
+        "veterans' activities"
+       ],
+       "media_habits": "Watches local television news and conservative talk programs, reads print news several times a week, and uses Facebook mainly to follow friends and community announcements.",
+       "shopping_behavior": "Usually shops in person at familiar local stores, looks for sales on larger purchases, and tends to repurchase brands that have worked reliably for him.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, hardware and gardening supplies: monthly, electronics: every 5-7 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "voting_preference_2024",
+         "value": "Trump"
+        },
+        {
+         "name": "residency_type",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "Very concerned about property taxes, emergency services, road conditions, and maintaining traditional small-town character"
+        }
+       ]
+      }
+     ],
+     "composition": {
+      "sampled": true,
+      "dimensions": [
+       "gender"
+      ],
+      "invented": [
+       "age",
+       "race",
+       "education",
+       "income"
+      ],
+      "notes": [
+       "gender: no Census counts for this panel; used the US adult split"
+      ],
+      "joint": "independence \u2014 marginals matched, correlation not modelled"
+     }
+    },
+    "storage_kind": "inline"
+   },
+   "artifact_id": "01a23d74-61f1-7eb7-a54e-7aad02c59fa6",
+   "persisted": true
+  },
+  "error": null,
+  "conversation_id": "01a23d72-43ad-7312-8f1c-de9d6f8cbe6c",
+  "message_id": null,
+  "trace_id": null,
+  "traceparent": null,
+  "completed_at": "2026-12-03T19:49:27.145212",
+  "duration_ms": 61676
+ },
+ "run_result": {
+  "task_id": "01a23d74-61fb-75e2-a877-c1b1c5da7b96",
+  "task_name": "synthetic_panel_take_survey",
+  "status": "completed",
+  "result": {
+   "panel_id": "01a23d74-61f1-7eb7-a54e-7aad02c59fa6",
+   "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+   "total_personas": 50,
+   "responses_submitted": 50,
+   "status_breakdown": {
+    "COMPLETE": 50
+   },
+   "analytics_scope": {
+    "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+    "panel_id": "01a23d74-61f1-7eb7-a54e-7aad02c59fa6",
+    "calibration_version": "uncalibrated",
+    "run_id": "01a23d74-61fb-75e2-a877-c1b1c5da7b96"
+   },
+   "analytics_note": "To analyse this run, scope every analytics call to panel_id=01a23d74-61f1-7eb7-a54e-7aad02c59fa6, run_id=01a23d74-61fb-75e2-a877-c1b1c5da7b96 (calibration_version=uncalibrated). Omitting panel_id combines every panel that ran this survey; omitting run_id combines every run of this panel. If a result carries scope_warning, the numbers combine runs: say so.",
+   "sampled_answers": {
+    "sampled": 900,
+    "changed_from_top": 448
+   },
+   "artifact": {
+    "type": "survey_results",
+    "title": "Results \u2014 Survey \u00b7 AI Lee",
+    "summary": "Target: 50 \u00b7 50 responses (50 complete) \u00b7 model: gpt-5.4-mini \u00b7 live analytics, crosstabs, responses",
+    "storage_kind": "reference",
+    "storage": {
+     "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+     "survey_name": "Survey",
+     "panel_id": "01a23d74-61f1-7eb7-a54e-7aad02c59fa6",
+     "panel_name": "AI Lee",
+     "panel_kind": "synthetic",
+     "calibration_version": "uncalibrated",
+     "panel_size": 50,
+     "responses_submitted": 50,
+     "service": "flashpoint-surveys",
+     "inference_backend": "openai",
+     "inference_model": "gpt-5.4-mini",
+     "inference_models": [
+      "gpt-5.4-mini"
+     ],
+     "last_run_id": "01a23d74-61fb-75e2-a877-c1b1c5da7b96",
+     "fit_run_id": null
+    }
+   }
+  },
+  "error": null,
+  "conversation_id": "01a23d72-43ad-7312-8f1c-de9d6f8cbe6c",
+  "message_id": null,
+  "trace_id": null,
+  "traceparent": null,
+  "completed_at": "2026-12-03T19:50:09.423228",
+  "duration_ms": 42251
+ }
+}

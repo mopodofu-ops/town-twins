@@ -1,0 +1,7 @@
+.env
+__pycache__/
+cache/
+results/.fp_jwt
+*.jwt
+~$*
+.DS_Store

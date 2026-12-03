@@ -1,0 +1,577 @@
+town,question_id,yes_pct,n,source
+Adams,MA2016-7295,52.77,3898,MA ballot result
+Alford,MA2016-7295,18.06,288,MA ballot result
+Becket,MA2016-7295,37.92,960,MA ballot result
+Cheshire,MA2016-7295,48.39,1796,MA ballot result
+Clarksburg,MA2016-7295,53.35,866,MA ballot result
+Dalton,MA2016-7295,42.38,3261,MA ballot result
+Egremont,MA2016-7295,22.25,800,MA ballot result
+Florida,MA2016-7295,43.35,376,MA ballot result
+Great Barrington,MA2016-7295,27.31,3585,MA ballot result
+Hancock,MA2016-7295,36.53,386,MA ballot result
+Hinsdale,MA2016-7295,40.84,1092,MA ballot result
+Lanesborough,MA2016-7295,43.35,1638,MA ballot result
+Lee,MA2016-7295,38.71,2883,MA ballot result
+Lenox,MA2016-7295,27.2,2890,MA ballot result
+Monterey,MA2016-7295,21.46,522,MA ballot result
+Mount Washington,MA2016-7295,19.23,104,MA ballot result
+New Ashford,MA2016-7295,40.0,155,MA ballot result
+New Marlborough,MA2016-7295,30.94,837,MA ballot result
+North Adams,MA2016-7295,50.58,5403,MA ballot result
+Otis,MA2016-7295,36.15,852,MA ballot result
+Peru,MA2016-7295,43.29,499,MA ballot result
+Pittsfield,MA2016-7295,45.14,18977,MA ballot result
+Richmond,MA2016-7295,27.65,973,MA ballot result
+Sandisfield,MA2016-7295,38.93,447,MA ballot result
+Savoy,MA2016-7295,43.01,386,MA ballot result
+Sheffield,MA2016-7295,33.02,1823,MA ballot result
+Stockbridge,MA2016-7295,22.51,1226,MA ballot result
+Tyringham,MA2016-7295,26.15,283,MA ballot result
+Washington,MA2016-7295,29.78,319,MA ballot result
+West Stockbridge,MA2016-7295,24.79,851,MA ballot result
+Williamstown,MA2016-7295,24.71,3407,MA ballot result
+Windsor,MA2016-7295,39.01,523,MA ballot result
+Adams,MA2016-7294,31.4,3990,MA ballot result
+Alford,MA2016-7294,41.39,302,MA ballot result
+Becket,MA2016-7294,36.66,1001,MA ballot result
+Cheshire,MA2016-7294,31.31,1843,MA ballot result
+Clarksburg,MA2016-7294,30.09,874,MA ballot result
+Dalton,MA2016-7294,29.98,3379,MA ballot result
+Egremont,MA2016-7294,38.64,810,MA ballot result
+Florida,MA2016-7294,37.33,375,MA ballot result
+Great Barrington,MA2016-7294,32.44,3619,MA ballot result
+Hancock,MA2016-7294,32.99,388,MA ballot result
+Hinsdale,MA2016-7294,36.34,1098,MA ballot result
+Lanesborough,MA2016-7294,31.62,1689,MA ballot result
+Lee,MA2016-7294,28.33,3004,MA ballot result
+Lenox,MA2016-7294,30.43,2977,MA ballot result
+Monterey,MA2016-7294,35.55,526,MA ballot result
+Mount Washington,MA2016-7294,50.0,100,MA ballot result
+New Ashford,MA2016-7294,30.57,157,MA ballot result
+New Marlborough,MA2016-7294,34.09,842,MA ballot result
+North Adams,MA2016-7294,32.79,5636,MA ballot result
+Otis,MA2016-7294,37.57,873,MA ballot result
+Peru,MA2016-7294,30.86,499,MA ballot result
+Pittsfield,MA2016-7294,31.16,19772,MA ballot result
+Richmond,MA2016-7294,36.09,981,MA ballot result
+Sandisfield,MA2016-7294,35.06,445,MA ballot result
+Savoy,MA2016-7294,36.15,390,MA ballot result
+Sheffield,MA2016-7294,30.86,1834,MA ballot result
+Stockbridge,MA2016-7294,36.12,1246,MA ballot result
+Tyringham,MA2016-7294,30.77,286,MA ballot result
+Washington,MA2016-7294,32.92,322,MA ballot result
+West Stockbridge,MA2016-7294,29.31,870,MA ballot result
+Williamstown,MA2016-7294,38.07,3480,MA ballot result
+Windsor,MA2016-7294,36.69,526,MA ballot result
+Adams,MA2016-7296,76.35,3970,MA ballot result
+Alford,MA2016-7296,79.87,298,MA ballot result
+Becket,MA2016-7296,77.46,1007,MA ballot result
+Cheshire,MA2016-7296,72.87,1839,MA ballot result
+Clarksburg,MA2016-7296,74.77,876,MA ballot result
+Dalton,MA2016-7296,76.12,3384,MA ballot result
+Egremont,MA2016-7296,78.54,820,MA ballot result
+Florida,MA2016-7296,67.37,377,MA ballot result
+Great Barrington,MA2016-7296,84.75,3659,MA ballot result
+Hancock,MA2016-7296,69.23,390,MA ballot result
+Hinsdale,MA2016-7296,74.11,1093,MA ballot result
+Lanesborough,MA2016-7296,77.46,1690,MA ballot result
+Lee,MA2016-7296,80.11,2996,MA ballot result
+Lenox,MA2016-7296,82.77,2989,MA ballot result
+Monterey,MA2016-7296,81.12,535,MA ballot result
+Mount Washington,MA2016-7296,71.43,105,MA ballot result
+New Ashford,MA2016-7296,64.97,157,MA ballot result
+New Marlborough,MA2016-7296,73.79,847,MA ballot result
+North Adams,MA2016-7296,76.58,5619,MA ballot result
+Otis,MA2016-7296,69.57,874,MA ballot result
+Peru,MA2016-7296,70.97,503,MA ballot result
+Pittsfield,MA2016-7296,78.66,19673,MA ballot result
+Richmond,MA2016-7296,81.84,980,MA ballot result
+Sandisfield,MA2016-7296,74.83,453,MA ballot result
+Savoy,MA2016-7296,66.32,389,MA ballot result
+Sheffield,MA2016-7296,76.88,1851,MA ballot result
+Stockbridge,MA2016-7296,83.51,1261,MA ballot result
+Tyringham,MA2016-7296,75.52,286,MA ballot result
+Washington,MA2016-7296,71.83,323,MA ballot result
+West Stockbridge,MA2016-7296,81.76,877,MA ballot result
+Williamstown,MA2016-7296,84.26,3519,MA ballot result
+Windsor,MA2016-7296,74.05,528,MA ballot result
+Adams,MA2016-7297,57.16,4001,MA ballot result
+Alford,MA2016-7297,65.85,287,MA ballot result
+Becket,MA2016-7297,67.12,1028,MA ballot result
+Cheshire,MA2016-7297,55.77,1863,MA ballot result
+Clarksburg,MA2016-7297,53.33,840,MA ballot result
+Dalton,MA2016-7297,51.08,3416,MA ballot result
+Egremont,MA2016-7297,65.33,822,MA ballot result
+Florida,MA2016-7297,54.79,365,MA ballot result
+Great Barrington,MA2016-7297,64.12,3687,MA ballot result
+Hancock,MA2016-7297,54.47,380,MA ballot result
+Hinsdale,MA2016-7297,56.81,1065,MA ballot result
+Lanesborough,MA2016-7297,59.04,1721,MA ballot result
+Lee,MA2016-7297,55.26,3024,MA ballot result
+Lenox,MA2016-7297,53.28,3005,MA ballot result
+Monterey,MA2016-7297,63.22,522,MA ballot result
+Mount Washington,MA2016-7297,66.67,102,MA ballot result
+New Ashford,MA2016-7297,66.01,153,MA ballot result
+New Marlborough,MA2016-7297,64.72,822,MA ballot result
+North Adams,MA2016-7297,61.91,5703,MA ballot result
+Otis,MA2016-7297,58.86,892,MA ballot result
+Peru,MA2016-7297,60.0,510,MA ballot result
+Pittsfield,MA2016-7297,58.41,19939,MA ballot result
+Richmond,MA2016-7297,57.26,992,MA ballot result
+Sandisfield,MA2016-7297,65.86,454,MA ballot result
+Savoy,MA2016-7297,56.76,377,MA ballot result
+Sheffield,MA2016-7297,61.86,1817,MA ballot result
+Stockbridge,MA2016-7297,60.44,1269,MA ballot result
+Tyringham,MA2016-7297,54.04,285,MA ballot result
+Washington,MA2016-7297,60.13,316,MA ballot result
+West Stockbridge,MA2016-7297,60.92,888,MA ballot result
+Williamstown,MA2016-7297,60.9,3547,MA ballot result
+Windsor,MA2016-7297,57.92,518,MA ballot result
+Adams,MA2018-7303,22.6,3129,MA ballot result
+Alford,MA2018-7303,24.21,252,MA ballot result
+Becket,MA2018-7303,31.16,783,MA ballot result
+Cheshire,MA2018-7303,24.86,1460,MA ballot result
+Clarksburg,MA2018-7303,18.04,704,MA ballot result
+Dalton,MA2018-7303,25.66,2829,MA ballot result
+Egremont,MA2018-7303,24.87,764,MA ballot result
+Florida,MA2018-7303,23.42,316,MA ballot result
+Great Barrington,MA2018-7303,22.89,3027,MA ballot result
+Hancock,MA2018-7303,22.86,350,MA ballot result
+Hinsdale,MA2018-7303,28.41,901,MA ballot result
+Lanesborough,MA2018-7303,25.53,1371,MA ballot result
+Lee,MA2018-7303,24.84,2436,MA ballot result
+Lenox,MA2018-7303,25.8,2581,MA ballot result
+Monterey,MA2018-7303,27.77,461,MA ballot result
+Mount Washington,MA2018-7303,23.16,95,MA ballot result
+New Ashford,MA2018-7303,24.8,125,MA ballot result
+New Marlborough,MA2018-7303,21.97,760,MA ballot result
+North Adams,MA2018-7303,28.12,4129,MA ballot result
+Otis,MA2018-7303,27.83,690,MA ballot result
+Peru,MA2018-7303,24.12,427,MA ballot result
+Pittsfield,MA2018-7303,27.24,15987,MA ballot result
+Richmond,MA2018-7303,22.04,812,MA ballot result
+Sandisfield,MA2018-7303,33.15,356,MA ballot result
+Savoy,MA2018-7303,31.65,278,MA ballot result
+Sheffield,MA2018-7303,20.08,1569,MA ballot result
+Stockbridge,MA2018-7303,24.16,1101,MA ballot result
+Tyringham,MA2018-7303,22.83,254,MA ballot result
+Washington,MA2018-7303,38.26,298,MA ballot result
+West Stockbridge,MA2018-7303,24.62,784,MA ballot result
+Williamstown,MA2018-7303,27.92,3044,MA ballot result
+Windsor,MA2018-7303,29.01,455,MA ballot result
+Adams,MA2018-7304,72.53,3072,MA ballot result
+Alford,MA2018-7304,84.11,258,MA ballot result
+Becket,MA2018-7304,72.26,775,MA ballot result
+Cheshire,MA2018-7304,71.16,1425,MA ballot result
+Clarksburg,MA2018-7304,70.27,676,MA ballot result
+Dalton,MA2018-7304,77.06,2738,MA ballot result
+Egremont,MA2018-7304,82.01,756,MA ballot result
+Florida,MA2018-7304,57.38,305,MA ballot result
+Great Barrington,MA2018-7304,84.0,2982,MA ballot result
+Hancock,MA2018-7304,65.51,345,MA ballot result
+Hinsdale,MA2018-7304,73.26,875,MA ballot result
+Lanesborough,MA2018-7304,74.12,1333,MA ballot result
+Lee,MA2018-7304,75.47,2434,MA ballot result
+Lenox,MA2018-7304,82.17,2541,MA ballot result
+Monterey,MA2018-7304,85.14,451,MA ballot result
+Mount Washington,MA2018-7304,82.22,90,MA ballot result
+New Ashford,MA2018-7304,68.03,122,MA ballot result
+New Marlborough,MA2018-7304,75.61,742,MA ballot result
+North Adams,MA2018-7304,75.95,3975,MA ballot result
+Otis,MA2018-7304,71.23,702,MA ballot result
+Peru,MA2018-7304,69.04,407,MA ballot result
+Pittsfield,MA2018-7304,76.28,15579,MA ballot result
+Richmond,MA2018-7304,81.53,796,MA ballot result
+Sandisfield,MA2018-7304,73.37,353,MA ballot result
+Savoy,MA2018-7304,67.3,263,MA ballot result
+Sheffield,MA2018-7304,78.9,1540,MA ballot result
+Stockbridge,MA2018-7304,82.22,1080,MA ballot result
+Tyringham,MA2018-7304,78.71,249,MA ballot result
+Washington,MA2018-7304,79.32,295,MA ballot result
+West Stockbridge,MA2018-7304,82.92,761,MA ballot result
+Williamstown,MA2018-7304,85.84,3050,MA ballot result
+Windsor,MA2018-7304,70.18,446,MA ballot result
+Adams,MA2018-7305,67.85,3107,MA ballot result
+Alford,MA2018-7305,84.31,255,MA ballot result
+Becket,MA2018-7305,71.32,781,MA ballot result
+Cheshire,MA2018-7305,62.43,1432,MA ballot result
+Clarksburg,MA2018-7305,69.45,671,MA ballot result
+Dalton,MA2018-7305,72.64,2778,MA ballot result
+Egremont,MA2018-7305,82.38,766,MA ballot result
+Florida,MA2018-7305,57.38,305,MA ballot result
+Great Barrington,MA2018-7305,82.5,3006,MA ballot result
+Hancock,MA2018-7305,59.48,343,MA ballot result
+Hinsdale,MA2018-7305,68.75,880,MA ballot result
+Lanesborough,MA2018-7305,66.84,1345,MA ballot result
+Lee,MA2018-7305,72.69,2468,MA ballot result
+Lenox,MA2018-7305,80.84,2568,MA ballot result
+Monterey,MA2018-7305,81.96,449,MA ballot result
+Mount Washington,MA2018-7305,86.81,91,MA ballot result
+New Ashford,MA2018-7305,61.29,124,MA ballot result
+New Marlborough,MA2018-7305,76.61,744,MA ballot result
+North Adams,MA2018-7305,74.5,4047,MA ballot result
+Otis,MA2018-7305,65.96,708,MA ballot result
+Peru,MA2018-7305,65.38,416,MA ballot result
+Pittsfield,MA2018-7305,73.92,15831,MA ballot result
+Richmond,MA2018-7305,81.52,801,MA ballot result
+Sandisfield,MA2018-7305,66.48,349,MA ballot result
+Savoy,MA2018-7305,61.13,265,MA ballot result
+Sheffield,MA2018-7305,77.66,1531,MA ballot result
+Stockbridge,MA2018-7305,81.73,1089,MA ballot result
+Tyringham,MA2018-7305,75.0,248,MA ballot result
+Washington,MA2018-7305,69.26,296,MA ballot result
+West Stockbridge,MA2018-7305,83.27,777,MA ballot result
+Williamstown,MA2018-7305,86.76,3066,MA ballot result
+Windsor,MA2018-7305,68.1,442,MA ballot result
+Adams,MA2020-7343,69.91,4257,MA ballot result
+Alford,MA2020-7343,72.24,317,MA ballot result
+Becket,MA2020-7343,79.06,1108,MA ballot result
+Cheshire,MA2020-7343,67.18,1883,MA ballot result
+Clarksburg,MA2020-7343,71.86,956,MA ballot result
+Dalton,MA2020-7343,73.62,3632,MA ballot result
+Egremont,MA2020-7343,75.73,886,MA ballot result
+Florida,MA2020-7343,69.14,405,MA ballot result
+Great Barrington,MA2020-7343,70.08,3773,MA ballot result
+Hancock,MA2020-7343,66.97,445,MA ballot result
+Hinsdale,MA2020-7343,71.48,1143,MA ballot result
+Lanesborough,MA2020-7343,66.02,1763,MA ballot result
+Lee,MA2020-7343,74.4,3328,MA ballot result
+Lenox,MA2020-7343,74.27,3160,MA ballot result
+Monterey,MA2020-7343,76.28,548,MA ballot result
+Mount Washington,MA2020-7343,77.05,122,MA ballot result
+New Ashford,MA2020-7343,70.07,137,MA ballot result
+New Marlborough,MA2020-7343,74.38,882,MA ballot result
+North Adams,MA2020-7343,72.68,5619,MA ballot result
+Otis,MA2020-7343,69.42,945,MA ballot result
+Peru,MA2020-7343,73.62,508,MA ballot result
+Pittsfield,MA2020-7343,69.29,20610,MA ballot result
+Richmond,MA2020-7343,77.94,1011,MA ballot result
+Sandisfield,MA2020-7343,68.33,480,MA ballot result
+Savoy,MA2020-7343,73.09,379,MA ballot result
+Sheffield,MA2020-7343,69.14,2022,MA ballot result
+Stockbridge,MA2020-7343,75.34,1237,MA ballot result
+Tyringham,MA2020-7343,70.95,296,MA ballot result
+Washington,MA2020-7343,81.76,340,MA ballot result
+West Stockbridge,MA2020-7343,73.9,912,MA ballot result
+Williamstown,MA2020-7343,76.32,3517,MA ballot result
+Windsor,MA2020-7343,76.64,565,MA ballot result
+Adams,MA2020-7344,41.06,4299,MA ballot result
+Alford,MA2020-7344,56.74,319,MA ballot result
+Becket,MA2020-7344,42.88,1089,MA ballot result
+Cheshire,MA2020-7344,35.77,1887,MA ballot result
+Clarksburg,MA2020-7344,38.05,946,MA ballot result
+Dalton,MA2020-7344,45.13,3594,MA ballot result
+Egremont,MA2020-7344,58.6,884,MA ballot result
+Florida,MA2020-7344,30.23,387,MA ballot result
+Great Barrington,MA2020-7344,54.79,3789,MA ballot result
+Hancock,MA2020-7344,32.52,449,MA ballot result
+Hinsdale,MA2020-7344,40.55,1132,MA ballot result
+Lanesborough,MA2020-7344,42.78,1739,MA ballot result
+Lee,MA2020-7344,44.16,3313,MA ballot result
+Lenox,MA2020-7344,49.49,3150,MA ballot result
+Monterey,MA2020-7344,55.62,552,MA ballot result
+Mount Washington,MA2020-7344,61.16,121,MA ballot result
+New Ashford,MA2020-7344,46.81,141,MA ballot result
+New Marlborough,MA2020-7344,46.51,875,MA ballot result
+North Adams,MA2020-7344,46.92,5610,MA ballot result
+Otis,MA2020-7344,38.12,960,MA ballot result
+Peru,MA2020-7344,38.76,498,MA ballot result
+Pittsfield,MA2020-7344,44.75,20445,MA ballot result
+Richmond,MA2020-7344,55.78,995,MA ballot result
+Sandisfield,MA2020-7344,38.9,473,MA ballot result
+Savoy,MA2020-7344,35.77,369,MA ballot result
+Sheffield,MA2020-7344,44.37,1979,MA ballot result
+Stockbridge,MA2020-7344,56.22,1229,MA ballot result
+Tyringham,MA2020-7344,46.33,300,MA ballot result
+Washington,MA2020-7344,44.12,340,MA ballot result
+West Stockbridge,MA2020-7344,55.99,902,MA ballot result
+Williamstown,MA2020-7344,64.7,3561,MA ballot result
+Windsor,MA2020-7344,46.04,556,MA ballot result
+Adams,MA2022-7390,63.17,2813,MA ballot result
+Alford,MA2022-7390,67.84,255,MA ballot result
+Becket,MA2022-7390,59.25,778,MA ballot result
+Cheshire,MA2022-7390,55.3,1320,MA ballot result
+Clarksburg,MA2022-7390,60.3,665,MA ballot result
+Dalton,MA2022-7390,64.82,2510,MA ballot result
+Egremont,MA2022-7390,69.93,725,MA ballot result
+Florida,MA2022-7390,54.45,281,MA ballot result
+Great Barrington,MA2022-7390,75.78,2837,MA ballot result
+Hancock,MA2022-7390,47.23,343,MA ballot result
+Hinsdale,MA2022-7390,60.19,829,MA ballot result
+Lanesborough,MA2022-7390,63.8,1246,MA ballot result
+Lee,MA2022-7390,66.87,2321,MA ballot result
+Lenox,MA2022-7390,69.41,2422,MA ballot result
+Monterey,MA2022-7390,71.1,481,MA ballot result
+Mount Washington,MA2022-7390,77.78,99,MA ballot result
+New Ashford,MA2022-7390,59.13,115,MA ballot result
+New Marlborough,MA2022-7390,65.98,723,MA ballot result
+North Adams,MA2022-7390,70.81,3649,MA ballot result
+Otis,MA2022-7390,53.47,735,MA ballot result
+Peru,MA2022-7390,52.86,350,MA ballot result
+Pittsfield,MA2022-7390,69.54,13799,MA ballot result
+Richmond,MA2022-7390,68.03,782,MA ballot result
+Sandisfield,MA2022-7390,60.53,337,MA ballot result
+Savoy,MA2022-7390,51.1,272,MA ballot result
+Sheffield,MA2022-7390,67.84,1474,MA ballot result
+Stockbridge,MA2022-7390,68.62,1007,MA ballot result
+Tyringham,MA2022-7390,67.66,235,MA ballot result
+Washington,MA2022-7390,62.95,278,MA ballot result
+West Stockbridge,MA2022-7390,71.83,717,MA ballot result
+Williamstown,MA2022-7390,75.76,2822,MA ballot result
+Windsor,MA2022-7390,61.22,392,MA ballot result
+Adams,MA2022-7391,72.39,2782,MA ballot result
+Alford,MA2022-7391,81.67,251,MA ballot result
+Becket,MA2022-7391,73.83,768,MA ballot result
+Cheshire,MA2022-7391,69.42,1318,MA ballot result
+Clarksburg,MA2022-7391,67.42,663,MA ballot result
+Dalton,MA2022-7391,75.44,2484,MA ballot result
+Egremont,MA2022-7391,82.23,709,MA ballot result
+Florida,MA2022-7391,69.78,278,MA ballot result
+Great Barrington,MA2022-7391,83.96,2793,MA ballot result
+Hancock,MA2022-7391,62.54,339,MA ballot result
+Hinsdale,MA2022-7391,60.19,829,MA ballot result
+Lanesborough,MA2022-7391,76.18,1230,MA ballot result
+Lee,MA2022-7391,77.16,2299,MA ballot result
+Lenox,MA2022-7391,83.09,2389,MA ballot result
+Monterey,MA2022-7391,79.44,467,MA ballot result
+Mount Washington,MA2022-7391,82.98,94,MA ballot result
+New Ashford,MA2022-7391,65.49,113,MA ballot result
+New Marlborough,MA2022-7391,76.83,712,MA ballot result
+North Adams,MA2022-7391,76.24,3632,MA ballot result
+Otis,MA2022-7391,68.18,729,MA ballot result
+Peru,MA2022-7391,70.03,347,MA ballot result
+Pittsfield,MA2022-7391,79.68,13782,MA ballot result
+Richmond,MA2022-7391,81.28,780,MA ballot result
+Sandisfield,MA2022-7391,72.89,332,MA ballot result
+Savoy,MA2022-7391,66.54,272,MA ballot result
+Sheffield,MA2022-7391,76.2,1458,MA ballot result
+Stockbridge,MA2022-7391,82.6,994,MA ballot result
+Tyringham,MA2022-7391,72.81,228,MA ballot result
+Washington,MA2022-7391,73.99,273,MA ballot result
+West Stockbridge,MA2022-7391,82.19,713,MA ballot result
+Williamstown,MA2022-7391,82.93,2748,MA ballot result
+Windsor,MA2022-7391,71.1,391,MA ballot result
+Adams,MA2022-7392,41.59,2799,MA ballot result
+Alford,MA2022-7392,43.62,243,MA ballot result
+Becket,MA2022-7392,45.0,760,MA ballot result
+Cheshire,MA2022-7392,40.29,1318,MA ballot result
+Clarksburg,MA2022-7392,67.42,663,MA ballot result
+Dalton,MA2022-7392,43.04,2465,MA ballot result
+Egremont,MA2022-7392,39.91,694,MA ballot result
+Florida,MA2022-7392,46.79,280,MA ballot result
+Great Barrington,MA2022-7392,45.58,2714,MA ballot result
+Hancock,MA2022-7392,43.92,337,MA ballot result
+Hinsdale,MA2022-7392,45.11,818,MA ballot result
+Lanesborough,MA2022-7392,47.42,1221,MA ballot result
+Lee,MA2022-7392,44.5,2283,MA ballot result
+Lenox,MA2022-7392,49.49,2356,MA ballot result
+Monterey,MA2022-7392,50.75,469,MA ballot result
+Mount Washington,MA2022-7392,35.35,99,MA ballot result
+New Ashford,MA2022-7392,48.67,113,MA ballot result
+New Marlborough,MA2022-7392,41.98,698,MA ballot result
+North Adams,MA2022-7392,45.82,3610,MA ballot result
+Otis,MA2022-7392,39.78,724,MA ballot result
+Peru,MA2022-7392,38.15,346,MA ballot result
+Pittsfield,MA2022-7392,47.84,13674,MA ballot result
+Richmond,MA2022-7392,47.45,765,MA ballot result
+Sandisfield,MA2022-7392,46.76,340,MA ballot result
+Savoy,MA2022-7392,33.94,274,MA ballot result
+Sheffield,MA2022-7392,37.81,1431,MA ballot result
+Stockbridge,MA2022-7392,50.36,983,MA ballot result
+Tyringham,MA2022-7392,48.91,229,MA ballot result
+Washington,MA2022-7392,41.54,272,MA ballot result
+West Stockbridge,MA2022-7392,46.49,699,MA ballot result
+Williamstown,MA2022-7392,55.1,2675,MA ballot result
+Windsor,MA2022-7392,41.65,389,MA ballot result
+Adams,MA2022-7393,51.46,2806,MA ballot result
+Alford,MA2022-7393,73.12,253,MA ballot result
+Becket,MA2022-7393,54.05,777,MA ballot result
+Cheshire,MA2022-7393,44.19,1326,MA ballot result
+Clarksburg,MA2022-7393,45.96,668,MA ballot result
+Dalton,MA2022-7393,57.99,2502,MA ballot result
+Egremont,MA2022-7393,76.73,722,MA ballot result
+Florida,MA2022-7393,38.81,268,MA ballot result
+Great Barrington,MA2022-7393,75.54,2849,MA ballot result
+Hancock,MA2022-7393,47.66,342,MA ballot result
+Hinsdale,MA2022-7393,50.55,815,MA ballot result
+Lanesborough,MA2022-7393,56.28,1242,MA ballot result
+Lee,MA2022-7393,61.0,2310,MA ballot result
+Lenox,MA2022-7393,71.84,2418,MA ballot result
+Monterey,MA2022-7393,78.99,476,MA ballot result
+Mount Washington,MA2022-7393,69.07,97,MA ballot result
+New Ashford,MA2022-7393,48.67,113,MA ballot result
+New Marlborough,MA2022-7393,63.64,726,MA ballot result
+North Adams,MA2022-7393,59.83,3672,MA ballot result
+Otis,MA2022-7393,48.17,737,MA ballot result
+Peru,MA2022-7393,39.77,347,MA ballot result
+Pittsfield,MA2022-7393,62.25,13825,MA ballot result
+Richmond,MA2022-7393,72.13,775,MA ballot result
+Sandisfield,MA2022-7393,57.18,341,MA ballot result
+Savoy,MA2022-7393,41.6,262,MA ballot result
+Sheffield,MA2022-7393,64.24,1468,MA ballot result
+Stockbridge,MA2022-7393,75.61,1017,MA ballot result
+Tyringham,MA2022-7393,68.38,234,MA ballot result
+Washington,MA2022-7393,52.55,274,MA ballot result
+West Stockbridge,MA2022-7393,73.27,722,MA ballot result
+Williamstown,MA2022-7393,78.68,2838,MA ballot result
+Windsor,MA2022-7393,54.29,385,MA ballot result
+Adams,MA2024-11620,68.89,4114,MA ballot result
+Alford,MA2024-11620,66.3,276,MA ballot result
+Becket,MA2024-11620,54.1,1133,MA ballot result
+Cheshire,MA2024-11620,66.39,1782,MA ballot result
+Clarksburg,MA2024-11620,64.58,909,MA ballot result
+Dalton,MA2024-11620,70.73,3382,MA ballot result
+Egremont,MA2024-11620,67.6,855,MA ballot result
+Florida,MA2024-11620,73.15,391,MA ballot result
+Great Barrington,MA2024-11620,68.56,3556,MA ballot result
+Hancock,MA2024-11620,67.9,458,MA ballot result
+Hinsdale,MA2024-11620,66.25,1114,MA ballot result
+Lanesborough,MA2024-11620,68.86,1699,MA ballot result
+Lee,MA2024-11620,69.78,2978,MA ballot result
+Lenox,MA2024-11620,68.55,2979,MA ballot result
+Monterey,MA2024-11620,69.13,541,MA ballot result
+Mount Washington,MA2024-11620,70.75,106,MA ballot result
+New Ashford,MA2024-11620,64.74,156,MA ballot result
+New Marlborough,MA2024-11620,69.39,905,MA ballot result
+North Adams,MA2024-11620,70.12,5214,MA ballot result
+Otis,MA2024-11620,65.7,968,MA ballot result
+Peru,MA2024-11620,64.34,488,MA ballot result
+Pittsfield,MA2024-11620,70.76,19064,MA ballot result
+Richmond,MA2024-11620,66.24,942,MA ballot result
+Sandisfield,MA2024-11620,63.89,457,MA ballot result
+Savoy,MA2024-11620,65.56,392,MA ballot result
+Sheffield,MA2024-11620,66.96,1834,MA ballot result
+Stockbridge,MA2024-11620,69.54,1172,MA ballot result
+Tyringham,MA2024-11620,69.62,293,MA ballot result
+Washington,MA2024-11620,66.47,334,MA ballot result
+West Stockbridge,MA2024-11620,72.91,860,MA ballot result
+Williamstown,MA2024-11620,65.87,3293,MA ballot result
+Windsor,MA2024-11620,68.13,502,MA ballot result
+Adams,MA2024-11621,66.29,4269,MA ballot result
+Alford,MA2024-11621,62.91,302,MA ballot result
+Becket,MA2024-11621,61.77,1177,MA ballot result
+Cheshire,MA2024-11621,64.85,1886,MA ballot result
+Clarksburg,MA2024-11621,67.51,954,MA ballot result
+Dalton,MA2024-11621,70.66,3558,MA ballot result
+Egremont,MA2024-11621,58.79,910,MA ballot result
+Florida,MA2024-11621,59.6,396,MA ballot result
+Great Barrington,MA2024-11621,64.41,3759,MA ballot result
+Hancock,MA2024-11621,59.59,485,MA ballot result
+Hinsdale,MA2024-11621,69.47,1166,MA ballot result
+Lanesborough,MA2024-11621,66.15,1793,MA ballot result
+Lee,MA2024-11621,70.45,3147,MA ballot result
+Lenox,MA2024-11621,59.87,3137,MA ballot result
+Monterey,MA2024-11621,58.68,576,MA ballot result
+Mount Washington,MA2024-11621,44.14,111,MA ballot result
+New Ashford,MA2024-11621,61.69,154,MA ballot result
+New Marlborough,MA2024-11621,56.37,958,MA ballot result
+North Adams,MA2024-11621,67.65,5472,MA ballot result
+Otis,MA2024-11621,62.8,1027,MA ballot result
+Peru,MA2024-11621,66.27,510,MA ballot result
+Pittsfield,MA2024-11621,68.5,20083,MA ballot result
+Richmond,MA2024-11621,59.09,990,MA ballot result
+Sandisfield,MA2024-11621,55.79,475,MA ballot result
+Savoy,MA2024-11621,57.14,413,MA ballot result
+Sheffield,MA2024-11621,59.35,1951,MA ballot result
+Stockbridge,MA2024-11621,61.46,1243,MA ballot result
+Tyringham,MA2024-11621,68.24,296,MA ballot result
+Washington,MA2024-11621,65.23,348,MA ballot result
+West Stockbridge,MA2024-11621,65.48,901,MA ballot result
+Williamstown,MA2024-11621,58.56,3475,MA ballot result
+Windsor,MA2024-11621,66.17,538,MA ballot result
+Adams,MA2024-11622,56.96,4150,MA ballot result
+Alford,MA2024-11622,66.55,293,MA ballot result
+Becket,MA2024-11622,59.71,1169,MA ballot result
+Cheshire,MA2024-11622,52.17,1800,MA ballot result
+Clarksburg,MA2024-11622,52.59,907,MA ballot result
+Dalton,MA2024-11622,57.12,3412,MA ballot result
+Egremont,MA2024-11622,67.39,880,MA ballot result
+Florida,MA2024-11622,52.94,391,MA ballot result
+Great Barrington,MA2024-11622,68.47,3632,MA ballot result
+Hancock,MA2024-11622,48.41,471,MA ballot result
+Hinsdale,MA2024-11622,55.35,1113,MA ballot result
+Lanesborough,MA2024-11622,57.48,1731,MA ballot result
+Lee,MA2024-11622,58.02,2987,MA ballot result
+Lenox,MA2024-11622,63.64,2995,MA ballot result
+Monterey,MA2024-11622,67.2,564,MA ballot result
+Mount Washington,MA2024-11622,70.0,110,MA ballot result
+New Ashford,MA2024-11622,53.85,156,MA ballot result
+New Marlborough,MA2024-11622,60.43,887,MA ballot result
+North Adams,MA2024-11622,64.51,5266,MA ballot result
+Otis,MA2024-11622,52.22,967,MA ballot result
+Peru,MA2024-11622,54.55,495,MA ballot result
+Pittsfield,MA2024-11622,64.44,19245,MA ballot result
+Richmond,MA2024-11622,60.75,963,MA ballot result
+Sandisfield,MA2024-11622,58.37,454,MA ballot result
+Savoy,MA2024-11622,44.67,394,MA ballot result
+Sheffield,MA2024-11622,58.94,1873,MA ballot result
+Stockbridge,MA2024-11622,67.54,1186,MA ballot result
+Tyringham,MA2024-11622,63.36,292,MA ballot result
+Washington,MA2024-11622,49.71,340,MA ballot result
+West Stockbridge,MA2024-11622,63.43,856,MA ballot result
+Williamstown,MA2024-11622,67.77,3401,MA ballot result
+Windsor,MA2024-11622,53.46,520,MA ballot result
+Adams,MA2024-11623,39.32,4224,MA ballot result
+Alford,MA2024-11623,47.81,297,MA ballot result
+Becket,MA2024-11623,48.26,1181,MA ballot result
+Cheshire,MA2024-11623,35.02,1859,MA ballot result
+Clarksburg,MA2024-11623,35.29,938,MA ballot result
+Dalton,MA2024-11623,37.97,3524,MA ballot result
+Egremont,MA2024-11623,48.45,906,MA ballot result
+Florida,MA2024-11623,40.21,378,MA ballot result
+Great Barrington,MA2024-11623,48.51,3719,MA ballot result
+Hancock,MA2024-11623,33.62,467,MA ballot result
+Hinsdale,MA2024-11623,41.32,1140,MA ballot result
+Lanesborough,MA2024-11623,41.09,1762,MA ballot result
+Lee,MA2024-11623,37.68,3113,MA ballot result
+Lenox,MA2024-11623,37.13,3070,MA ballot result
+Monterey,MA2024-11623,46.59,558,MA ballot result
+Mount Washington,MA2024-11623,59.65,114,MA ballot result
+New Ashford,MA2024-11623,40.79,152,MA ballot result
+New Marlborough,MA2024-11623,51.53,949,MA ballot result
+North Adams,MA2024-11623,46.1,5360,MA ballot result
+Otis,MA2024-11623,40.76,1006,MA ballot result
+Peru,MA2024-11623,45.29,488,MA ballot result
+Pittsfield,MA2024-11623,43.07,19744,MA ballot result
+Richmond,MA2024-11623,39.49,980,MA ballot result
+Sandisfield,MA2024-11623,42.14,458,MA ballot result
+Savoy,MA2024-11623,42.11,399,MA ballot result
+Sheffield,MA2024-11623,41.67,1932,MA ballot result
+Stockbridge,MA2024-11623,44.34,1236,MA ballot result
+Tyringham,MA2024-11623,49.5,299,MA ballot result
+Washington,MA2024-11623,38.95,344,MA ballot result
+West Stockbridge,MA2024-11623,44.89,891,MA ballot result
+Williamstown,MA2024-11623,42.68,3456,MA ballot result
+Windsor,MA2024-11623,44.1,517,MA ballot result
+Adams,MA2024-11624,37.65,4255,MA ballot result
+Alford,MA2024-11624,52.56,293,MA ballot result
+Becket,MA2024-11624,42.02,1178,MA ballot result
+Cheshire,MA2024-11624,29.78,1874,MA ballot result
+Clarksburg,MA2024-11624,32.38,945,MA ballot result
+Dalton,MA2024-11624,31.01,3537,MA ballot result
+Egremont,MA2024-11624,76.86,873,MA ballot result
+Florida,MA2024-11624,31.35,386,MA ballot result
+Great Barrington,MA2024-11624,52.07,3716,MA ballot result
+Hancock,MA2024-11624,33.76,468,MA ballot result
+Hinsdale,MA2024-11624,31.12,1144,MA ballot result
+Lanesborough,MA2024-11624,32.9,1787,MA ballot result
+Lee,MA2024-11624,33.63,3125,MA ballot result
+Lenox,MA2024-11624,41.97,3083,MA ballot result
+Monterey,MA2024-11624,50.63,555,MA ballot result
+Mount Washington,MA2024-11624,56.25,112,MA ballot result
+New Ashford,MA2024-11624,22.93,157,MA ballot result
+New Marlborough,MA2024-11624,51.67,958,MA ballot result
+North Adams,MA2024-11624,44.86,5397,MA ballot result
+Otis,MA2024-11624,35.63,1002,MA ballot result
+Peru,MA2024-11624,24.64,487,MA ballot result
+Pittsfield,MA2024-11624,37.45,19961,MA ballot result
+Richmond,MA2024-11624,38.75,973,MA ballot result
+Sandisfield,MA2024-11624,44.66,459,MA ballot result
+Savoy,MA2024-11624,29.8,396,MA ballot result
+Sheffield,MA2024-11624,47.33,1948,MA ballot result
+Stockbridge,MA2024-11624,47.84,1229,MA ballot result
+Tyringham,MA2024-11624,40.75,292,MA ballot result
+Washington,MA2024-11624,32.25,338,MA ballot result
+West Stockbridge,MA2024-11624,43.02,888,MA ballot result
+Williamstown,MA2024-11624,55.46,3444,MA ballot result
+Windsor,MA2024-11624,32.82,521,MA ballot result

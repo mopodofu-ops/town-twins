@@ -1,0 +1,2550 @@
+{
+ "panel_id": "01a23d74-57fd-79a2-abe7-6267a7876c1b",
+ "create_result": {
+  "task_id": "01a23d72-43ad-7312-8f1c-deaa3371f070",
+  "task_name": "create_panel",
+  "status": "completed",
+  "result": {
+   "panel_id": "01a23d74-57fd-79a2-abe7-6267a7876c1b",
+   "name": "AI Becket",
+   "num_respondents": 50,
+   "summary": "Panel 'AI Becket': 50/50 personas generated\nAge range: 24-82, median 55\nGender: Male: 25, Female: 25\nIncome: 50-75k: 16, 75-100k: 14, 25-50k: 10, 100-150k: 8, <25k: 2\nTop locations: Becket, USA (50)\nTop roles: Retired Civil Engineer (1), Regional Healthcare Administrator (1), Elementary School Teacher (1), Retired Nursing Assistant (1), Owner of a Small Excavation Company (1)\nCOMPOSITION: sampled to real population marginals on gender. Invented by the generator, not sampled: age, race, education, income. Do not describe the panel as matching Census data on those. independence \u2014 marginals matched, correlation not modelled. Caveats: gender: no Census counts for this panel; used the US adult split.",
+   "composition": {
+    "sampled": true,
+    "dimensions": [
+     "gender"
+    ],
+    "invented": [
+     "age",
+     "race",
+     "education",
+     "income"
+    ],
+    "notes": [
+     "gender: no Census counts for this panel; used the US adult split"
+    ],
+    "joint": "independence \u2014 marginals matched, correlation not modelled"
+   },
+   "brief_check": null,
+   "brief_check_text": null,
+   "sample_personas": [
+    {
+     "age": 71,
+     "gender": "Male",
+     "location": "Becket, USA",
+     "education": "Bachelor's",
+     "income_bracket": "75-100k",
+     "occupation": "Retired Civil Engineer",
+     "household_size": 2,
+     "marital_status": "Married",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Practical, patient, and strongly attached to the town's rural character. He prefers evidence and experience over political rhetoric.",
+     "values": [
+      "community",
+      "fiscal responsibility",
+      "environmental stewardship",
+      "personal freedom"
+     ],
+     "interests": [
+      "fishing",
+      "woodworking",
+      "local history",
+      "hiking"
+     ],
+     "media_habits": "Reads The Berkshire Eagle and listens to public radio, with occasional use of Facebook for local updates.",
+     "shopping_behavior": "Shops locally when possible, compares prices for major purchases, and prefers durable products over trendy ones.",
+     "tech_adoption": "Late Adopter",
+     "brand_loyalty": "Medium",
+     "purchase_frequency": "groceries: weekly, restaurants: twice monthly, home improvement: monthly, electronics: every 3-5 years",
+     "survey_attitude": "Neutral",
+     "trust_level": "Moderate Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Democrat"
+      }
+     ]
+    },
+    {
+     "age": 43,
+     "gender": "Male",
+     "location": "Becket, USA",
+     "education": "Master's",
+     "income_bracket": "100-150k",
+     "occupation": "Regional Healthcare Administrator",
+     "household_size": 4,
+     "marital_status": "Married",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Organized and analytical, but empathetic toward people facing economic hardship. He tends to weigh local practical effects more than party messaging.",
+     "values": [
+      "healthcare access",
+      "family",
+      "competence",
+      "education"
+     ],
+     "interests": [
+      "cycling",
+      "skiing",
+      "cooking",
+      "community volunteering"
+     ],
+     "media_habits": "Follows national newspapers online, watches evening news clips, and uses Facebook groups for Becket announcements.",
+     "shopping_behavior": "Primarily shops online for convenience but supports independent Berkshire businesses for services and food.",
+     "tech_adoption": "Early Adopter",
+     "brand_loyalty": "Low",
+     "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, electronics: annually",
+     "survey_attitude": "Agreeable",
+     "trust_level": "High Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Democrat"
+      }
+     ]
+    },
+    {
+     "age": 29,
+     "gender": "Female",
+     "location": "Becket, USA",
+     "education": "Bachelor's",
+     "income_bracket": "50-75k",
+     "occupation": "Elementary School Teacher",
+     "household_size": 2,
+     "marital_status": "Partnered",
+     "children": false,
+     "ethnicity": "Hispanic",
+     "personality": "Warm, civic-minded, and optimistic, with a strong interest in fairness and the quality of public services. She is willing to revise her views when presented with credible information.",
+     "values": [
+      "education",
+      "inclusion",
+      "community",
+      "affordability"
+     ],
+     "interests": [
+      "reading",
+      "gardening",
+      "live music",
+      "yoga"
+     ],
+     "media_habits": "Uses Instagram and local Facebook groups daily, listens to podcasts, and reads digital news rather than watching television news.",
+     "shopping_behavior": "Combines online shopping with regular visits to local stores and actively checks reviews before buying unfamiliar brands.",
+     "tech_adoption": "Early Adopter",
+     "brand_loyalty": "Medium",
+     "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: monthly, electronics: every 2 years",
+     "survey_attitude": "Agreeable",
+     "trust_level": "Moderate Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Democrat"
+      }
+     ]
+    },
+    {
+     "age": 66,
+     "gender": "Female",
+     "location": "Becket, USA",
+     "education": "High School",
+     "income_bracket": "25-50k",
+     "occupation": "Retired Nursing Assistant",
+     "household_size": 1,
+     "marital_status": "Widowed",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Direct and independent, with a protective attitude toward neighbors and older residents. She is cautious about promises from politicians of either party.",
+     "values": [
+      "security",
+      "family",
+      "affordability",
+      "independence"
+     ],
+     "interests": [
+      "church activities",
+      "knitting",
+      "gardening",
+      "day trips"
+     ],
+     "media_habits": "Watches local television news, reads a printed newspaper when available, and uses Facebook several times a week.",
+     "shopping_behavior": "Mostly shops in person, uses coupons, and prioritizes familiar stores and products with reliable value.",
+     "tech_adoption": "Late Adopter",
+     "brand_loyalty": "High",
+     "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: twice yearly, electronics: every 5 years",
+     "survey_attitude": "Skeptical",
+     "trust_level": "Low Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Democrat"
+      }
+     ]
+    },
+    {
+     "age": 55,
+     "gender": "Male",
+     "location": "Becket, USA",
+     "education": "Some College",
+     "income_bracket": "75-100k",
+     "occupation": "Owner of a Small Excavation Company",
+     "household_size": 3,
+     "marital_status": "Married",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Blunt, industrious, and loyal to people he knows personally. He is socially conservative on some issues but dislikes ideological conflict and values local independence.",
+     "values": [
+      "hard work",
+      "self-reliance",
+      "property rights",
+      "family"
+     ],
+     "interests": [
+      "hunting",
+      "trucks",
+      "fishing",
+      "county fairs"
+     ],
+     "media_habits": "Listens to talk radio while working, watches cable news in the evening, and occasionally checks local Facebook groups.",
+     "shopping_behavior": "Prefers local businesses and specialty suppliers, but compares prices online for equipment and household goods.",
+     "tech_adoption": "Mainstream",
+     "brand_loyalty": "High",
+     "purchase_frequency": "groceries: weekly, restaurants: weekly, work equipment: quarterly, electronics: every 3 years",
+     "survey_attitude": "Skeptical",
+     "trust_level": "Low Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Republican"
+      }
+     ]
+    }
+   ],
+   "artifact": {
+    "type": "panel",
+    "title": "AI Becket",
+    "summary": "50 personas",
+    "storage": {
+     "panel_id": "01a23d73-63b3-7a30-aef9-6949163cb0eb",
+     "personas": [
+      {
+       "age": 71,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired Civil Engineer",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Practical, patient, and strongly attached to the town's rural character. He prefers evidence and experience over political rhetoric.",
+       "values": [
+        "community",
+        "fiscal responsibility",
+        "environmental stewardship",
+        "personal freedom"
+       ],
+       "interests": [
+        "fishing",
+        "woodworking",
+        "local history",
+        "hiking"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and listens to public radio, with occasional use of Facebook for local updates.",
+       "shopping_behavior": "Shops locally when possible, compares prices for major purchases, and prefers durable products over trendy ones.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, home improvement: monthly, electronics: every 3-5 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 43,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Regional Healthcare Administrator",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Organized and analytical, but empathetic toward people facing economic hardship. He tends to weigh local practical effects more than party messaging.",
+       "values": [
+        "healthcare access",
+        "family",
+        "competence",
+        "education"
+       ],
+       "interests": [
+        "cycling",
+        "skiing",
+        "cooking",
+        "community volunteering"
+       ],
+       "media_habits": "Follows national newspapers online, watches evening news clips, and uses Facebook groups for Becket announcements.",
+       "shopping_behavior": "Primarily shops online for convenience but supports independent Berkshire businesses for services and food.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 29,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Elementary School Teacher",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Hispanic",
+       "personality": "Warm, civic-minded, and optimistic, with a strong interest in fairness and the quality of public services. She is willing to revise her views when presented with credible information.",
+       "values": [
+        "education",
+        "inclusion",
+        "community",
+        "affordability"
+       ],
+       "interests": [
+        "reading",
+        "gardening",
+        "live music",
+        "yoga"
+       ],
+       "media_habits": "Uses Instagram and local Facebook groups daily, listens to podcasts, and reads digital news rather than watching television news.",
+       "shopping_behavior": "Combines online shopping with regular visits to local stores and actively checks reviews before buying unfamiliar brands.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: monthly, electronics: every 2 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 66,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Nursing Assistant",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Direct and independent, with a protective attitude toward neighbors and older residents. She is cautious about promises from politicians of either party.",
+       "values": [
+        "security",
+        "family",
+        "affordability",
+        "independence"
+       ],
+       "interests": [
+        "church activities",
+        "knitting",
+        "gardening",
+        "day trips"
+       ],
+       "media_habits": "Watches local television news, reads a printed newspaper when available, and uses Facebook several times a week.",
+       "shopping_behavior": "Mostly shops in person, uses coupons, and prioritizes familiar stores and products with reliable value.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: twice yearly, electronics: every 5 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 55,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "Some College",
+       "income_bracket": "75-100k",
+       "occupation": "Owner of a Small Excavation Company",
+       "household_size": 3,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Blunt, industrious, and loyal to people he knows personally. He is socially conservative on some issues but dislikes ideological conflict and values local independence.",
+       "values": [
+        "hard work",
+        "self-reliance",
+        "property rights",
+        "family"
+       ],
+       "interests": [
+        "hunting",
+        "trucks",
+        "fishing",
+        "county fairs"
+       ],
+       "media_habits": "Listens to talk radio while working, watches cable news in the evening, and occasionally checks local Facebook groups.",
+       "shopping_behavior": "Prefers local businesses and specialty suppliers, but compares prices online for equipment and household goods.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, work equipment: quarterly, electronics: every 3 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 38,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Software Product Manager",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Asian",
+       "personality": "Curious and data-oriented, though increasingly concerned about polarization and housing costs. He tends to seek balanced sources before forming an opinion.",
+       "values": [
+        "innovation",
+        "privacy",
+        "economic opportunity",
+        "sustainability"
+       ],
+       "interests": [
+        "trail running",
+        "technology",
+        "board games",
+        "photography"
+       ],
+       "media_habits": "Reads several online news sources, listens to policy podcasts, and uses Reddit and local message boards more than Facebook.",
+       "shopping_behavior": "Researches extensively online, buys many items through e-commerce, and is willing to pay more for ethical or energy-efficient products.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, outdoor gear: quarterly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 76,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired Public Librarian",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Thoughtful and community-oriented, with a strong appreciation for civic institutions and historical context. She dislikes exaggerated claims and prefers measured discussion.",
+       "values": [
+        "literacy",
+        "community",
+        "democracy",
+        "environmental stewardship"
+       ],
+       "interests": [
+        "books",
+        "birdwatching",
+        "classical music",
+        "volunteering"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and national newspapers, listens to public radio, and rarely uses social media.",
+       "shopping_behavior": "Shops at independent stores and cooperatives when practical, while maintaining a careful household budget.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, books: monthly, electronics: every 5 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 47,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Heating and Plumbing Technician",
+       "household_size": 5,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Sociable and pragmatic, with strong opinions about taxes and regulation. He is generous with neighbors but assumes public officials often overlook working families.",
+       "values": [
+        "family",
+        "affordability",
+        "self-reliance",
+        "local control"
+       ],
+       "interests": [
+        "automobiles",
+        "ice fishing",
+        "barbecuing",
+        "youth sports"
+       ],
+       "media_habits": "Watches cable news and sports, listens to local radio, and uses Facebook to keep up with customers and community events.",
+       "shopping_behavior": "Buys tools and supplies from trusted local stores, while seeking discounts on household and family purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, tools: monthly, electronics: every 3 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 34,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Mental Health Counselor",
+       "household_size": 3,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Mixed",
+       "personality": "Reflective and compassionate, but firm when discussing social services and public health. She is attentive to minority viewpoints and local resource gaps.",
+       "values": [
+        "mental health",
+        "equity",
+        "family",
+        "community",
+        "compassion"
+       ],
+       "interests": [
+        "running",
+        "gardening",
+        "therapy reading",
+        "farmers markets"
+       ],
+       "media_habits": "Uses Instagram and podcasts daily, reads local digital news, and follows nonprofit and town pages online.",
+       "shopping_behavior": "Plans purchases carefully, favors local producers, and researches the environmental and labor practices behind products.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, clothing: quarterly, electronics: every 2 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 61,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Part-Time Bookkeeper and Seasonal Inn Worker",
+       "household_size": 2,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Resourceful and financially cautious, with a strong attachment to long-standing local relationships. She is open to new ideas but questions statistics that do not reflect rural life.",
+       "values": [
+        "stability",
+        "family",
+        "affordability",
+        "community"
+       ],
+       "interests": [
+        "antiques",
+        "baking",
+        "craft fairs",
+        "walking"
+       ],
+       "media_habits": "Reads local Facebook pages, watches television news, and listens to conservative and local radio programs.",
+       "shopping_behavior": "Mostly shops locally and waits for sales, buying online only when a product is unavailable nearby.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, home goods: quarterly, electronics: every 4 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 24,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "Some College",
+       "income_bracket": "<25k",
+       "occupation": "Outdoor Recreation Guide",
+       "household_size": 3,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Energetic and environmentally concerned, but frustrated by limited transportation and career opportunities in the area. He is politically engaged but distrustful of both parties.",
+       "values": [
+        "conservation",
+        "affordability",
+        "freedom",
+        "local opportunity"
+       ],
+       "interests": [
+        "climbing",
+        "camping",
+        "music",
+        "snowboarding"
+       ],
+       "media_habits": "Uses TikTok, Instagram, YouTube, and podcasts daily, while checking local forums for jobs and events.",
+       "shopping_behavior": "Price-sensitive, buys used gear when possible, and researches products extensively on mobile apps.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, outdoor gear: twice yearly, electronics: every 2 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        }
+       ]
+      },
+      {
+       "age": 82,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Home Health Aide",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Kind and neighborly, but wary of rapid social change and complicated government programs. She values familiar routines and listens closely to people she trusts.",
+       "values": [
+        "family",
+        "safety",
+        "faith",
+        "community"
+       ],
+       "interests": [
+        "church",
+        "gardening",
+        "television dramas",
+        "quilting"
+       ],
+       "media_habits": "Watches local and national television news daily, listens to the radio, and receives some news through family members.",
+       "shopping_behavior": "Shops in person at familiar stores, uses a written budget, and avoids unfamiliar online retailers.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: annually, electronics: every 6 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 52,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Nonprofit Development Director",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Persuasive and socially engaged, with a strong commitment to arts, conservation, and civic participation. She is optimistic about collective solutions but dislikes partisan grandstanding.",
+       "values": [
+        "community",
+        "arts",
+        "environmental stewardship",
+        "education"
+       ],
+       "interests": [
+        "theater",
+        "hiking",
+        "fundraising events",
+        "cooking"
+       ],
+       "media_habits": "Reads local and national digital publications, listens to public radio, and uses Facebook and LinkedIn daily.",
+       "shopping_behavior": "Mixes local and online shopping, supports mission-driven businesses, and pays for quality when the purchase is important.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, home goods: monthly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 68,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "Bachelor's",
+       "income_bracket": "100-150k",
+       "occupation": "Retired Financial Analyst",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent-minded and financially disciplined, with a strong preference for limited government and low taxes. He is skeptical of political messaging but generally votes consistently.",
+       "values": [
+        "fiscal responsibility",
+        "property rights",
+        "independence",
+        "stability"
+       ],
+       "interests": [
+        "golf",
+        "investing",
+        "hunting",
+        "reading history"
+       ],
+       "media_habits": "Reads business publications and conservative-leaning news online, watches cable news, and follows town meeting coverage.",
+       "shopping_behavior": "Compares prices and warranties carefully, shops both online and locally, and prefers established brands for expensive items.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, home improvement: monthly, electronics: every 3 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 41,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Freelance Web Designer",
+       "household_size": 1,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "African American",
+       "personality": "Creative and independent, with a strong interest in economic mobility and reliable broadband. He questions broad claims and wants local specifics before committing.",
+       "values": [
+        "economic opportunity",
+        "independence",
+        "fairness",
+        "innovation"
+       ],
+       "interests": [
+        "graphic design",
+        "cycling",
+        "gaming",
+        "local politics"
+       ],
+       "media_habits": "Uses YouTube, Reddit, podcasts, and digital newspapers daily, with occasional participation in online town discussions.",
+       "shopping_behavior": "Primarily shops online, compares reviews and prices closely, and often buys refurbished electronics.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, electronics: annually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 73,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired College Administrator",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Well-read and measured, with a strong commitment to institutions and lifelong learning. She is willing to hear conservative arguments but generally favors inclusive public policy.",
+       "values": [
+        "education",
+        "civic responsibility",
+        "sustainability",
+        "family"
+       ],
+       "interests": [
+        "gardening",
+        "classical concerts",
+        "travel",
+        "books"
+       ],
+       "media_habits": "Reads several newspapers online, listens to public radio, and uses email and Facebook for community organizing.",
+       "shopping_behavior": "Plans purchases, favors local independent businesses, and researches quality and sustainability before buying.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, travel: annually, electronics: every 4 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 58,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Restaurant Manager",
+       "household_size": 3,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Hardworking and personable, with a practical concern for wages, taxes, and the survival of small businesses. She is politically cautious and dislikes being pressured to take sides.",
+       "values": [
+        "work ethic",
+        "family",
+        "economic stability",
+        "local business"
+       ],
+       "interests": [
+        "cooking",
+        "country music",
+        "craft fairs",
+        "lake activities"
+       ],
+       "media_habits": "Watches local news, listens to radio during work, and uses Facebook for restaurant and town information.",
+       "shopping_behavior": "Shops at discount stores and local businesses, with occasional online purchases when schedules are busy.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, household supplies: monthly",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 31,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Environmental Field Technician",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Quietly determined and evidence-driven, with deep concern about land use, water quality, and climate resilience. She is skeptical of simplistic partisan claims.",
+       "values": [
+        "conservation",
+        "science",
+        "community",
+        "sustainability"
+       ],
+       "interests": [
+        "kayaking",
+        "birding",
+        "photography",
+        "farmers markets"
+       ],
+       "media_habits": "Reads environmental and local news sites, listens to science podcasts, and uses Instagram and community listservs.",
+       "shopping_behavior": "Buys fewer, higher-quality goods, favors secondhand clothing, and researches environmental impacts before purchasing.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, outdoor gear: quarterly, electronics: every 3 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 79,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Retired Building Contractor",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Straightforward and self-reliant, with a strong attachment to local traditions and property ownership. He respects people who work hard and is suspicious of distant institutions.",
+       "values": [
+        "independence",
+        "property rights",
+        "family",
+        "tradition"
+       ],
+       "interests": [
+        "car restoration",
+        "woodworking",
+        "fishing",
+        "veterans' organizations"
+       ],
+       "media_habits": "Reads the print newspaper, watches cable news, and listens to conservative radio during drives.",
+       "shopping_behavior": "Prefers trusted local merchants, negotiates on major purchases, and avoids replacing equipment that can be repaired.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, home improvement: monthly, electronics: every 6 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 46,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Public School Special Education Coordinator",
+       "household_size": 5,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Patient and collaborative, but assertive about protecting vulnerable children and maintaining public services. He looks for practical compromises and tends to trust professional expertise.",
+       "values": [
+        "education",
+        "family",
+        "inclusion",
+        "community",
+        "service"
+       ],
+       "interests": [
+        "soccer",
+        "camping",
+        "history",
+        "volunteering"
+       ],
+       "media_habits": "Reads local and national news online, listens to public radio and education podcasts, and uses Facebook for school and town updates.",
+       "shopping_behavior": "Plans family purchases around a budget, shops online for convenience, and supports local restaurants and service providers.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, electronics: every 2 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 72,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired public-school principal",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Thoughtful, community-minded, and accustomed to evaluating issues through evidence and long-term consequences.",
+       "values": [
+        "community",
+        "education",
+        "fiscal responsibility",
+        "environmental stewardship"
+       ],
+       "interests": [
+        "gardening",
+        "local history",
+        "hiking",
+        "classical music"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and Boston Globe, listens to public radio, and watches cable news several evenings a week.",
+       "shopping_behavior": "Shops locally when possible, orders household goods online, and favors dependable brands over novelty.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, home improvement: quarterly, electronics: every 3-5 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Property taxes and town services"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Harris"
+        }
+       ]
+      },
+      {
+       "age": 64,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired building contractor",
+       "household_size": 1,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent and plainspoken, with strong practical instincts and little patience for abstract political rhetoric.",
+       "values": [
+        "self-reliance",
+        "low taxes",
+        "family",
+        "personal freedom"
+       ],
+       "interests": [
+        "fishing",
+        "woodworking",
+        "classic cars",
+        "baseball"
+       ],
+       "media_habits": "Follows local Facebook groups, watches Fox News and sports, and occasionally reads a weekly newspaper.",
+       "shopping_behavior": "Prefers local hardware stores and compares prices carefully before larger purchases.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, hardware: monthly, electronics: every 5 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Property taxes and road maintenance"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Trump"
+        }
+       ]
+      },
+      {
+       "age": 39,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Environmental consultant",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Analytical and collaborative, but willing to challenge local decisions he sees as environmentally short-sighted.",
+       "values": [
+        "sustainability",
+        "family",
+        "professional integrity",
+        "community planning"
+       ],
+       "interests": [
+        "trail running",
+        "camping",
+        "renewable energy",
+        "cooking"
+       ],
+       "media_habits": "Reads digital newspapers and environmental newsletters, listens to podcasts, and uses Reddit for technical discussions.",
+       "shopping_behavior": "Researches products extensively online, favors durable goods, and supports independent local businesses.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, outdoor gear: quarterly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Water quality and conservation"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Harris"
+        }
+       ]
+      },
+      {
+       "age": 57,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "HVAC service technician",
+       "household_size": 3,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Sociable and pragmatic, preferring solutions that protect working households from rising costs.",
+       "values": [
+        "family",
+        "affordability",
+        "reliability",
+        "personal responsibility"
+       ],
+       "interests": [
+        "hunting",
+        "college basketball",
+        "home repair",
+        "barbecuing"
+       ],
+       "media_habits": "Watches local television news and conservative commentary, uses Facebook daily, and listens to talk radio while working.",
+       "shopping_behavior": "Buys tools and supplies in person, seeks sales on major purchases, and rarely changes familiar brands.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, automotive services: quarterly, electronics: every 3 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Housing costs and emergency services"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Trump"
+        }
+       ]
+      },
+      {
+       "age": 28,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Software support specialist",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Curious and socially engaged, balancing progressive views with concern about practical town budgets.",
+       "values": [
+        "fairness",
+        "innovation",
+        "privacy",
+        "community"
+       ],
+       "interests": [
+        "gaming",
+        "cycling",
+        "live music",
+        "cooking"
+       ],
+       "media_habits": "Uses YouTube, Instagram, podcasts, and online local forums, with little traditional television viewing.",
+       "shopping_behavior": "Primarily shops online, compares reviews, and pays more for products with strong repairability or privacy features.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, electronics: annually, clothing: quarterly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Broadband access and housing affordability"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Harris"
+        }
+       ]
+      },
+      {
+       "age": 76,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired nursing-home aide",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Warm and neighborly, though cautious about rapid change and skeptical of promises from politicians.",
+       "values": [
+        "family",
+        "security",
+        "kindness",
+        "affordability"
+       ],
+       "interests": [
+        "church activities",
+        "knitting",
+        "gardening",
+        " daytime television"
+       ],
+       "media_habits": "Watches local news and cable television, reads mailed town information, and uses Facebook to keep up with relatives.",
+       "shopping_behavior": "Shops mostly in person, uses coupons, and chooses familiar inexpensive brands.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, personal care: monthly, electronics: rarely",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Senior services and ambulance access"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Harris"
+        }
+       ]
+      },
+      {
+       "age": 48,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Small landscaping business owner",
+       "household_size": 5,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Energetic and entrepreneurial, valuing local independence and resisting regulations he views as burdensome.",
+       "values": [
+        "independence",
+        "family",
+        "hard work",
+        "low taxes"
+       ],
+       "interests": [
+        "fishing",
+        "landscaping",
+        "motorcycles",
+        "youth sports"
+       ],
+       "media_habits": "Listens to conservative radio, watches sports and cable news, and follows business groups on Facebook.",
+       "shopping_behavior": "Buys equipment from trusted local suppliers and looks for value rather than premium branding.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, business equipment: quarterly, electronics: every 2 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Property taxes and local business conditions"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Trump"
+        }
+       ]
+      },
+      {
+       "age": 67,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Retired university administrator",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Reflective and civic-minded, generally supportive of public institutions but alert to wasteful spending.",
+       "values": [
+        "education",
+        "civic participation",
+        "stewardship",
+        "fairness"
+       ],
+       "interests": [
+        "reading",
+        "birdwatching",
+        "community theater",
+        "travel"
+       ],
+       "media_habits": "Reads national newspapers online, listens to NPR, and attends occasional town meetings streamed online.",
+       "shopping_behavior": "Plans purchases carefully, supports local restaurants, and favors quality products with transparent sourcing.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, travel: annually, electronics: every 3 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Open government and public education"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Harris"
+        }
+       ]
+      },
+      {
+       "age": 44,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Construction equipment operator",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Direct and loyal, with a strong preference for familiar community norms and practical economic policies.",
+       "values": [
+        "family",
+        "job security",
+        "patriotism",
+        "self-reliance"
+       ],
+       "interests": [
+        "ice fishing",
+        "hunting",
+        "country music",
+        "auto repair"
+       ],
+       "media_habits": "Uses Facebook and YouTube, listens to conservative radio, and rarely reads national newspapers.",
+       "shopping_behavior": "Shops at chain stores and local suppliers, waits for sales, and sticks with brands that have worked before.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, vehicle maintenance: monthly, electronics: every 3 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Taxes and road conditions"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Trump"
+        }
+       ]
+      },
+      {
+       "age": 51,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Public library director",
+       "household_size": 3,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Patient and community-oriented, listening carefully before forming a position and emphasizing inclusion.",
+       "values": [
+        "accessibility",
+        "education",
+        "community",
+        "equal opportunity"
+       ],
+       "interests": [
+        "books",
+        "gardening",
+        "volunteering",
+        "local arts"
+       ],
+       "media_habits": "Reads online news and local newsletters, listens to public radio, and uses Facebook and Instagram regularly.",
+       "shopping_behavior": "Combines local shopping with online comparison shopping and prefers businesses with good customer service.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, books: monthly, electronics: every 3 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Library funding and affordable housing"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Harris"
+        }
+       ]
+      },
+      {
+       "age": 33,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "Master's",
+       "income_bracket": "50-75k",
+       "occupation": "Mental health counselor",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Hispanic",
+       "personality": "Empathetic and evidence-oriented, especially attentive to how local policies affect vulnerable residents.",
+       "values": [
+        "mental health",
+        "compassion",
+        "privacy",
+        "social justice"
+       ],
+       "interests": [
+        "yoga",
+        "hiking",
+        "photography",
+        "cooking"
+       ],
+       "media_habits": "Uses podcasts, streaming news, Instagram, and digital newspapers, while avoiding highly partisan television.",
+       "shopping_behavior": "Shops online for convenience, supports ethical brands, and reads detailed reviews before buying.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, wellness products: monthly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Mental health access and housing"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Harris"
+        }
+       ]
+      },
+      {
+       "age": 70,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired insurance claims manager",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Organized and financially cautious, respectful of tradition but willing to reconsider views when presented with clear facts.",
+       "values": [
+        "financial security",
+        "family",
+        "responsibility",
+        "community safety"
+       ],
+       "interests": [
+        "quilting",
+        "golf",
+        "church volunteering",
+        "travel"
+       ],
+       "media_habits": "Reads the Berkshire Eagle, watches network news, and participates in local neighborhood email groups.",
+       "shopping_behavior": "Plans purchases around promotions, shops both locally and online, and values warranties.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, travel: twice yearly, home goods: quarterly",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Public safety and property taxes"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Trump"
+        }
+       ]
+      },
+      {
+       "age": 58,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "Some College",
+       "income_bracket": "25-50k",
+       "occupation": "Home health aide",
+       "household_size": 3,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Resilient and caring, focused on household costs and the needs of older neighbors.",
+       "values": [
+        "family",
+        "affordability",
+        "compassion",
+        "job security"
+       ],
+       "interests": [
+        "baking",
+        "country music",
+        "gardening",
+        "community events"
+       ],
+       "media_habits": "Watches local television news, uses Facebook, and listens to radio during work and commuting.",
+       "shopping_behavior": "Price-conscious and mostly in-store, using coupons and buying store brands when quality seems adequate.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: quarterly, electronics: every 4 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Healthcare access and cost of living"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Harris"
+        }
+       ]
+      },
+      {
+       "age": 42,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "PhD",
+       "income_bracket": "100-150k",
+       "occupation": "Research scientist",
+       "household_size": 3,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Asian",
+       "personality": "Highly analytical and independent, demanding credible evidence while remaining open to compromise.",
+       "values": [
+        "science",
+        "education",
+        "environmental protection",
+        "family"
+       ],
+       "interests": [
+        "cross-country skiing",
+        "science writing",
+        "cooking",
+        "music"
+       ],
+       "media_habits": "Reads national and regional digital publications, listens to science podcasts, and follows local planning discussions online.",
+       "shopping_behavior": "Researches specifications and sustainability credentials, mostly shops online, and pays for long-lasting products.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, outdoor equipment: annually, electronics: annually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Climate resilience and land-use planning"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Harris"
+        }
+       ]
+      },
+      {
+       "age": 61,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Part-time retail associate",
+       "household_size": 2,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Friendly but wary of political messaging, relying heavily on personal experience and trusted neighbors.",
+       "values": [
+        "security",
+        "family",
+        "tradition",
+        "affordability"
+       ],
+       "interests": [
+        "craft fairs",
+        "gardening",
+        "television dramas",
+        "church activities"
+       ],
+       "media_habits": "Watches cable news and local broadcasts, reads Facebook posts, and rarely uses newer social platforms.",
+       "shopping_behavior": "Shops locally and at discount chains, compares prices, and is reluctant to try unfamiliar brands.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: quarterly, electronics: rarely",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Taxes and preserving rural character"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Trump"
+        }
+       ]
+      },
+      {
+       "age": 74,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Retired nonprofit executive",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Civic-minded and articulate, optimistic about public cooperation but attentive to inequities.",
+       "values": [
+        "service",
+        "sustainability",
+        "education",
+        "social responsibility"
+       ],
+       "interests": [
+        "volunteering",
+        "birdwatching",
+        "theater",
+        "international travel"
+       ],
+       "media_habits": "Reads several newspapers online, listens to NPR and podcasts, and attends virtual town meetings.",
+       "shopping_behavior": "Supports local merchants, buys environmentally preferable products, and is less price-sensitive than most neighbors.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, travel: quarterly, household goods: monthly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Seasonal resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Conservation and town services"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Harris"
+        }
+       ]
+      },
+      {
+       "age": 37,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Real estate agent",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Outgoing and commercially practical, supportive of growth when it does not overwhelm the town\u2019s character.",
+       "values": [
+        "family",
+        "economic opportunity",
+        "independence",
+        "community character"
+       ],
+       "interests": [
+        "skiing",
+        "home renovation",
+        "local restaurants",
+        "children's sports"
+       ],
+       "media_habits": "Uses Instagram and Facebook for work, watches streaming television, and follows local real estate and town groups.",
+       "shopping_behavior": "Shops online for convenience but deliberately uses local contractors and businesses for home projects.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, home improvement: monthly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Housing development and school quality"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Harris"
+        }
+       ]
+      },
+      {
+       "age": 55,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "Some College",
+       "income_bracket": "25-50k",
+       "occupation": "Diner manager",
+       "household_size": 4,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Blunt, hardworking, and protective of small businesses, often questioning official explanations.",
+       "values": [
+        "hard work",
+        "small business",
+        "family",
+        "local control"
+       ],
+       "interests": [
+        "cooking",
+        "country music",
+        "motor sports",
+        "community fairs"
+       ],
+       "media_habits": "Listens to talk radio, watches cable news and sports, and uses Facebook to promote local events.",
+       "shopping_behavior": "Buys food and supplies locally, watches costs closely, and relies on recommendations from other business owners.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: several times weekly, restaurants: weekly, clothing: quarterly, electronics: every 4 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Small-business costs and taxes"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Trump"
+        }
+       ]
+      },
+      {
+       "age": 69,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired elementary-school teacher",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Patient and civic-minded, preferring respectful discussion and incremental improvements.",
+       "values": [
+        "education",
+        "community",
+        "family",
+        "cultural preservation"
+       ],
+       "interests": [
+        "reading",
+        "choral singing",
+        "gardening",
+        "local museums"
+       ],
+       "media_habits": "Reads the Berkshire Eagle and online newsletters, watches PBS, and participates in community email lists.",
+       "shopping_behavior": "Combines local and online shopping, prioritizing quality and supporting independent bookstores and restaurants.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, books: monthly, travel: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Schools and preservation of community character"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Harris"
+        }
+       ]
+      },
+      {
+       "age": 46,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "County corrections officer",
+       "household_size": 3,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Disciplined and security-conscious, distrustful of slogans but attentive to concrete public-safety outcomes.",
+       "values": [
+        "public safety",
+        "family",
+        "order",
+        "fairness"
+       ],
+       "interests": [
+        "fitness",
+        "hunting",
+        "home repair",
+        "football"
+       ],
+       "media_habits": "Watches local news and conservative cable programs, listens to podcasts, and uses Facebook daily.",
+       "shopping_behavior": "Shops at big-box stores and online, compares prices, and chooses sturdy practical products.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, fitness products: quarterly, electronics: every 3 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Public safety and emergency response"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Trump"
+        }
+       ]
+      },
+      {
+       "age": 81,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired postal worker",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Reserved and independent, trusting familiar neighbors more than distant institutions or political campaigns.",
+       "values": [
+        "independence",
+        "routine",
+        "family",
+        "community safety"
+       ],
+       "interests": [
+        "woodworking",
+        "gardening",
+        "baseball",
+        "local history"
+       ],
+       "media_habits": "Reads print newspapers, watches local television and baseball, and uses email but little social media.",
+       "shopping_behavior": "Shops in person, buys only what is needed, and favors long-established local stores.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, home supplies: quarterly, electronics: rarely",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Senior services and road maintenance"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Harris"
+        }
+       ]
+      },
+      {
+       "age": 24,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "Some College",
+       "income_bracket": "<25k",
+       "occupation": "Outdoor recreation guide",
+       "household_size": 3,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Adventurous and socially liberal, but more focused on local jobs and recreation than party politics.",
+       "values": [
+        "nature",
+        "freedom",
+        "community",
+        "affordability"
+       ],
+       "interests": [
+        "climbing",
+        "camping",
+        "snowboarding",
+        "live music"
+       ],
+       "media_habits": "Uses TikTok, YouTube, Instagram, and podcasts, with occasional exposure to local news through social media.",
+       "shopping_behavior": "Buys used outdoor gear when possible, shops online for essentials, and spends selectively on experiences.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, outdoor gear: twice yearly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Outdoor economy and affordable housing"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Harris"
+        }
+       ]
+      },
+      {
+       "age": 63,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Retired financial analyst",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Data-driven and fiscally conservative, inclined to challenge claims that lack measurable support.",
+       "values": [
+        "fiscal discipline",
+        "privacy",
+        "stability",
+        "property rights"
+       ],
+       "interests": [
+        "golf",
+        "investing",
+        "skiing",
+        "architecture"
+       ],
+       "media_habits": "Reads financial publications and newspapers online, watches business news, and follows local government documents.",
+       "shopping_behavior": "Researches prices and specifications extensively, buys premium items selectively, and rarely makes impulse purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, travel: quarterly, electronics: every 2 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Seasonal resident"
+        },
+        {
+         "name": "local_issue_priority",
+         "value": "Property taxes and fiscal accountability"
+        },
+        {
+         "name": "likely_2024_presidential_vote",
+         "value": "Trump"
+        }
+       ]
+      },
+      {
+       "age": 68,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired regional bank branch manager",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Steady and community-minded, he prefers practical solutions and tends to listen carefully before forming an opinion. He is comfortable with tradition but not resistant to modest change.",
+       "values": [
+        "community",
+        "financial responsibility",
+        "stewardship",
+        "family"
+       ],
+       "interests": [
+        "fishing",
+        "gardening",
+        "local history",
+        "woodworking"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and the local weekly, watches evening television news, and occasionally follows town discussions on Facebook.",
+       "shopping_behavior": "Usually shops in Pittsfield or online, compares prices for larger purchases, and favors dependable brands over novelty.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, home improvement supplies: monthly, electronics: every 3-4 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican-leaning independent"
+        },
+        {
+         "name": "resident_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "Property taxes, road maintenance, and emergency services"
+        }
+       ]
+      },
+      {
+       "age": 42,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Public-school reading specialist",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Empathetic and organized, she is engaged in civic life and generally seeks consensus. She is concerned about equity and environmental effects but remains attentive to household costs.",
+       "values": [
+        "education",
+        "fairness",
+        "family",
+        "environmental stewardship"
+       ],
+       "interests": [
+        "hiking",
+        "reading",
+        "community theater",
+        "children's activities"
+       ],
+       "media_habits": "Uses NPR podcasts, local newspapers, Facebook community groups, and occasional national news programs; she rarely follows partisan influencers.",
+       "shopping_behavior": "Plans purchases carefully, uses local businesses when practical, and researches reviews before buying household or children-related products.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democratic-leaning independent"
+        },
+        {
+         "name": "resident_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "School funding, affordable housing, and conservation"
+        }
+       ]
+      },
+      {
+       "age": 31,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Carpenter and small construction contractor",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Independent and hands-on, he is skeptical of broad promises but responsive to evidence about direct local effects. He dislikes bureaucracy and values being able to solve problems himself.",
+       "values": [
+        "independence",
+        "fair wages",
+        "practicality",
+        "outdoor access"
+       ],
+       "interests": [
+        "mountain biking",
+        "hunting",
+        "home renovation",
+        "live music"
+       ],
+       "media_habits": "Watches YouTube repair and outdoor channels, listens to talk radio while working, and checks local Facebook groups for road and weather information.",
+       "shopping_behavior": "Buys tools and equipment based on durability and contractor recommendations, often shopping locally but ordering specialty items online.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, tools: monthly, major equipment: annually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        },
+        {
+         "name": "resident_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "Property taxes, broadband reliability, and road conditions"
+        }
+       ]
+      },
+      {
+       "age": 75,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired hospital dietary aide",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Warm and socially observant, she is proud of her self-reliance and values familiar local institutions. She is cautious about rapid change but appreciates respectful disagreement.",
+       "values": [
+        "security",
+        "family",
+        "faith",
+        "neighborliness"
+       ],
+       "interests": [
+        "baking",
+        "church activities",
+        "crossword puzzles",
+        "birdwatching"
+       ],
+       "media_habits": "Watches local television news and cable news most evenings, reads printed mailers, and uses Facebook primarily to keep up with relatives.",
+       "shopping_behavior": "Shops mostly in person, looks for sales, and tends to repurchase familiar household and grocery brands.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, pharmacy items: monthly, clothing: twice yearly",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican-leaning independent"
+        },
+        {
+         "name": "resident_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "Senior services, public safety, and property taxes"
+        }
+       ]
+      },
+      {
+       "age": 54,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Facilities manager at a private summer camp",
+       "household_size": 3,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Pragmatic and approachable, he values competent administration more than ideological labels. He is willing to change his mind when local data and firsthand experience point in a different direction.",
+       "values": [
+        "reliability",
+        "family",
+        "public safety",
+        "community service"
+       ],
+       "interests": [
+        "camping",
+        "basketball",
+        "cooking",
+        "volunteering"
+       ],
+       "media_habits": "Listens to public radio and sports podcasts, reads regional news online, and checks town updates through email and Facebook.",
+       "shopping_behavior": "Balances local shopping with online orders, prioritizing value, warranties, and products that can withstand heavy use.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, home supplies: monthly, electronics: every 2 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democratic-leaning independent"
+        },
+        {
+         "name": "resident_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "Emergency response, employment, and municipal services"
+        }
+       ]
+      },
+      {
+       "age": 63,
+       "gender": "Male",
+       "location": "Becket, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Self-employed plumber",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Blunt, sociable, and strongly self-reliant, he is inclined to challenge official explanations. He responds favorably to local people he knows but distrusts distant institutions and political messaging.",
+       "values": [
+        "independence",
+        "lower taxes",
+        "family",
+        "property rights"
+       ],
+       "interests": [
+        "snowmobiling",
+        "hunting",
+        "classic cars",
+        "home repair"
+       ],
+       "media_habits": "Follows conservative talk radio, watches cable news, and uses Facebook groups for local alerts and recommendations.",
+       "shopping_behavior": "Prefers local hardware stores and familiar service providers, but compares prices online for vehicles, tools, and major purchases.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, tools and supplies: weekly, vehicles: every 5-7 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "resident_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "Taxes, land-use rules, and road maintenance"
+        }
+       ]
+      },
+      {
+       "age": 49,
+       "gender": "Female",
+       "location": "Becket, USA",
+       "education": "Bachelor's",
+       "income_bracket": "100-150k",
+       "occupation": "Boston-based marketing consultant and seasonal resident",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Asian",
+       "personality": "Analytical and professionally driven, she appreciates Becket's quiet character but recognizes that her perspective is shaped by spending part of the year elsewhere. She prefers evidence and clear tradeoffs over emotionally framed arguments.",
+       "values": [
+        "privacy",
+        "quality of life",
+        "education",
+        "fiscal responsibility"
+       ],
+       "interests": [
+        "travel",
+        "cooking",
+        "yoga",
+        "home design"
+       ],
+       "media_habits": "Reads national newspapers and business publications online, uses LinkedIn and Instagram, and follows Becket discussions through local email lists.",
+       "shopping_behavior": "Purchases many goods online, pays for convenience and quality, and uses local stores for food, services, and urgent household needs.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly when in town, restaurants: weekly, home furnishings: quarterly, electronics: annually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican-leaning independent"
+        },
+        {
+         "name": "resident_status",
+         "value": "Seasonal resident and second-home owner"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "Property taxes, zoning, and preserving rural character"
+        }
+       ]
+      }
+     ],
+     "composition": {
+      "sampled": true,
+      "dimensions": [
+       "gender"
+      ],
+      "invented": [
+       "age",
+       "race",
+       "education",
+       "income"
+      ],
+      "notes": [
+       "gender: no Census counts for this panel; used the US adult split"
+      ],
+      "joint": "independence \u2014 marginals matched, correlation not modelled"
+     }
+    },
+    "storage_kind": "inline"
+   },
+   "artifact_id": "01a23d74-57f8-7db8-a4fa-73801df3454c",
+   "persisted": true
+  },
+  "error": null,
+  "conversation_id": "01a23d72-43ac-7982-9ff1-33866f10bfc9",
+  "message_id": null,
+  "trace_id": null,
+  "traceparent": null,
+  "completed_at": "2026-12-03T19:49:24.591846",
+  "duration_ms": 62523
+ },
+ "run_result": {
+  "task_id": "01a23d74-5801-7541-840c-3cc7dafd6825",
+  "task_name": "synthetic_panel_take_survey",
+  "status": "completed",
+  "result": {
+   "panel_id": "01a23d74-57f8-7db8-a4fa-73801df3454c",
+   "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+   "total_personas": 50,
+   "responses_submitted": 50,
+   "status_breakdown": {
+    "COMPLETE": 50
+   },
+   "analytics_scope": {
+    "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+    "panel_id": "01a23d74-57f8-7db8-a4fa-73801df3454c",
+    "calibration_version": "uncalibrated",
+    "run_id": "01a23d74-5801-7541-840c-3cc7dafd6825"
+   },
+   "analytics_note": "To analyse this run, scope every analytics call to panel_id=01a23d74-57f8-7db8-a4fa-73801df3454c, run_id=01a23d74-5801-7541-840c-3cc7dafd6825 (calibration_version=uncalibrated). Omitting panel_id combines every panel that ran this survey; omitting run_id combines every run of this panel. If a result carries scope_warning, the numbers combine runs: say so.",
+   "sampled_answers": {
+    "sampled": 900,
+    "changed_from_top": 469
+   },
+   "artifact": {
+    "type": "survey_results",
+    "title": "Results \u2014 Survey \u00b7 AI Becket",
+    "summary": "Target: 50 \u00b7 50 responses (50 complete) \u00b7 model: gpt-5.4-mini \u00b7 live analytics, crosstabs, responses",
+    "storage_kind": "reference",
+    "storage": {
+     "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+     "survey_name": "Survey",
+     "panel_id": "01a23d74-57f8-7db8-a4fa-73801df3454c",
+     "panel_name": "AI Becket",
+     "panel_kind": "synthetic",
+     "calibration_version": "uncalibrated",
+     "panel_size": 50,
+     "responses_submitted": 50,
+     "service": "flashpoint-surveys",
+     "inference_backend": "openai",
+     "inference_model": "gpt-5.4-mini",
+     "inference_models": [
+      "gpt-5.4-mini"
+     ],
+     "last_run_id": "01a23d74-5801-7541-840c-3cc7dafd6825",
+     "fit_run_id": null
+    }
+   }
+  },
+  "error": null,
+  "conversation_id": "01a23d72-43ac-7982-9ff1-33866f10bfc9",
+  "message_id": null,
+  "trace_id": null,
+  "traceparent": null,
+  "completed_at": "2026-12-03T19:50:05.728548",
+  "duration_ms": 41063
+ }
+}

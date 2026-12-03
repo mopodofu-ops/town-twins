@@ -1,0 +1,2544 @@
+{
+ "panel_id": "01a23d73-6380-7e76-b13b-dd4cfb8c52d4",
+ "create_result": {
+  "task_id": "01a23d72-439a-7590-9576-1c6182172d88",
+  "task_name": "create_panel",
+  "status": "completed",
+  "result": {
+   "panel_id": "01a23d73-6380-7e76-b13b-dd4cfb8c52d4",
+   "name": "AI Mount Washington",
+   "num_respondents": 50,
+   "summary": "Panel 'AI Mount Washington': 50/50 personas generated\nAge range: 22-83, median 58\nGender: Male: 25, Female: 25\nIncome: 50-75k: 15, 75-100k: 12, 100-150k: 10, 25-50k: 7, 150k+: 4\nTop locations: Mount Washington, USA (50)\nTop roles: Retired Civil Engineer (1), Retired Logging Contractor (1), Regional Nonprofit Program Director (1), Public School Guidance Counselor (1), Outdoor Recreation Guide (1)\nCOMPOSITION: sampled to real population marginals on gender. Invented by the generator, not sampled: age, race, education, income. Do not describe the panel as matching Census data on those. independence \u2014 marginals matched, correlation not modelled. Caveats: gender: no Census counts for this panel; used the US adult split.",
+   "composition": {
+    "sampled": true,
+    "dimensions": [
+     "gender"
+    ],
+    "invented": [
+     "age",
+     "race",
+     "education",
+     "income"
+    ],
+    "notes": [
+     "gender: no Census counts for this panel; used the US adult split"
+    ],
+    "joint": "independence \u2014 marginals matched, correlation not modelled"
+   },
+   "brief_check": null,
+   "brief_check_text": null,
+   "sample_personas": [
+    {
+     "age": 68,
+     "gender": "Male",
+     "location": "Mount Washington, USA",
+     "education": "Bachelor's",
+     "income_bracket": "75-100k",
+     "occupation": "Retired Civil Engineer",
+     "household_size": 2,
+     "marital_status": "Married",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Practical, independent, and highly attentive to local infrastructure and taxes. He prefers evidence over rhetoric but is comfortable expressing firm opinions.",
+     "values": [
+      "fiscal responsibility",
+      "self-reliance",
+      "public safety",
+      "environmental stewardship"
+     ],
+     "interests": [
+      "hiking",
+      "woodworking",
+      "local history",
+      "gardening"
+     ],
+     "media_habits": "Reads The Berkshire Eagle and Wall Street Journal online, listens to public radio, and watches evening cable news.",
+     "shopping_behavior": "Shops locally when possible but compares prices online for tools, vehicles, and household equipment.",
+     "tech_adoption": "Mainstream",
+     "brand_loyalty": "Medium",
+     "purchase_frequency": "groceries: weekly, restaurants: monthly, home improvement supplies: monthly, electronics: every 3-4 years",
+     "survey_attitude": "Skeptical",
+     "trust_level": "Moderate Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Harris-aligned independent"
+      },
+      {
+       "name": "residence_type",
+       "value": "Year-round resident"
+      }
+     ]
+    },
+    {
+     "age": 74,
+     "gender": "Male",
+     "location": "Mount Washington, USA",
+     "education": "High School",
+     "income_bracket": "50-75k",
+     "occupation": "Retired Logging Contractor",
+     "household_size": 1,
+     "marital_status": "Widowed",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Plainspoken and conservative, with strong attachments to rural traditions and personal privacy. He dislikes political correctness and distrusts distant authorities.",
+     "values": [
+      "personal freedom",
+      "tradition",
+      "self-reliance",
+      "low taxes"
+     ],
+     "interests": [
+      "hunting",
+      "fishing",
+      "snowmobiling",
+      "Maple sugaring"
+     ],
+     "media_habits": "Watches Fox News and local television, listens to conservative talk radio, and rarely uses social media.",
+     "shopping_behavior": "Mostly shops in person, favors familiar stores, and prioritizes durability over novelty.",
+     "tech_adoption": "Late Adopter",
+     "brand_loyalty": "High",
+     "purchase_frequency": "groceries: weekly, restaurants: weekly, outdoor equipment: annually, electronics: every 5 years",
+     "survey_attitude": "Contrarian",
+     "trust_level": "Low Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Trump-aligned Republican"
+      },
+      {
+       "name": "residence_type",
+       "value": "Year-round resident"
+      }
+     ]
+    },
+    {
+     "age": 42,
+     "gender": "Female",
+     "location": "Mount Washington, USA",
+     "education": "Master's",
+     "income_bracket": "100-150k",
+     "occupation": "Regional Nonprofit Program Director",
+     "household_size": 4,
+     "marital_status": "Married",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Community-minded, articulate, and collaborative. She is progressive on social issues but pragmatic about municipal budgets and emergency services.",
+     "values": [
+      "community",
+      "education",
+      "inclusion",
+      "environmental sustainability"
+     ],
+     "interests": [
+      "trail running",
+      "volunteering",
+      "cooking",
+      "children's activities"
+     ],
+     "media_habits": "Reads local news newsletters, follows community groups on Facebook, listens to NPR, and uses Instagram several times a week.",
+     "shopping_behavior": "Combines online ordering with local shopping and is willing to pay more for ethical or locally produced goods.",
+     "tech_adoption": "Early Adopter",
+     "brand_loyalty": "Medium",
+     "purchase_frequency": "groceries: weekly, restaurants: twice monthly, clothing: quarterly, electronics: annually",
+     "survey_attitude": "Agreeable",
+     "trust_level": "High Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Harris-aligned Democrat"
+      },
+      {
+       "name": "residence_type",
+       "value": "Year-round resident"
+      }
+     ]
+    },
+    {
+     "age": 59,
+     "gender": "Female",
+     "location": "Mount Washington, USA",
+     "education": "Bachelor's",
+     "income_bracket": "75-100k",
+     "occupation": "Public School Guidance Counselor",
+     "household_size": 2,
+     "marital_status": "Partnered",
+     "children": false,
+     "ethnicity": "Caucasian",
+     "personality": "Thoughtful and empathetic, though cautious about sweeping claims. She seeks compromise and pays close attention to how policies affect vulnerable residents.",
+     "values": [
+      "fairness",
+      "education",
+      "community",
+      "stability"
+     ],
+     "interests": [
+      "reading",
+      "birdwatching",
+      "yoga",
+      "community theater"
+     ],
+     "media_habits": "Reads The Berkshire Eagle, follows local civic discussions online, and watches PBS and streaming documentaries.",
+     "shopping_behavior": "Plans purchases carefully, uses local businesses, and checks online reviews before buying unfamiliar products.",
+     "tech_adoption": "Mainstream",
+     "brand_loyalty": "Low",
+     "purchase_frequency": "groceries: weekly, restaurants: weekly, books: monthly, electronics: every 3 years",
+     "survey_attitude": "Neutral",
+     "trust_level": "Moderate Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Harris-aligned Democrat"
+      },
+      {
+       "name": "residence_type",
+       "value": "Year-round resident"
+      }
+     ]
+    },
+    {
+     "age": 36,
+     "gender": "Male",
+     "location": "Mount Washington, USA",
+     "education": "Bachelor's",
+     "income_bracket": "50-75k",
+     "occupation": "Outdoor Recreation Guide",
+     "household_size": 3,
+     "marital_status": "Partnered",
+     "children": true,
+     "ethnicity": "Mixed",
+     "personality": "Adventurous and sociable, with a strong independent streak. He supports conservation but is wary of regulations that could hurt small rural businesses.",
+     "values": [
+      "environmental stewardship",
+      "independence",
+      "family",
+      "economic opportunity"
+     ],
+     "interests": [
+      "climbing",
+      "skiing",
+      "camping",
+      "photography"
+     ],
+     "media_habits": "Uses YouTube, Reddit, and Instagram daily, follows outdoor publications, and occasionally reads local news.",
+     "shopping_behavior": "Buys specialized gear online after extensive comparison but supports local stores for services and supplies.",
+     "tech_adoption": "Early Adopter",
+     "brand_loyalty": "Low",
+     "purchase_frequency": "groceries: weekly, restaurants: weekly, outdoor gear: quarterly, electronics: annually",
+     "survey_attitude": "Neutral",
+     "trust_level": "Low Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Harris-aligned independent"
+      },
+      {
+       "name": "residence_type",
+       "value": "Year-round resident"
+      }
+     ]
+    }
+   ],
+   "artifact": {
+    "type": "panel",
+    "title": "AI Mount Washington",
+    "summary": "50 personas",
+    "storage": {
+     "panel_id": "01a23d72-7b60-7a90-9407-0616641617c1",
+     "personas": [
+      {
+       "age": 68,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired Civil Engineer",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Practical, independent, and highly attentive to local infrastructure and taxes. He prefers evidence over rhetoric but is comfortable expressing firm opinions.",
+       "values": [
+        "fiscal responsibility",
+        "self-reliance",
+        "public safety",
+        "environmental stewardship"
+       ],
+       "interests": [
+        "hiking",
+        "woodworking",
+        "local history",
+        "gardening"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and Wall Street Journal online, listens to public radio, and watches evening cable news.",
+       "shopping_behavior": "Shops locally when possible but compares prices online for tools, vehicles, and household equipment.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, home improvement supplies: monthly, electronics: every 3-4 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned independent"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 74,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Retired Logging Contractor",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Plainspoken and conservative, with strong attachments to rural traditions and personal privacy. He dislikes political correctness and distrusts distant authorities.",
+       "values": [
+        "personal freedom",
+        "tradition",
+        "self-reliance",
+        "low taxes"
+       ],
+       "interests": [
+        "hunting",
+        "fishing",
+        "snowmobiling",
+        "Maple sugaring"
+       ],
+       "media_habits": "Watches Fox News and local television, listens to conservative talk radio, and rarely uses social media.",
+       "shopping_behavior": "Mostly shops in person, favors familiar stores, and prioritizes durability over novelty.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, outdoor equipment: annually, electronics: every 5 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Trump-aligned Republican"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 42,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Regional Nonprofit Program Director",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Community-minded, articulate, and collaborative. She is progressive on social issues but pragmatic about municipal budgets and emergency services.",
+       "values": [
+        "community",
+        "education",
+        "inclusion",
+        "environmental sustainability"
+       ],
+       "interests": [
+        "trail running",
+        "volunteering",
+        "cooking",
+        "children's activities"
+       ],
+       "media_habits": "Reads local news newsletters, follows community groups on Facebook, listens to NPR, and uses Instagram several times a week.",
+       "shopping_behavior": "Combines online ordering with local shopping and is willing to pay more for ethical or locally produced goods.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, clothing: quarterly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 59,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Public School Guidance Counselor",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Thoughtful and empathetic, though cautious about sweeping claims. She seeks compromise and pays close attention to how policies affect vulnerable residents.",
+       "values": [
+        "fairness",
+        "education",
+        "community",
+        "stability"
+       ],
+       "interests": [
+        "reading",
+        "birdwatching",
+        "yoga",
+        "community theater"
+       ],
+       "media_habits": "Reads The Berkshire Eagle, follows local civic discussions online, and watches PBS and streaming documentaries.",
+       "shopping_behavior": "Plans purchases carefully, uses local businesses, and checks online reviews before buying unfamiliar products.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, books: monthly, electronics: every 3 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 36,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Outdoor Recreation Guide",
+       "household_size": 3,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "Mixed",
+       "personality": "Adventurous and sociable, with a strong independent streak. He supports conservation but is wary of regulations that could hurt small rural businesses.",
+       "values": [
+        "environmental stewardship",
+        "independence",
+        "family",
+        "economic opportunity"
+       ],
+       "interests": [
+        "climbing",
+        "skiing",
+        "camping",
+        "photography"
+       ],
+       "media_habits": "Uses YouTube, Reddit, and Instagram daily, follows outdoor publications, and occasionally reads local news.",
+       "shopping_behavior": "Buys specialized gear online after extensive comparison but supports local stores for services and supplies.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, outdoor gear: quarterly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned independent"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 81,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Delivery Driver",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Reserved, loyal, and community-oriented. He values continuity and tends to trust people he knows personally more than institutions.",
+       "values": [
+        "family",
+        "stability",
+        "tradition",
+        "neighborliness"
+       ],
+       "interests": [
+        "gardening",
+        "baseball",
+        "church activities",
+        "woodworking"
+       ],
+       "media_habits": "Reads a print newspaper, watches local television news, and uses Facebook mainly to keep up with family.",
+       "shopping_behavior": "Shops in person, uses coupons, and prefers dependable products from brands he has used for years.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: annually, electronics: every 6-7 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Trump-aligned Republican"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 27,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "Some College",
+       "income_bracket": "<25k",
+       "occupation": "Part-time Veterinary Assistant",
+       "household_size": 3,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Hispanic",
+       "personality": "Warm and energetic, but frustrated by limited local opportunities and transportation options. She is politically engaged through social media and values practical improvements.",
+       "values": [
+        "affordability",
+        "animal welfare",
+        "accessibility",
+        "community"
+       ],
+       "interests": [
+        "pets",
+        "music",
+        "hiking",
+        "crafts"
+       ],
+       "media_habits": "Uses TikTok, Instagram, and YouTube daily, follows progressive creators, and checks local Facebook groups.",
+       "shopping_behavior": "Highly price-conscious, shops online for deals, and buys groceries and essentials from nearby stores.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: quarterly, electronics: every 2 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 63,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "100-150k",
+       "occupation": "Self-employed Landscape Architect",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Analytical and entrepreneurial, with a strong preference for local control. He supports conservation when it is voluntary and economically realistic.",
+       "values": [
+        "property rights",
+        "quality",
+        "environmental stewardship",
+        "local control"
+       ],
+       "interests": [
+        "gardening",
+        "architecture",
+        "cycling",
+        "travel"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and business publications, listens to podcasts, and uses LinkedIn more than other social platforms.",
+       "shopping_behavior": "Pays for quality and specialist advice, purchasing both locally and online depending on availability.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, professional equipment: annually, electronics: every 2 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Trump-aligned Republican"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 48,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "Master's",
+       "income_bracket": "150k+",
+       "occupation": "University Research Scientist",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": false,
+       "ethnicity": "Asian",
+       "personality": "Evidence-driven and internationally minded, but increasingly invested in local civic life. She is patient with complexity and expects government decisions to be data-informed.",
+       "values": [
+        "science",
+        "education",
+        "sustainability",
+        "pluralism"
+       ],
+       "interests": [
+        "skiing",
+        "classical music",
+        "cooking",
+        "travel"
+       ],
+       "media_habits": "Reads national and local newspapers online, listens to NPR and science podcasts, and uses LinkedIn and Facebook.",
+       "shopping_behavior": "Researches extensively, shops online for convenience, and favors high-quality sustainable products.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        },
+        {
+         "name": "residence_type",
+         "value": "Seasonal/second-home resident"
+        }
+       ]
+      },
+      {
+       "age": 70,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired Hospital Administrator",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Organized, compassionate, and attentive to public services. She appreciates competent administration but remains alert to unequal treatment and rising costs.",
+       "values": [
+        "healthcare",
+        "fairness",
+        "family",
+        "competence"
+       ],
+       "interests": [
+        "gardening",
+        "church groups",
+        "cooking",
+        "local history"
+       ],
+       "media_habits": "Watches network news, reads online newspapers, participates in Facebook community groups, and listens to gospel and public radio.",
+       "shopping_behavior": "Mixes local and online shopping, compares prices, and prefers established retailers with clear return policies.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, household goods: monthly, electronics: every 3 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        },
+        {
+         "name": "residence_type",
+         "value": "Seasonal/second-home resident"
+        }
+       ]
+      },
+      {
+       "age": 31,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Freelance Graphic Designer",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Creative, independent, and skeptical of conventional institutions. She is attracted to local experimentation but worries about affordability and reliable internet access.",
+       "values": [
+        "creative freedom",
+        "affordability",
+        "sustainability",
+        "community"
+       ],
+       "interests": [
+        "design",
+        "music",
+        "snowboarding",
+        "ceramics"
+       ],
+       "media_habits": "Uses Instagram, TikTok, and design platforms daily, listens to podcasts, and reads local news digitally.",
+       "shopping_behavior": "Primarily shops online, seeks independent makers and discounts, and avoids brands perceived as wasteful.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, electronics: every 2 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned independent"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 77,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Carpenter",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Steady and neighborly, with a strong preference for practical solutions over ideological debates. He is protective of rural character and wary of outside development.",
+       "values": [
+        "tradition",
+        "craftsmanship",
+        "property rights",
+        "family"
+       ],
+       "interests": [
+        "fishing",
+        "car restoration",
+        "hunting",
+        "gardening"
+       ],
+       "media_habits": "Reads print news, watches local and conservative television, and rarely uses social media.",
+       "shopping_behavior": "Buys locally when possible, repairs items rather than replacing them, and values trusted personal recommendations.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, home improvement supplies: monthly, electronics: every 6 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Trump-aligned Republican"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 54,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Real Estate Broker",
+       "household_size": 3,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Outgoing and commercially minded, with strong knowledge of local housing pressures. She supports growth that preserves the town's character and services.",
+       "values": [
+        "economic opportunity",
+        "community",
+        "independence",
+        "property ownership"
+       ],
+       "interests": [
+        "skiing",
+        "real estate",
+        "cooking",
+        "local events"
+       ],
+       "media_habits": "Uses Facebook and Instagram for work, reads local news online, and watches business and real-estate programming.",
+       "shopping_behavior": "Shops both locally and online, responds to promotions, and favors brands that provide dependable service.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: monthly, electronics: every 2-3 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned independent"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 66,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "PhD",
+       "income_bracket": "100-150k",
+       "occupation": "Retired College Professor",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Intellectually curious and civically engaged, but willing to challenge claims from any political side. She places high importance on climate resilience and democratic norms.",
+       "values": [
+        "democracy",
+        "education",
+        "environmental sustainability",
+        "civil liberties"
+       ],
+       "interests": [
+        "reading",
+        "birdwatching",
+        "classical concerts",
+        "volunteering"
+       ],
+       "media_habits": "Reads several newspapers and academic newsletters, listens to public radio, and participates in online civic forums.",
+       "shopping_behavior": "Researches products carefully, supports cooperatives and local businesses, and pays for durability.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, books: monthly, electronics: every 3 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 39,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Environmental Consultant",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Principled and outdoors-oriented, but focused on workable compromises. He is concerned about climate risks, emergency access, and the cost of maintaining rural roads.",
+       "values": [
+        "environmental stewardship",
+        "family",
+        "resilience",
+        "evidence"
+       ],
+       "interests": [
+        "hiking",
+        "skiing",
+        "camping",
+        "home energy projects"
+       ],
+       "media_habits": "Reads environmental and local news, listens to podcasts, and uses Reddit and Facebook for community information.",
+       "shopping_behavior": "Researches energy-efficient products, shops online for specialty items, and buys food locally when practical.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, outdoor gear: semiannually, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 58,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Heating and Plumbing Contractor",
+       "household_size": 3,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Blunt, hardworking, and skeptical of promises from politicians. He is socially conservative but primarily votes based on taxes, jobs, and household costs.",
+       "values": [
+        "work ethic",
+        "affordability",
+        "family",
+        "self-reliance"
+       ],
+       "interests": [
+        "fishing",
+        "motorcycles",
+        "home projects",
+        "sports"
+       ],
+       "media_habits": "Watches cable news and sports, listens to talk radio, and uses Facebook to follow local announcements.",
+       "shopping_behavior": "Prefers local suppliers, compares prices for major purchases, and avoids complicated subscription services.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, tools: monthly, electronics: every 4 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Trump-aligned Republican"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 45,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Remote Customer-Success Manager",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Hispanic",
+       "personality": "Friendly and adaptable, with a practical interest in reliable broadband and emergency services. She is socially progressive but not strongly ideological.",
+       "values": [
+        "stability",
+        "accessibility",
+        "community",
+        "work-life balance"
+       ],
+       "interests": [
+        "cooking",
+        "yoga",
+        "travel",
+        "podcasts"
+       ],
+       "media_habits": "Uses streaming services daily, follows local Facebook groups, and listens to podcasts while working.",
+       "shopping_behavior": "Primarily shops online for convenience, uses grocery delivery when available, and reads reviews before buying.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, clothing: quarterly, electronics: every 2 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned independent"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 83,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Library Assistant",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Gentle and community-minded, though cautious about rapid change. She values dependable services, familiar neighbors, and respectful civic discussion.",
+       "values": [
+        "community",
+        "family",
+        "stability",
+        "service"
+       ],
+       "interests": [
+        "reading",
+        "knitting",
+        "gardening",
+        "church activities"
+       ],
+       "media_habits": "Reads print newspapers and library newsletters, watches local television, and uses email more than social media.",
+       "shopping_behavior": "Shops locally, plans purchases around a fixed budget, and favors familiar affordable brands.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: annually, electronics: every 6 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 52,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "100-150k",
+       "occupation": "Technology Project Manager",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Asian",
+       "personality": "Organized and performance-oriented, with a moderate political outlook. He supports efficient public investment but dislikes unnecessary bureaucracy and polarization.",
+       "values": [
+        "competence",
+        "education",
+        "family",
+        "innovation"
+       ],
+       "interests": [
+        "cycling",
+        "technology",
+        "skiing",
+        "cooking"
+       ],
+       "media_habits": "Reads online newspapers and technology sites, listens to business podcasts, and uses LinkedIn and Reddit.",
+       "shopping_behavior": "Researches extensively, buys many items online, and pays for convenience and reliable warranties.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, electronics: annually, clothing: quarterly",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned independent"
+        },
+        {
+         "name": "residence_type",
+         "value": "Seasonal/second-home resident"
+        }
+       ]
+      },
+      {
+       "age": 60,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "Master's",
+       "income_bracket": "150k+",
+       "occupation": "Private Practice Psychologist",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Reflective and empathetic, but skeptical of simplistic survey claims. She is strongly concerned with mental health, civic trust, and preserving access for year-round residents.",
+       "values": [
+        "well-being",
+        "fairness",
+        "privacy",
+        "community"
+       ],
+       "interests": [
+        "hiking",
+        "meditation",
+        "literature",
+        "chamber music"
+       ],
+       "media_habits": "Reads national and local journalism, listens to NPR and psychology podcasts, and uses Facebook selectively.",
+       "shopping_behavior": "Prefers high-quality products, supports local businesses, and researches labor and environmental practices.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, books: monthly, electronics: every 3 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        },
+        {
+         "name": "residence_type",
+         "value": "Seasonal/second-home resident"
+        }
+       ]
+      },
+      {
+       "age": 34,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Small Business Owner, Home Services",
+       "household_size": 2,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Independent and ambitious, with a strong preference for local decision-making. He is fiscally conservative but socially moderate and dislikes partisan labels.",
+       "values": [
+        "entrepreneurship",
+        "independence",
+        "fairness",
+        "local control"
+       ],
+       "interests": [
+        "mountain biking",
+        "cars",
+        "home renovation",
+        "live music"
+       ],
+       "media_habits": "Uses YouTube and Instagram daily, listens to business podcasts, and follows local groups on Facebook.",
+       "shopping_behavior": "Compares prices online, buys tools and supplies locally, and pays extra for products that save time.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, tools: monthly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Trump-aligned independent"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 72,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired Nurse Practitioner",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Responsible and service-oriented, with strong confidence in professional expertise. She favors public health and emergency preparedness while remaining attentive to individual choice.",
+       "values": [
+        "healthcare",
+        "family",
+        "preparedness",
+        "compassion"
+       ],
+       "interests": [
+        "gardening",
+        "walking",
+        "volunteering",
+        "cooking"
+       ],
+       "media_habits": "Reads local and national news online, watches public television, and uses Facebook to communicate with friends.",
+       "shopping_behavior": "Shops locally for necessities, orders prescriptions and specialty items online, and values trusted brands.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, healthcare products: monthly, electronics: every 4 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Harris-aligned Democrat"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 50,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Construction Site Supervisor",
+       "household_size": 5,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Direct and family-focused, with a strong work ethic and limited patience for abstract political arguments. He prioritizes roads, taxes, public safety, and employment.",
+       "values": [
+        "family",
+        "work ethic",
+        "affordability",
+        "public safety"
+       ],
+       "interests": [
+        "hunting",
+        "hockey",
+        "camping",
+        "home repair"
+       ],
+       "media_habits": "Watches sports and conservative cable news, listens to talk radio, and uses Facebook occasionally.",
+       "shopping_behavior": "Shops in person when possible, looks for sales, and chooses durable products that can withstand heavy use.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, home supplies: monthly, electronics: every 4 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Trump-aligned Republican"
+        },
+        {
+         "name": "residence_type",
+         "value": "Year-round resident"
+        }
+       ]
+      },
+      {
+       "age": 72,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired civil engineer",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Thoughtful and civic-minded, he prefers practical solutions and listens carefully before forming an opinion.",
+       "values": [
+        "community",
+        "environmental stewardship",
+        "fiscal responsibility",
+        "reliability"
+       ],
+       "interests": [
+        "hiking",
+        "woodworking",
+        "local history",
+        "gardening"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and The New York Times, listens to NPR, and follows local Facebook groups several times a week.",
+       "shopping_behavior": "Uses local stores when possible, buys household goods online, and compares quality more than price.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, home supplies: quarterly, electronics: every 3-4 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about emergency services, road maintenance, and conservation"
+        }
+       ]
+      },
+      {
+       "age": 64,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Retired public school principal",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Organized and measured, he values competent administration and tends to avoid ideological arguments.",
+       "values": [
+        "education",
+        "public safety",
+        "service",
+        "fairness"
+       ],
+       "interests": [
+        "cross-country skiing",
+        "reading",
+        "volunteering",
+        "birdwatching"
+       ],
+       "media_habits": "Watches PBS and national evening news, reads regional newspapers, and checks town notices online.",
+       "shopping_behavior": "Plans purchases carefully, supports independent businesses, and rarely buys unfamiliar brands without reviews.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, outdoor equipment: annually, electronics: every 4 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about education, public safety, and reliable town services"
+        }
+       ]
+      },
+      {
+       "age": 58,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "150k+",
+       "occupation": "Small business owner and landscape consultant",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent and energetic, he is socially progressive but attentive to taxes and property regulations.",
+       "values": [
+        "independence",
+        "sustainability",
+        "entrepreneurship",
+        "privacy"
+       ],
+       "interests": [
+        "farming",
+        "mountain biking",
+        "cooking",
+        "local politics"
+       ],
+       "media_habits": "Uses Facebook and YouTube for news and practical information, while reading several national outlets online.",
+       "shopping_behavior": "Mixes local shopping with online specialty purchases and pays more for durable tools and equipment.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, business supplies: weekly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about property taxes, land use, and broadband access"
+        }
+       ]
+      },
+      {
+       "age": 47,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Heating and plumbing contractor",
+       "household_size": 3,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Practical and direct, he appreciates neighbors who help one another but dislikes bureaucratic overreach.",
+       "values": [
+        "self-reliance",
+        "family",
+        "affordability",
+        "community"
+       ],
+       "interests": [
+        "fishing",
+        "hunting",
+        "home repair",
+        "automobiles"
+       ],
+       "media_habits": "Listens to talk radio and podcasts during work, watches cable news occasionally, and uses Facebook for local updates.",
+       "shopping_behavior": "Prefers hardware stores and local tradespeople, seeks value, and is loyal to brands that withstand heavy use.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, hardware: weekly, electronics: every 3 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about taxes, road conditions, and practical emergency response"
+        }
+       ]
+      },
+      {
+       "age": 81,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired forestry worker",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Reserved and self-sufficient, he is loyal to long-standing local institutions and dislikes rapid change.",
+       "values": [
+        "tradition",
+        "independence",
+        "nature",
+        "neighborliness"
+       ],
+       "interests": [
+        "fishing",
+        "maple sugaring",
+        "gardening",
+        "baseball"
+       ],
+       "media_habits": "Reads a print newspaper, watches local television news, and relies on neighbors for many online updates.",
+       "shopping_behavior": "Shops in person, repairs items rather than replacing them, and is highly price-conscious.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: annually, electronics: rarely",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about road access, aging services, and preserving rural character"
+        }
+       ]
+      },
+      {
+       "age": 39,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Clinical psychologist",
+       "household_size": 3,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Asian American",
+       "personality": "Empathetic and analytical, she is comfortable with complexity and favors evidence-based public decisions.",
+       "values": [
+        "mental health",
+        "inclusion",
+        "environment",
+        "evidence"
+       ],
+       "interests": [
+        "trail running",
+        "yoga",
+        "cooking",
+        "community volunteering"
+       ],
+       "media_habits": "Reads digital newspapers and public-radio newsletters, watches streaming documentaries, and uses Instagram lightly.",
+       "shopping_behavior": "Researches purchases online, prefers ethical companies, and pays for quality when it reduces waste.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, fitness goods: quarterly, electronics: every 2 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about healthcare access, emergency response, and climate resilience"
+        }
+       ]
+      },
+      {
+       "age": 69,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired insurance underwriter",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Cautious and detail-oriented, he wants evidence before supporting spending or policy changes.",
+       "values": [
+        "security",
+        "accountability",
+        "stability",
+        "personal responsibility"
+       ],
+       "interests": [
+        "golf",
+        "history",
+        "home maintenance",
+        "classical music"
+       ],
+       "media_habits": "Reads The Wall Street Journal and local news online, watches cable news, and rarely posts on social media.",
+       "shopping_behavior": "Compares prices and warranties, shops both online and locally, and avoids impulse purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, home maintenance: quarterly, electronics: every 4 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about taxes, insurance costs, and transparent budgeting"
+        }
+       ]
+      },
+      {
+       "age": 34,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Remote software product manager",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Curious and pragmatic, he is socially liberal but evaluates local proposals by measurable results.",
+       "values": [
+        "innovation",
+        "privacy",
+        "sustainability",
+        "flexibility"
+       ],
+       "interests": [
+        "skiing",
+        "gaming",
+        "technology",
+        "photography"
+       ],
+       "media_habits": "Gets news from podcasts, digital publications, Reddit, and local email lists, with frequent streaming use.",
+       "shopping_behavior": "Primarily shops online, reads extensive reviews, and favors repairable or energy-efficient products.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, electronics: annually, outdoor gear: twice yearly",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about broadband, housing affordability, and emergency communications"
+        }
+       ]
+      },
+      {
+       "age": 55,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Building maintenance supervisor",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Blunt and skeptical, he is proud of being self-reliant and distrusts promises that lack funding details.",
+       "values": [
+        "practicality",
+        "family",
+        "order",
+        "affordability"
+       ],
+       "interests": [
+        "snowmobiling",
+        "barbecuing",
+        "car repair",
+        "sports"
+       ],
+       "media_habits": "Watches conservative cable commentary, listens to local radio, and uses Facebook for neighborhood information.",
+       "shopping_behavior": "Shops locally for essentials, buys in bulk, and sticks with familiar brands that offer dependable performance.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, tools: quarterly, electronics: every 5 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about taxes, government accountability, and road maintenance"
+        }
+       ]
+      },
+      {
+       "age": 76,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired librarian",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Warm and community-oriented, she is optimistic about civic participation but attentive to isolated older residents.",
+       "values": [
+        "literacy",
+        "community",
+        "compassion",
+        "nature"
+       ],
+       "interests": [
+        "books",
+        "gardening",
+        "quilting",
+        "birdwatching"
+       ],
+       "media_habits": "Reads print and digital newspapers, listens to public radio, and participates in a local community email group.",
+       "shopping_behavior": "Supports local businesses, plans errands carefully, and prefers dependable mid-priced products.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, books: monthly, clothing: twice yearly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about elder support, library access, and reliable transportation"
+        }
+       ]
+      },
+      {
+       "age": 51,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Nonprofit program director",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Hispanic",
+       "personality": "Collaborative and persistent, she favors inclusive decisions and expects local officials to communicate clearly.",
+       "values": [
+        "equity",
+        "service",
+        "education",
+        "environment"
+       ],
+       "interests": [
+        "hiking",
+        "cooking",
+        "volunteering",
+        "music"
+       ],
+       "media_habits": "Reads nonprofit and regional news newsletters, listens to NPR podcasts, and uses Facebook and Instagram regularly.",
+       "shopping_behavior": "Combines online convenience with local shopping and seeks socially responsible products at reasonable prices.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, clothing: quarterly, electronics: every 3 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about affordability, public services, and environmental protection"
+        }
+       ]
+      },
+      {
+       "age": 66,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired retail clerk",
+       "household_size": 2,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Friendly but cautious, she values practical help for working families and does not assume officials understand daily costs.",
+       "values": [
+        "family",
+        "affordability",
+        "safety",
+        "honesty"
+       ],
+       "interests": [
+        "baking",
+        "crafts",
+        "television dramas",
+        "church activities"
+       ],
+       "media_habits": "Watches local television and national cable news, reads Facebook posts, and rarely uses other digital media.",
+       "shopping_behavior": "Looks for sales, shops at nearby stores, and postpones nonessential purchases.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: twice yearly, electronics: every 5 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about cost of living, roads, and access to basic services"
+        }
+       ]
+      },
+      {
+       "age": 44,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Environmental education coordinator",
+       "household_size": 3,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Idealistic yet practical, she is motivated by conservation and wants local decisions grounded in science.",
+       "values": [
+        "conservation",
+        "education",
+        "community",
+        "long-term planning"
+       ],
+       "interests": [
+        "hiking",
+        "wildlife photography",
+        "gardening",
+        "canoeing"
+       ],
+       "media_habits": "Follows environmental publications and local groups online, listens to podcasts, and streams documentaries.",
+       "shopping_behavior": "Buys fewer durable items, prefers local food, and researches environmental impacts before purchasing.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, outdoor gear: annually, electronics: every 3 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about forests, water quality, and climate-related resilience"
+        }
+       ]
+      },
+      {
+       "age": 73,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "150k+",
+       "occupation": "Retired architect",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent and discerning, she supports conservation but is impatient with poorly designed or symbolic policies.",
+       "values": [
+        "design",
+        "stewardship",
+        "independence",
+        "competence"
+       ],
+       "interests": [
+        "architecture",
+        "painting",
+        "skiing",
+        "travel"
+       ],
+       "media_habits": "Reads several national newspapers and design publications, watches public television, and follows local planning discussions online.",
+       "shopping_behavior": "Purchases selectively, favors premium durable goods, and uses local specialists for home projects.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, home projects: semiannually, electronics: every 3 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Seasonal resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about conservation, development standards, and emergency planning"
+        }
+       ]
+      },
+      {
+       "age": 29,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Outdoor recreation coordinator",
+       "household_size": 2,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Black",
+       "personality": "Outgoing and adventurous, she wants the town to remain welcoming while retaining its rural identity.",
+       "values": [
+        "inclusion",
+        "adventure",
+        "sustainability",
+        "community"
+       ],
+       "interests": [
+        "climbing",
+        "skiing",
+        "live music",
+        "travel"
+       ],
+       "media_habits": "Uses Instagram, TikTok, podcasts, and streaming services daily, while checking local websites for town information.",
+       "shopping_behavior": "Mostly shops online, compares reviews and ethical credentials, and spends selectively on outdoor equipment.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, outdoor gear: quarterly, electronics: every 2 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about housing, broadband, recreation access, and inclusion"
+        }
+       ]
+      },
+      {
+       "age": 62,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Inn manager",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Sociable and business-minded, she appreciates tourism but worries about seasonal pressure on local infrastructure.",
+       "values": [
+        "hospitality",
+        "stability",
+        "independence",
+        "community"
+       ],
+       "interests": [
+        "cooking",
+        "local events",
+        "gardening",
+        "antiquing"
+       ],
+       "media_habits": "Uses Facebook for local business news, watches regional television, and listens to radio while working.",
+       "shopping_behavior": "Buys supplies locally when possible, compares commercial prices, and prioritizes dependable service.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: several times weekly, restaurants: weekly, business supplies: weekly, electronics: every 4 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about tourism balance, taxes, roads, and local business viability"
+        }
+       ]
+      },
+      {
+       "age": 83,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired homemaker and former daycare worker",
+       "household_size": 2,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Patient and neighborly, she prefers familiar arrangements and is wary of rapid social or technological change.",
+       "values": [
+        "family",
+        "faith",
+        "tradition",
+        "helpfulness"
+       ],
+       "interests": [
+        "church groups",
+        "knitting",
+        "gardening",
+        "soap operas"
+       ],
+       "media_habits": "Watches local television and religious programming, reads mailed community notices, and has limited internet use.",
+       "shopping_behavior": "Shops in person, uses coupons, and relies on familiar products and recommendations from friends.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: annually, electronics: rarely",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about healthcare access, roads, and support for older residents"
+        }
+       ]
+      },
+      {
+       "age": 57,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "PhD",
+       "income_bracket": "100-150k",
+       "occupation": "University environmental researcher",
+       "household_size": 3,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Asian American",
+       "personality": "Analytical and reserved, she is strongly evidence-oriented and challenges claims that are not supported by local data.",
+       "values": [
+        "evidence",
+        "conservation",
+        "education",
+        "integrity"
+       ],
+       "interests": [
+        "scientific reading",
+        "hiking",
+        "photography",
+        "gardening"
+       ],
+       "media_habits": "Reads academic and regional publications, listens to public radio, and participates in online professional forums.",
+       "shopping_behavior": "Researches extensively, buys sustainable products, and prefers specialized online retailers for technical goods.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, outdoor gear: annually, electronics: every 2 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about watershed protection, climate adaptation, and evidence-based planning"
+        }
+       ]
+      },
+      {
+       "age": 36,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Freelance graphic designer",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Creative and independent, she is politically engaged but distrustful of oversimplified promises from either party.",
+       "values": [
+        "creative freedom",
+        "fairness",
+        "privacy",
+        "community"
+       ],
+       "interests": [
+        "illustration",
+        "music",
+        "hiking",
+        "craft markets"
+       ],
+       "media_habits": "Uses Instagram, YouTube, newsletters, and podcasts daily, and checks local social-media groups for town updates.",
+       "shopping_behavior": "Buys mostly online, supports makers and secondhand sellers, and is highly sensitive to design and sustainability.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, art supplies: monthly, electronics: every 2 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about housing costs, transparency, and preserving local autonomy"
+        }
+       ]
+      },
+      {
+       "age": 68,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Retired physician",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Calm and informed, he generally trusts professional expertise but remains concerned about rural healthcare limitations.",
+       "values": [
+        "health",
+        "competence",
+        "service",
+        "conservation"
+       ],
+       "interests": [
+        "cycling",
+        "classical music",
+        "reading",
+        "volunteering"
+       ],
+       "media_habits": "Reads national and regional newspapers, listens to medical and public-policy podcasts, and watches PBS.",
+       "shopping_behavior": "Pays for quality and convenience, uses online comparison tools, and supports local service providers.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, healthcare: quarterly, electronics: every 3 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Seasonal resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about emergency medical access, aging services, and conservation"
+        }
+       ]
+      },
+      {
+       "age": 49,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Self-employed carpenter",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent and hardworking, he is skeptical of outside advice and strongly favors local control.",
+       "values": [
+        "self-reliance",
+        "family",
+        "property rights",
+        "craftsmanship"
+       ],
+       "interests": [
+        "hunting",
+        "carpentry",
+        "fishing",
+        "youth sports"
+       ],
+       "media_habits": "Listens to conservative radio and podcasts, watches sports, and uses Facebook for local contacts.",
+       "shopping_behavior": "Prefers local suppliers, buys tools based on durability, and compares prices for major purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, tools: monthly, electronics: every 4 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about property rights, taxes, roads, and local decision-making"
+        }
+       ]
+      },
+      {
+       "age": 22,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "Some College",
+       "income_bracket": "<25k",
+       "occupation": "Part-time ski-area lift operator",
+       "household_size": 3,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Hispanic",
+       "personality": "Open-minded and energetic, he is interested in local issues but has limited experience with municipal government.",
+       "values": [
+        "affordability",
+        "adventure",
+        "opportunity",
+        "friendship"
+       ],
+       "interests": [
+        "snowboarding",
+        "music",
+        "gaming",
+        "camping"
+       ],
+       "media_habits": "Uses TikTok, Instagram, YouTube, and podcasts daily, with occasional visits to local news websites.",
+       "shopping_behavior": "Mostly shops online, seeks discounts, and spends disproportionately on recreation and used electronics.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, recreation equipment: seasonally, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about affordable housing, transportation, jobs, and broadband"
+        }
+       ]
+      },
+      {
+       "age": 74,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired truck driver",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Plainspoken and skeptical, he values continuity and believes residents should solve problems without excessive outside intervention.",
+       "values": [
+        "tradition",
+        "family",
+        "self-reliance",
+        "security"
+       ],
+       "interests": [
+        "fishing",
+        "classic cars",
+        "gardening",
+        "local sports"
+       ],
+       "media_habits": "Watches cable news and sports, listens to radio, and uses Facebook occasionally to follow family and town discussions.",
+       "shopping_behavior": "Shops locally and at discount stores, repairs equipment, and remains loyal to familiar brands.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, auto supplies: quarterly, electronics: every 5 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "High concern about taxes, road upkeep, property rights, and local control"
+        }
+       ]
+      },
+      {
+       "age": 72,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired Environmental Consultant",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Thoughtful and community-minded, with a practical outlook shaped by decades of working on land and conservation issues. He is calm in discussion but firmly attached to local independence.",
+       "values": [
+        "conservation",
+        "self-reliance",
+        "community",
+        "fiscal responsibility"
+       ],
+       "interests": [
+        "hiking",
+        "birdwatching",
+        "woodworking",
+        "local history"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and national newspapers online, listens to public radio, and occasionally watches cable news.",
+       "shopping_behavior": "Primarily shops in nearby towns and online, prioritizing durability and local businesses over the lowest price.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, outdoor equipment: twice yearly, electronics: every 3-4 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "Very concerned about road maintenance, emergency services, and protecting the rural character of town"
+        }
+       ]
+      },
+      {
+       "age": 39,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "Master's",
+       "income_bracket": "100-150k",
+       "occupation": "Public Health Program Manager",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Organized, empathetic, and evidence-oriented, she tends to look for practical solutions rather than ideological arguments. She is active in school and community conversations.",
+       "values": [
+        "family",
+        "public health",
+        "education",
+        "environmental stewardship"
+       ],
+       "interests": [
+        "trail running",
+        "gardening",
+        "cooking",
+        "children's activities"
+       ],
+       "media_habits": "Uses Instagram and local Facebook groups, reads digital newspapers, and listens to podcasts about public policy and science.",
+       "shopping_behavior": "Combines online ordering with planned trips to Pittsfield and Great Barrington, comparing reviews and favoring ethical or locally made products.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, household goods: monthly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "Very concerned about school access, reliable internet, healthcare access, and climate resilience"
+        }
+       ]
+      },
+      {
+       "age": 67,
+       "gender": "Male",
+       "location": "Mount Washington, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Retired Highway Department Supervisor",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Direct, neighborly, and skeptical of abstract promises, he prefers visible results and competent administration. He is proud of having worked locally and values people who understand rural constraints.",
+       "values": [
+        "responsibility",
+        "public safety",
+        "fairness",
+        "tradition"
+       ],
+       "interests": [
+        "hunting",
+        "fishing",
+        "snowmobiling",
+        "home repair"
+       ],
+       "media_habits": "Watches local television news and conservative cable commentary, reads print mailers, and follows town discussions on Facebook.",
+       "shopping_behavior": "Mostly shops in person, buys replacement items only when needed, and is willing to pay more for tools and equipment that last.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, fuel: weekly, restaurants: monthly, tools and equipment: quarterly",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "Very concerned about road plowing, taxes, emergency response times, and maintaining local control"
+        }
+       ]
+      },
+      {
+       "age": 31,
+       "gender": "Female",
+       "location": "Mount Washington, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Remote UX Designer",
+       "household_size": 1,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Asian",
+       "personality": "Independent and analytical, she enjoys the quiet of Mount Washington but remains connected to professional and cultural networks elsewhere. She is open-minded but dislikes political grandstanding.",
+       "values": [
+        "independence",
+        "innovation",
+        "sustainability",
+        "work-life balance"
+       ],
+       "interests": [
+        "digital design",
+        "cycling",
+        "photography",
+        "yoga"
+       ],
+       "media_habits": "Uses Reddit, Instagram, podcasts, and online news throughout the day, while participating in local email lists for town information.",
+       "shopping_behavior": "Does most shopping online, researches products carefully, and pays for convenience when delivery to the mountain is reliable.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: quarterly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "residency_status",
+         "value": "Year-round resident"
+        },
+        {
+         "name": "local_issue_salience",
+         "value": "Very concerned about broadband reliability, housing affordability, emergency access, and environmental protection"
+        }
+       ]
+      }
+     ],
+     "composition": {
+      "sampled": true,
+      "dimensions": [
+       "gender"
+      ],
+      "invented": [
+       "age",
+       "race",
+       "education",
+       "income"
+      ],
+      "notes": [
+       "gender: no Census counts for this panel; used the US adult split"
+      ],
+      "joint": "independence \u2014 marginals matched, correlation not modelled"
+     }
+    },
+    "storage_kind": "inline"
+   },
+   "artifact_id": "01a23d73-637c-7974-bfb9-41d8b2a279dd",
+   "persisted": true
+  },
+  "error": null,
+  "conversation_id": "01a23d72-439a-7590-9576-1c5b19d57f88",
+  "message_id": null,
+  "trace_id": null,
+  "traceparent": null,
+  "completed_at": "2026-12-03T19:48:22.003429",
+  "duration_ms": 59410
+ },
+ "run_result": {
+  "task_id": "01a23d73-6385-7480-9ba9-c949a504dccb",
+  "task_name": "synthetic_panel_take_survey",
+  "status": "completed",
+  "result": {
+   "panel_id": "01a23d73-637c-7974-bfb9-41d8b2a279dd",
+   "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+   "total_personas": 50,
+   "responses_submitted": 50,
+   "status_breakdown": {
+    "COMPLETE": 50
+   },
+   "analytics_scope": {
+    "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+    "panel_id": "01a23d73-637c-7974-bfb9-41d8b2a279dd",
+    "calibration_version": "uncalibrated",
+    "run_id": "01a23d73-6385-7480-9ba9-c949a504dccb"
+   },
+   "analytics_note": "To analyse this run, scope every analytics call to panel_id=01a23d73-637c-7974-bfb9-41d8b2a279dd, run_id=01a23d73-6385-7480-9ba9-c949a504dccb (calibration_version=uncalibrated). Omitting panel_id combines every panel that ran this survey; omitting run_id combines every run of this panel. If a result carries scope_warning, the numbers combine runs: say so.",
+   "sampled_answers": {
+    "sampled": 900,
+    "changed_from_top": 428
+   },
+   "artifact": {
+    "type": "survey_results",
+    "title": "Results \u2014 Survey \u00b7 AI Mount Washington",
+    "summary": "Target: 50 \u00b7 50 responses (50 complete) \u00b7 model: gpt-5.4-mini \u00b7 live analytics, crosstabs, responses",
+    "storage_kind": "reference",
+    "storage": {
+     "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+     "survey_name": "Survey",
+     "panel_id": "01a23d73-637c-7974-bfb9-41d8b2a279dd",
+     "panel_name": "AI Mount Washington",
+     "panel_kind": "synthetic",
+     "calibration_version": "uncalibrated",
+     "panel_size": 50,
+     "responses_submitted": 50,
+     "service": "flashpoint-surveys",
+     "inference_backend": "openai",
+     "inference_model": "gpt-5.4-mini",
+     "inference_models": [
+      "gpt-5.4-mini"
+     ],
+     "last_run_id": "01a23d73-6385-7480-9ba9-c949a504dccb",
+     "fit_run_id": null
+    }
+   }
+  },
+  "error": null,
+  "conversation_id": "01a23d72-439a-7590-9576-1c5b19d57f88",
+  "message_id": null,
+  "trace_id": null,
+  "traceparent": null,
+  "completed_at": "2026-12-03T19:49:04.140962",
+  "duration_ms": 42111
+ }
+}

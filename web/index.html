@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Town Twins: AI stand-ins for every Berkshire town, scored against real residents</title>
+<style>
+:root{
+  color-scheme:light;
+  --surface:#ffffff; --paper:#f5f6fb; --ink:#1b1d2a; --ink2:#5d6275; --rule:#e7e9f2; --grid:#eceef5;
+  --s1:#257de0; --s2:#f47230; --s3:#00b894; --s4:#6a4ce2;
+  --good:#0aac23; --warn:#fbb315; --crit:#dc3c3d;
+  --accent:#5b5bd6; --accent2:#f47230;
+  --shadow:0 1px 2px rgba(20,24,60,.05),0 8px 24px rgba(20,24,60,.06);
+  --radius:18px;
+  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header.mast{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.78);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid var(--rule)}
+.mast .wrap{display:flex;justify-content:space-between;align-items:center;padding:12px 22px;gap:12px;flex-wrap:wrap}
+.brand{font:800 20px var(--sans);letter-spacing:-.4px;display:flex;align-items:center;gap:10px}
+.brand::before{content:"";width:30px;height:30px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 4px 12px rgba(91,91,214,.35)}
+.brand small{font:500 13px var(--sans);color:var(--ink2);letter-spacing:0}
+nav{display:flex;gap:4px}
+nav a{color:var(--ink2);text-decoration:none;font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;transition:.15s}
+nav a:hover{background:#eef0fb;color:var(--ink)}
+h1,h2,h3{font-family:var(--sans);line-height:1.2;letter-spacing:-.02em}
+.intro{margin:28px 0 8px;padding:44px 40px 36px;border-radius:28px;color:#fff;
+  background:radial-gradient(1200px 400px at 100% 0%,rgba(244,114,48,.55),transparent 60%),linear-gradient(135deg,#3b3bb3 0%,#5b5bd6 45%,#7c5ce0 100%);
+  box-shadow:0 20px 50px rgba(59,59,179,.25)}
+.intro .pill{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);padding:5px 12px;border-radius:999px;font-size:13px;font-weight:600}
+h1{font-size:44px;font-weight:800;margin:16px 0 12px;max-width:860px}
+.dek{font-size:18px;opacity:.92;max-width:760px;margin:0 0 28px}
+h2{font-size:26px;font-weight:800;margin:0 0 6px}
+section{background:var(--surface);border:1px solid var(--rule);border-radius:var(--radius);padding:30px;margin:24px 0;box-shadow:var(--shadow)}
+.sub{color:var(--ink2);margin:0 0 20px;max-width:780px}
+.heroes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.hero{background:rgba(255,255,255,.96);color:var(--ink);border-radius:16px;padding:20px;box-shadow:0 6px 18px rgba(20,24,60,.12)}
+.hero .num{font:800 42px var(--sans);line-height:1;letter-spacing:-.03em}
+.hero .lbl{color:var(--ink2);font-size:14px;margin-top:8px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+label.f{display:block;font-size:13px;font-weight:700;margin:0 0 7px;color:var(--ink)}
+select,textarea,input[type=number]{width:100%;font:inherit;padding:11px 13px;border:1.5px solid var(--rule);border-radius:12px;background:#fbfbfe;transition:.15s;outline:none}
+select:focus,textarea:focus,input:focus{border-color:var(--accent);background:#fff;box-shadow:0 0 0 4px rgba(91,91,214,.12)}
+textarea{min-height:96px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px}
+.chip{border:0;background:#eef0fb;color:#3b3bb3;border-radius:999px;padding:7px 13px;font:600 13px var(--sans);cursor:pointer;transition:.15s;text-align:left}
+.chip:hover{background:#e0e3fa;transform:translateY(-1px)}
+.seg{display:flex;background:#eef0f6;border-radius:12px;padding:4px;gap:4px;margin-bottom:12px}
+.seg button{flex:1;border:0;background:transparent;padding:9px;font:600 14px var(--sans);color:var(--ink2);cursor:pointer;border-radius:9px;transition:.15s}
+.seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(20,24,60,.12)}
+.btn{background:linear-gradient(135deg,var(--accent),#7c5ce0);color:#fff;border:0;border-radius:12px;padding:13px 18px;font:700 15px var(--sans);cursor:pointer;width:100%;margin-top:14px;box-shadow:0 8px 20px rgba(91,91,214,.3);transition:.15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(91,91,214,.38)}
+.btn:disabled{opacity:.55;cursor:wait;transform:none}
+.hint{font-size:13px;color:var(--ink2);margin-top:6px}
+.result{border:1.5px dashed #d9dcec;border-radius:16px;padding:22px;min-height:320px;background:#fafbff}
+.result:has(.big){border-style:solid;border-color:var(--rule);background:#fff;box-shadow:var(--shadow)}
+.result .big{font:800 60px var(--sans);line-height:1;letter-spacing:-.03em}
+.result .range{color:var(--ink2);font-size:14px;margin-top:4px}
+.badge{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:13px;padding:5px 12px;border-radius:999px;border:0}
+.badge.reliable{color:#06701a;background:#dcf5e1}
+.badge.caution{color:#7a5600;background:#fff0c7}
+.badge.rough{color:#a52627;background:#fde2e1}
+.warnline{font-size:13px;border-radius:10px;padding:9px 12px;margin:14px 0;background:#f3f4fa;color:var(--ink)}
+.quotes{max-height:300px;overflow:auto;margin-top:14px;display:flex;flex-direction:column;gap:8px;padding-right:4px}
+.q{padding:11px 13px;border-radius:12px;background:#f6f7fc;font-size:14px}
+.q .who{color:var(--ink2);font-size:12.5px;margin-top:4px}
+.q .ans{font-weight:800;font-size:11px;text-transform:uppercase;letter-spacing:.4px;color:var(--accent)}
+.spinner{width:34px;height:34px;border:4px solid #e4e6f5;border-top-color:var(--accent);border-radius:50%;animation:sp .9s linear infinite;margin:60px auto 14px}
+@keyframes sp{to{transform:rotate(360deg)}}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:14px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+td:first-child{font-weight:600}
+th{font-size:11.5px;text-transform:uppercase;letter-spacing:.5px;color:var(--ink2);cursor:pointer;user-select:none;position:sticky;top:0;background:#f8f9fd;z-index:1}
+th:hover{color:var(--ink)}
+tbody tr{cursor:pointer;transition:background .1s}
+tbody tr:hover{background:#f6f7fd}
+tr.sel{background:#eceefd !important}
+.tablebox{max-height:540px;overflow:auto;border:1px solid var(--rule);border-radius:14px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--ink);margin:6px 0}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.legend i.dia{border-radius:1px;transform:rotate(45deg);width:9px;height:9px;background:var(--ink)}
+svg text{font-family:var(--sans);fill:var(--ink2);font-size:11px}
+#tip{position:fixed;pointer-events:none;background:#1b1d2a;color:#fff;font-size:12.5px;padding:9px 11px;border-radius:10px;display:none;z-index:9;max-width:260px;line-height:1.45;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.method dt{font-weight:700;margin-top:12px}
+.method dd{margin:3px 0 0;color:var(--ink2)}
+ul.cav{padding-left:18px}
+ul.cav li{margin:8px 0;color:var(--ink2)}
+footer{color:var(--ink2);font-size:13px;text-align:center;padding:26px 0 44px}
+.fptiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:4px 0 22px}
+.fptile{border:1px solid var(--rule);border-radius:16px;padding:18px;background:#fbfbfe}
+.fptile .num{font:800 34px var(--sans);line-height:1;letter-spacing:-.03em}
+.fptile .num small{font-size:16px}
+.fptile .lbl{color:var(--ink2);font-size:13.5px;margin-top:8px}
+#fptbl tbody tr{cursor:default}
+.takeaway{margin:20px 0 0;padding:14px 16px;border-radius:12px;background:#f1eefd;border-left:4px solid var(--s4);font-size:15px}
+.err{color:#a52627;font-weight:600;background:#fde2e1;padding:10px 12px;border-radius:10px}
+@media (max-width:820px){.fptiles{grid-template-columns:1fr 1fr} .heroes,.grid2{grid-template-columns:1fr} h1{font-size:32px} .intro{padding:30px 22px}}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <div class="brand">Town Twins <small>Flashpoint AI × The Berkshire Eagle</small></div>
+  <nav><a href="#ask">Ask a town</a><a href="#scorecard">Scorecard</a><a href="#flashpoint" id="navfp">On Flashpoint</a><a href="#method">Method</a></nav>
+</div></header>
+
+<main class="wrap">
+  <div class="intro">
+  <span class="pill">Hackathon prototype · 32 towns · real data</span>
+  <h1>An AI stand-in for every Berkshire town, with its track record on display.</h1>
+  <p class="dek">Synthetic respondents are cheap and fast, but they miss badly on small places. We built an AI version of each of the county's 32 towns, scored every one against what real residents actually said, and attached an honest warning label to every answer.</p>
+  <div class="heroes" id="heroes"></div>
+  </div>
+
+  <section id="ask">
+    <h2>💬 Ask a town</h2>
+    <p class="sub">For a reporter on deadline: ask how residents of a town would feel about something. You get an estimate in under a minute, labeled with that town's real track record.</p>
+    <div class="grid2">
+      <div>
+        <label class="f" for="town">Town</label>
+        <select id="town"></select>
+        <label class="f" for="question" style="margin-top:14px">Question for residents</label>
+        <textarea id="question" placeholder="Should the town ..."></textarea>
+        <div class="chips" id="chips"></div>
+        <label class="f">Do you have a Berkshire Pulse poll on this question?</label>
+        <div class="seg" role="group">
+          <button id="m-cold" class="on" type="button">No, AI only (cold)</button>
+          <button id="m-pulse" type="button">Yes, county-wide poll</button>
+        </div>
+        <div id="pollbox" style="display:none">
+          <label class="f" for="poll">County-wide Pulse result (% yes)</label>
+          <input id="poll" type="number" min="0" max="100" step="1" placeholder="e.g. 42">
+          <div class="hint">The poll sets the county-wide level and the AI splits it across towns. This roughly halves the error in our backtest.</div>
+        </div>
+        <button class="btn" id="go">Ask the town</button>
+      </div>
+      <div class="result" id="result">
+        <p class="sub" style="margin:0">Results appear here. AI estimates come with the town's error record and quotes from simulated residents.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="scorecard">
+    <h2>📊 Public scorecard</h2>
+    <p class="sub" id="scsub"></p>
+    <div class="grid2">
+      <div>
+        <h3 style="margin:0 0 4px;font-size:18px">Average miss by method</h3>
+        <div class="hint" style="margin:0 0 6px">Percentage points, all 576 town-question pairs, scored on questions the method had not seen</div>
+        <svg id="bars" viewBox="0 0 480 200" width="100%" role="img" aria-label="Average error by method"></svg>
+      </div>
+      <div>
+        <h3 style="margin:0 0 4px;font-size:18px">Smaller towns are harder</h3>
+        <div class="legend"><span><i style="background:var(--s1)"></i>Raw AI</span><span><i style="background:var(--s2)"></i>Pulse-boosted</span></div>
+        <svg id="scatter" viewBox="0 0 480 230" width="100%" role="img" aria-label="Average error versus ballots cast, per town"></svg>
+      </div>
+    </div>
+    <h3 style="margin:22px 0 8px;font-size:18px">Town by town <span class="hint">(click a row to see its questions)</span></h3>
+    <div class="tablebox"><table id="tbl"><thead><tr>
+      <th data-k="name">Town</th><th data-k="votes_cast_2024">Ballots 2024</th><th data-k="mae_raw">Raw AI miss</th>
+      <th data-k="mae_anchored">Anchored miss</th><th data-k="mae_pulse_boost">Pulse-boosted miss</th>
+      <th data-k="trust_rank">Label, cold</th><th data-k="trust_pulse_rank">Label, with poll</th>
+    </tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section id="flashpoint">
+    <h2>⚡ Running on Flashpoint's MCP</h2>
+    <p class="sub" id="fpsub"></p>
+    <div class="fptiles" id="fptiles"></div>
+    <h3 style="margin:0 0 4px;font-size:18px">Town by town <span class="hint">(average miss in points, lower is better; the better of each pair is bold)</span></h3>
+    <div class="tablebox"><table id="fptbl"><thead><tr>
+      <th>Town</th><th>Ballots 2024</th><th>Flashpoint raw</th><th>Claude raw</th><th>Flashpoint + poll</th><th>Claude + poll</th>
+    </tr></thead><tbody></tbody></table></div>
+    <h3 style="margin:22px 0 4px;font-size:18px">County-level questions: real vs. raw panels</h3>
+    <div class="hint" style="margin:0 0 6px">Sorted by Flashpoint's miss, biggest first. Hover a row for the numbers.</div>
+    <div class="legend"><span><i class="dia"></i>Real residents</span><span><i style="background:var(--s4)"></i>Flashpoint raw</span><span><i style="background:var(--s1)"></i>Claude raw</span></div>
+    <svg id="fpdots" width="100%" role="img" aria-label="Real versus Flashpoint and Claude percent yes per county question"></svg>
+    <p class="takeaway" id="fptake"></p>
+  </section>
+
+  <section id="drill">
+    <h2 id="drillTitle">Town drill-down</h2>
+    <p class="sub">Each row is a real question. The black diamond is what residents actually voted; the dots are the AI's out-of-sample guesses.</p>
+    <div class="legend"><span><i class="dia"></i>Real residents</span><span><i style="background:var(--s1)"></i>Raw AI</span><span><i style="background:var(--s3)"></i>Anchored</span><span><i style="background:var(--s2)"></i>Pulse-boosted</span></div>
+    <svg id="dots" width="100%" role="img" aria-label="Real versus AI percent yes per question"></svg>
+  </section>
+
+  <section id="method">
+    <h2>🔍 How it's scored</h2>
+    <div class="grid2">
+      <dl class="method">
+        <dt>Ground truth (for now)</dt><dd>Real town-level results of 18 Massachusetts statewide ballot questions, 2016–2024, for all 32 Berkshire towns (electionstats.state.ma.us), reworded as survey questions. When the Berkshire Pulse reader panel launches, its answers drop into the same table.</dd>
+        <dt>Raw AI</dt><dd>Claude builds a 50-resident panel from the town's public facts. This is what synthetic-respondent vendors sell today.</dd>
+        <dt>Track-record fix</dt><dd>Raw answer shifted by the town's average past miss.</dd>
+        <dt>Anchored</dt><dd>The AI is shown the town's real answers to past questions and must stay consistent with them.</dd>
+        <dt>Pulse-boosted</dt><dd>A quick county-wide poll of about 300 readers on the <em>same</em> question sets the overall level, and the AI splits it across towns. In the backtest we simulate the poll by drawing 300 voters from the other 31 towns' real results, so the target town's answer is never used.</dd>
+        <dt>Honest scoring</dt><dd>Every method is scored only on questions it hadn't seen (3-fold cross-validation by question). Labels: up to 5 pts is <b>reliable</b>, up to 8 pts is <b>use with caution</b>, and above 8 pts is a <b>rough guess</b>.</dd>
+      </dl>
+      <div>
+        <h3 style="margin-top:10px;font-size:18px">Caveats we publish</h3>
+        <ul class="cav">
+          <li>Ballot voters aren't all residents, and campaigns move votes in ways surveys don't. That explains part of the AI's miss on questions like nurse staffing.</li>
+          <li>The model may partly remember historical results. New Pulse questions remove that advantage, so real-world error could be higher.</li>
+          <li>50-person synthetic panels add roughly ±7 points of sampling noise.</li>
+          <li>The simulated poll assumes random sampling. A real reader panel needs weighting.</li>
+          <li>In the live tool, pulse mode estimates the AI's county-wide baseline with one county-wide panel. The backtest used vote-weighted town panels.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+<footer id="foot">Prototype · Flashpoint AI × The Berkshire Eagle</footer>
+<div id="tip"></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const NS = "http://www.w3.org/2000/svg";
+const TRUST = {"reliable":["reliable","✓","Reliable",0],"use with caution":["caution","!","Use with caution",1],"rough guess":["rough","✕","Rough guess",2]};
+const badge = t => { const [c,i,l] = TRUST[t]; return `<span class="badge ${c}"><span aria-hidden="true">${i}</span>${l}</span>`; };
+const ANS = ["","Definitely no","Probably no","Torn","Probably yes","Definitely yes"];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const tip = $("#tip");
+function showTip(e, html){ tip.innerHTML = html; tip.style.display = "block";
+  const x = Math.min(e.clientX + 14, innerWidth - 270); tip.style.left = x + "px"; tip.style.top = (e.clientY + 14) + "px"; }
+function hideTip(){ tip.style.display = "none"; }
+function el(tag, attrs, parent){ const n = document.createElementNS(NS, tag); for (const k in attrs) n.setAttribute(k, attrs[k]); if (parent) parent.appendChild(n); return n; }
+function hoverable(n, html){ n.addEventListener("mousemove", e => showTip(e, html)); n.addEventListener("mouseleave", hideTip); }
+
+let SC, sortKey = "mae_pulse_boost", sortAsc = true, mode = "cold";
+
+fetch("/api/scorecard").then(r => r.json()).then(d => { SC = d; init(); })
+  .catch(e => { $("#heroes").innerHTML = `<p class="err">Could not load scorecard: ${esc(e)}</p>`; });
+
+fetch("/api/flashpoint").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(renderFlashpoint)
+  .catch(() => { $("#flashpoint").style.display = "none"; const n = $("#navfp"); if (n) n.style.display = "none"; });
+
+function renderFlashpoint(F){
+  const o = F.overall, n = F.towns.length, P = F.panel_size || 50;
+  $("#fpsub").innerHTML = `Here each town's AI is a <b>Flashpoint synthetic panel</b> of ${P} personas. Our agent created and ran every panel through Flashpoint's MCP server: it signs in with a crypto wallet and pays per call in USDC over x402. Total charged for this run: <b>$${Number(F.spent_usd).toFixed(2)}</b>. The panels were used out of the box, with no calibration. Model: ${esc(F.flashpoint_model)}. The Claude baseline uses the same ${n} towns and questions.`;
+  const tile = (v, color, lbl) => `<div class="fptile"><div class="num" style="color:${color}">${v}<small> pts</small></div><div class="lbl">${lbl}</div></div>`;
+  $("#fptiles").innerHTML =
+    tile(o.flashpoint_raw, "var(--s4)", "Flashpoint raw miss: the panel's answer as-is") +
+    tile(o.flashpoint_pulse, "#d35a1c", "Flashpoint + Pulse poll: a county poll sets the level") +
+    tile(o.claude_raw, "#1f6ac4", `Claude baseline raw, same ${n} towns`) +
+    tile(o.claude_pulse, "#d35a1c", `Claude + poll, same ${n} towns`);
+  const pair = (a, b) => a < b ? [`<b>${a}</b>`, b] : b < a ? [a, `<b>${b}</b>`] : [a, b];
+  $("#fptbl tbody").innerHTML = [...F.towns].sort((a, b) => b.votes_cast_2024 - a.votes_cast_2024).map(t => {
+    const [fr, cr] = pair(t.mae_flashpoint_raw, t.mae_claude_raw), [fp, cp] = pair(t.mae_flashpoint_pulse, t.mae_claude_pulse);
+    return `<tr><td>${esc(t.name)}</td><td>${t.votes_cast_2024.toLocaleString()}</td><td>${fr}</td><td>${cr}</td><td>${fp}</td><td>${cp}</td></tr>`; }).join("");
+  const rows = F.questions.filter(q => q.real != null && q.flashpoint_raw != null)
+    .sort((a, b) => Math.abs(b.flashpoint_raw - b.real) - Math.abs(a.flashpoint_raw - a.real));
+  const svg = $("#fpdots"); svg.innerHTML = "";
+  const L = 250, R = 960, rh = 24, T = 10, H = T + rows.length * rh + 30;
+  svg.setAttribute("viewBox", `0 0 1000 ${H}`);
+  const X = v => L + (R - L) * v / 100, sgn = v => (v >= 0 ? "+" : "") + v.toFixed(0);
+  for (let v = 0; v <= 100; v += 25) { el("line", {x1:X(v), x2:X(v), y1:T, y2:H-26, stroke:"var(--grid)"}, svg);
+    el("text", {x:X(v), y:H-10, "text-anchor":"middle"}, svg).textContent = v + "% yes"; }
+  rows.forEach((q, i) => {
+    const y = T + i * rh + rh/2;
+    el("text", {x:L-12, y:y+4, "text-anchor":"end", style:"fill:var(--ink);font-size:12.5px"}, svg).textContent = q.label;
+    const vals = [q.real, q.flashpoint_raw, q.claude_raw].filter(v => v != null);
+    el("line", {x1:X(Math.min(...vals)), x2:X(Math.max(...vals)), y1:y, y2:y, stroke:"#d8d3c9", "stroke-width":2}, svg);
+    if (q.claude_raw != null) el("circle", {cx:X(q.claude_raw), cy:y, r:5, fill:"var(--s1)", stroke:"#fff", "stroke-width":2}, svg);
+    el("circle", {cx:X(q.flashpoint_raw), cy:y, r:5, fill:"var(--s4)", stroke:"#fff", "stroke-width":2}, svg);
+    const s = 6; el("rect", {x:X(q.real)-s, y:y-s, width:2*s, height:2*s, fill:"var(--ink)", stroke:"#fff", "stroke-width":2, transform:`rotate(45 ${X(q.real)} ${y})`}, svg);
+    const hit = el("rect", {x:0, y:y-rh/2, width:1000, height:rh, fill:"transparent"}, svg);
+    hoverable(hit, `<b>${esc(q.label)}</b><br>Real (county): ${q.real.toFixed(0)}%<br>Flashpoint raw: ${q.flashpoint_raw.toFixed(0)}% (${sgn(q.flashpoint_raw-q.real)})` +
+      (q.claude_raw != null ? `<br>Claude raw: ${q.claude_raw.toFixed(0)}% (${sgn(q.claude_raw-q.real)})` : ""));
+  });
+  const qMiss = rows.reduce((a, q) => a + Math.abs(q.flashpoint_raw - q.real), 0) / rows.length;
+  $("#fptake").innerHTML = `<b>Takeaway:</b> out of the box, Flashpoint's panels miss by about <b>${Math.round(o.flashpoint_raw)} pts</b> per town (${qMiss.toFixed(0)} pts on county-level questions). Our calibration loop, one quick county poll, cuts that to <b>${o.flashpoint_pulse} pts</b>. That loop is the product.`;
+}
+
+function init(){
+  const o = SC.overall;
+  const nRel = SC.towns.filter(t => t.trust_pulse === "reliable").length;
+  $("#heroes").innerHTML = `
+    <div class="hero"><div class="num" style="color:#1f6ac4">${o.raw}<small style="font-size:20px"> pts</small></div><div class="lbl">Average miss of the raw AI town on questions it hadn't seen. A Pew study this fall found about 11.</div></div>
+    <div class="hero"><div class="num" style="color:#d35a1c">${o.pulse_boost}<small style="font-size:20px"> pts</small></div><div class="lbl">Average miss once a quick 300-reader county poll sets the overall level and the AI splits it by town.</div></div>
+    <div class="hero"><div class="num">${nRel}<small style="font-size:20px"> of ${SC.towns.length}</small></div><div class="lbl">Towns whose AI earns a "reliable" label (5 pts or less) with a poll. Without one, none do.</div></div>`;
+  $("#scsub").textContent = `${SC.towns.length} towns × ${SC.questions.length} real questions. Model ${SC.model}, ${SC.panel_size}-resident panels, ${SC.k_folds}-fold out-of-sample scoring. Updated ${SC.generated}.`;
+  $("#foot").textContent = `Prototype · Flashpoint AI × The Berkshire Eagle · model ${SC.model}`;
+  SC.towns.forEach(t => { t.trust_rank = TRUST[t.trust][3] + t.mae_anchored/100; t.trust_pulse_rank = TRUST[t.trust_pulse][3] + t.mae_pulse_boost/100; });
+  const names = SC.towns.map(t => t.name).sort();
+  $("#town").innerHTML = names.map(n => `<option ${n==="North Adams"?"selected":""}>${esc(n)}</option>`).join("");
+  const ex = ["Should North Adams add paid parking downtown on weekends?",
+              "Should the town allow short-term rentals like Airbnb in residential neighborhoods?",
+              "Should the regional school district consolidate its two high schools?"];
+  $("#chips").innerHTML = ex.map(q => `<button class="chip" type="button">${esc(q)}</button>`).join("");
+  document.querySelectorAll(".chip").forEach(c => c.onclick = () => $("#question").value = c.textContent);
+  $("#m-cold").onclick = () => setMode("cold"); $("#m-pulse").onclick = () => setMode("pulse");
+  $("#go").onclick = ask;
+  document.querySelectorAll("#tbl th").forEach(th => th.onclick = () => {
+    const k = th.dataset.k; sortAsc = sortKey === k ? !sortAsc : (k === "name"); sortKey = k; renderTable(); });
+  renderBars(); renderScatter(); renderTable(); drill("North Adams");
+}
+
+function setMode(m){ mode = m; $("#m-cold").classList.toggle("on", m==="cold"); $("#m-pulse").classList.toggle("on", m==="pulse");
+  $("#pollbox").style.display = m === "pulse" ? "block" : "none"; }
+
+async function ask(){
+  const body = {town: $("#town").value, question: $("#question").value.trim(), mode};
+  if (!body.question) { $("#result").innerHTML = `<p class="err">Type a question first.</p>`; return; }
+  if (mode === "pulse") body.poll_yes_pct = parseFloat($("#poll").value);
+  $("#go").disabled = true;
+  const t0 = Date.now();
+  $("#result").innerHTML = `<div class="spinner"></div><p class="sub" style="text-align:center">Convening 50 simulated residents of ${esc(body.town)}${mode==="pulse"?" and a county-wide panel":""}… <span id="secs">0</span>s<br><small>Usually 20–40 seconds.</small></p>`;
+  const timer = setInterval(() => { const s = $("#secs"); if (s) s.textContent = Math.round((Date.now()-t0)/1000); }, 500);
+  try {
+    const r = await fetch("/api/ask", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify(body)});
+    const d = await r.json();
+    if (d.error) throw new Error(d.error);
+    renderAnswer(d);
+  } catch (e) { $("#result").innerHTML = `<p class="err">${esc(e.message)}</p>`; }
+  finally { clearInterval(timer); $("#go").disabled = false; }
+}
+
+function renderAnswer(d){
+  const counts = [0,0,0,0,0,0]; d.residents.forEach(r => counts[r.answer]++);
+  const n = d.residents.length;
+  const dist = [5,4,3,2,1].map(a => `${ANS[a]} ${Math.round(100*counts[a]/n)}%`).join(" · ");
+  const pulseLine = d.mode === "pulse" ? `<div class="hint">How we got there: AI ${esc(d.town)} said ${d.raw_town_ai.toFixed(0)}% and AI county said ${d.county_ai.toFixed(0)}%. Your Pulse poll says ${d.poll_yes_pct}% county-wide, so ${esc(d.town)} is shifted by ${(d.poll_yes_pct-d.county_ai>=0?"+":"")}${(d.poll_yes_pct-d.county_ai).toFixed(0)} pts.</div>` : "";
+  $("#result").innerHTML = `
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap">
+      <div><div class="hint" style="margin:0">AI ${esc(d.town)} · ${d.mode==="pulse"?"pulse-boosted":"cold, no poll"}</div>
+      <div class="big">${Math.round(d.yes_pct)}% <span style="font-size:22px">yes</span></div>
+      <div class="range">Likely range ${Math.round(d.low)}–${Math.round(d.high)}% (± its typical miss of ${d.typical_error} pts)</div></div>
+      <div>${badge(d.trust)}</div>
+    </div>
+    <p style="margin:10px 0 4px;font-size:14px">${esc(d.trust_note)}</p>
+    ${pulseLine}
+    <div class="warnline"><b>AI estimate, not a poll.</b> For anything important, ask real people.</div>
+    <p style="font-size:14px;margin:6px 0">${esc(d.summary)}</p>
+    <div class="hint">${dist} · ${n} simulated residents · ${d.elapsed_s}s · ${esc(d.model)}</div>
+    <div class="quotes">${d.residents.map(r => `<div class="q"><span class="ans">${ANS[r.answer]}</span> · “${esc(r.quote)}”<div class="who">${esc(r.sketch)}</div></div>`).join("")}</div>`;
+}
+
+function renderBars(){
+  const svg = $("#bars"); svg.innerHTML = "";
+  const o = SC.overall;
+  const rows = [["Raw AI", o.raw], ["Track-record fix", o.bias_fix], ["Anchored", o.anchored], ["Pulse-boosted", o.pulse_boost]];
+  const x0 = 130, W = 300, max = Math.ceil(Math.max(...rows.map(r => r[1])) / 5) * 5, bh = 26, gap = 18;
+  for (let v = 0; v <= max; v += 5) { const x = x0 + W * v / max;
+    el("line", {x1:x, x2:x, y1:8, y2:8 + rows.length*(bh+gap) - gap + 4, stroke:"var(--grid)"}, svg);
+    el("text", {x, y:8 + rows.length*(bh+gap) + 10, "text-anchor":"middle"}, svg).textContent = v; }
+  rows.forEach(([name, v], i) => {
+    const y = 10 + i*(bh+gap), w = W * v / max;
+    el("text", {x: x0 - 10, y: y + bh/2 + 4, "text-anchor":"end", style:"fill:var(--ink);font-size:12.5px"}, svg).textContent = name;
+    const r = el("rect", {x: x0, y, width: w, height: bh, rx: 4, fill: name === "Pulse-boosted" ? "var(--s2)" : "var(--s1)", opacity: name === "Pulse-boosted" ? 1 : .6}, svg);
+    hoverable(r, `<b>${name}</b><br>Average miss: ${v} pts`);
+    el("text", {x: x0 + w + 6, y: y + bh/2 + 4, style:"fill:var(--ink);font-weight:700;font-size:12.5px"}, svg).textContent = v + " pts";
+  });
+}
+
+function renderScatter(){
+  const svg = $("#scatter"); svg.innerHTML = "";
+  const L = 40, R = 470, T = 10, B = 195;
+  const lx0 = Math.log10(100), lx1 = Math.log10(30000);
+  const X = v => L + (R - L) * (Math.log10(v) - lx0) / (lx1 - lx0);
+  const ymax = 20, Y = v => B - (B - T) * v / ymax;
+  for (let v = 0; v <= ymax; v += 5) { el("line", {x1:L, x2:R, y1:Y(v), y2:Y(v), stroke:"var(--grid)"}, svg);
+    el("text", {x:L-6, y:Y(v)+4, "text-anchor":"end"}, svg).textContent = v; }
+  [100, 300, 1000, 3000, 10000, 30000].forEach(v => el("text", {x:X(v), y:B+15, "text-anchor":"middle"}, svg).textContent = v >= 1000 ? (v/1000)+"k" : v);
+  el("text", {x:(L+R)/2, y:B+30, "text-anchor":"middle"}, svg).textContent = "Ballots cast in 2024 (log scale)";
+  el("text", {x:10, y:T+4, "text-anchor":"start"}, svg).textContent = "pts";
+  for (const [key, color] of [["mae_raw","var(--s1)"],["mae_pulse_boost","var(--s2)"]]) {
+    SC.towns.forEach(t => {
+      const c = el("circle", {cx:X(t.votes_cast_2024), cy:Y(t[key]), r:5, fill:color, stroke:"#fff", "stroke-width":2}, svg);
+      c.style.cursor = "pointer"; c.onclick = () => drill(t.name);
+      hoverable(c, `<b>${esc(t.name)}</b> · ${t.votes_cast_2024.toLocaleString()} ballots<br>Raw AI miss: ${t.mae_raw} pts<br>Pulse-boosted miss: ${t.mae_pulse_boost} pts`);
+    });
+  }
+}
+
+function renderTable(){
+  const rows = [...SC.towns].sort((a, b) => { const x = a[sortKey], y = b[sortKey];
+    return (typeof x === "string" ? x.localeCompare(y) : x - y) * (sortAsc ? 1 : -1); });
+  $("#tbl tbody").innerHTML = rows.map(t => `<tr data-t="${esc(t.name)}"><td>${esc(t.name)}</td><td>${t.votes_cast_2024.toLocaleString()}</td>
+    <td>${t.mae_raw}</td><td>${t.mae_anchored}</td><td><b>${t.mae_pulse_boost}</b></td><td>${badge(t.trust)}</td><td>${badge(t.trust_pulse)}</td></tr>`).join("");
+  document.querySelectorAll("#tbl tbody tr").forEach(tr => tr.onclick = () => { drill(tr.dataset.t); $("#drill").scrollIntoView({behavior:"smooth"}); });
+  document.querySelectorAll("#tbl th").forEach(th => th.textContent = th.textContent.replace(/ [▲▼]$/, "") + (th.dataset.k === sortKey ? (sortAsc ? " ▲" : " ▼") : ""));
+}
+
+function drill(name){
+  const t = SC.towns.find(x => x.name === name);
+  document.querySelectorAll("#tbl tbody tr").forEach(tr => tr.classList.toggle("sel", tr.dataset.t === name));
+  $("#drillTitle").innerHTML = `AI ${esc(name)}: real vs. AI, question by question <span style="font-size:15px">${badge(t.trust_pulse)}</span>`;
+  const rows = SC.detail.filter(d => d.town === name).sort((a, b) => a.real - b.real);
+  const svg = $("#dots"); svg.innerHTML = "";
+  const L = 250, R = 960, rh = 24, T = 10, H = T + rows.length * rh + 30;
+  svg.setAttribute("viewBox", `0 0 1000 ${H}`);
+  const X = v => L + (R - L) * v / 100;
+  for (let v = 0; v <= 100; v += 25) { el("line", {x1:X(v), x2:X(v), y1:T, y2:H-26, stroke:"var(--grid)"}, svg);
+    el("text", {x:X(v), y:H-10, "text-anchor":"middle"}, svg).textContent = v + "% yes"; }
+  const sgn = v => (v >= 0 ? "+" : "") + v.toFixed(0);
+  rows.forEach((d, i) => {
+    const y = T + i * rh + rh/2;
+    el("text", {x:L-12, y:y+4, "text-anchor":"end", style:"fill:var(--ink);font-size:12.5px"}, svg).textContent = d.label;
+    const vals = [d.raw, d.anchored, d.pulse_boost, d.real].filter(v => v != null);
+    el("line", {x1:X(Math.min(...vals)), x2:X(Math.max(...vals)), y1:y, y2:y, stroke:"#d8d3c9", "stroke-width":2}, svg);
+    const tipHtml = `<b>${esc(d.label)}</b><br>Real residents: ${d.real.toFixed(0)}%<br>Raw AI: ${d.raw.toFixed(0)}% (${sgn(d.raw-d.real)})<br>Anchored: ${d.anchored.toFixed(0)}% (${sgn(d.anchored-d.real)})<br>Pulse-boosted: ${d.pulse_boost.toFixed(0)}% (${sgn(d.pulse_boost-d.real)})`;
+    [["raw","var(--s1)"],["anchored","var(--s3)"],["pulse_boost","var(--s2)"]].forEach(([k, c]) =>
+      d[k] != null && el("circle", {cx:X(d[k]), cy:y, r:5, fill:c, stroke:"#fff", "stroke-width":2}, svg));
+    const s = 6; el("rect", {x:X(d.real)-s, y:y-s, width:2*s, height:2*s, fill:"var(--ink)", stroke:"#fff", "stroke-width":2, transform:`rotate(45 ${X(d.real)} ${y})`}, svg);
+    const hit = el("rect", {x:0, y:y-rh/2, width:1000, height:rh, fill:"transparent"}, svg); hoverable(hit, tipHtml);
+  });
+}
+</script>
+</body>
+</html>

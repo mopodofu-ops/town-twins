@@ -1,0 +1,1629 @@
+{
+ "towns": [
+  {
+   "name": "Pittsfield",
+   "votes_cast_2024": 20946,
+   "mae_flashpoint_raw": 17.1,
+   "mae_claude_raw": 14.5,
+   "mae_flashpoint_pulse": 6.0,
+   "mae_claude_pulse": 5.2
+  },
+  {
+   "name": "North Adams",
+   "votes_cast_2024": 5727,
+   "mae_flashpoint_raw": 15.6,
+   "mae_claude_raw": 13.0,
+   "mae_flashpoint_pulse": 4.2,
+   "mae_claude_pulse": 5.3
+  },
+  {
+   "name": "Williamstown",
+   "votes_cast_2024": 3642,
+   "mae_flashpoint_raw": 14.1,
+   "mae_claude_raw": 12.2,
+   "mae_flashpoint_pulse": 6.6,
+   "mae_claude_pulse": 6.7
+  },
+  {
+   "name": "Lenox",
+   "votes_cast_2024": 3297,
+   "mae_flashpoint_raw": 14.0,
+   "mae_claude_raw": 13.4,
+   "mae_flashpoint_pulse": 6.7,
+   "mae_claude_pulse": 5.7
+  },
+  {
+   "name": "Lee",
+   "votes_cast_2024": 3258,
+   "mae_flashpoint_raw": 17.7,
+   "mae_claude_raw": 12.3,
+   "mae_flashpoint_pulse": 5.2,
+   "mae_claude_pulse": 5.0
+  },
+  {
+   "name": "Becket",
+   "votes_cast_2024": 1247,
+   "mae_flashpoint_raw": 15.3,
+   "mae_claude_raw": 11.7,
+   "mae_flashpoint_pulse": 6.8,
+   "mae_claude_pulse": 10.0
+  },
+  {
+   "name": "Otis",
+   "votes_cast_2024": 1073,
+   "mae_flashpoint_raw": 18.4,
+   "mae_claude_raw": 12.5,
+   "mae_flashpoint_pulse": 8.0,
+   "mae_claude_pulse": 5.8
+  },
+  {
+   "name": "Mount Washington",
+   "votes_cast_2024": 125,
+   "mae_flashpoint_raw": 13.4,
+   "mae_claude_raw": 17.1,
+   "mae_flashpoint_pulse": 11.0,
+   "mae_claude_pulse": 10.8
+  }
+ ],
+ "overall": {
+  "flashpoint_raw": 15.7,
+  "claude_raw": 13.3,
+  "flashpoint_pulse": 6.8,
+  "claude_pulse": 6.8
+ },
+ "detail": [
+  {
+   "town": "Pittsfield",
+   "question_id": "MA2016-7295",
+   "label": "Extra slot parlor",
+   "real": 45.14,
+   "flashpoint_raw": 28.703703703703702,
+   "claude_raw": 66.3265306122449,
+   "flashpoint_pulse": 40.05681601354066,
+   "claude_pulse": 58.01384499493476
+  },
+  {
+   "town": "Pittsfield",
+   "question_id": "MA2016-7294",
+   "label": "Expand charter schools",
+   "real": 31.16,
+   "flashpoint_raw": 49.0,
+   "claude_raw": 43.87755102040816,
+   "flashpoint_pulse": 44.16068185812196,
+   "claude_pulse": 39.46500641144514
+  },
+  {
+   "town": "Pittsfield",
+   "question_id": "MA2016-7296",
+   "label": "Cage-free farm animals",
+   "real": 78.66,
+   "flashpoint_raw": 84.0,
+   "claude_raw": 81.63265306122449,
+   "flashpoint_pulse": 77.52054474253319,
+   "claude_pulse": 76.75017634618287
+  },
+  {
+   "town": "Pittsfield",
+   "question_id": "MA2016-7297",
+   "label": "Legalize recreational marijuana",
+   "real": 58.41,
+   "flashpoint_raw": 83.0,
+   "claude_raw": 75.51020408163265,
+   "flashpoint_pulse": 66.06103693428126,
+   "claude_pulse": 63.653034995860665
+  },
+  {
+   "town": "Pittsfield",
+   "question_id": "MA2018-7303",
+   "label": "Nurse-patient limits",
+   "real": 27.24,
+   "flashpoint_raw": 87.0,
+   "claude_raw": 76.53061224489795,
+   "flashpoint_pulse": 20.6889082715511,
+   "claude_pulse": 23.99752490035118
+  },
+  {
+   "town": "Pittsfield",
+   "question_id": "MA2018-7304",
+   "label": "Overturn Citizens United commission",
+   "real": 76.28,
+   "flashpoint_raw": 70.0,
+   "claude_raw": 76.53061224489795,
+   "flashpoint_pulse": 73.36986806220978,
+   "claude_pulse": 75.20255411075757
+  },
+  {
+   "town": "Pittsfield",
+   "question_id": "MA2018-7305",
+   "label": "Keep transgender protections",
+   "real": 73.92,
+   "flashpoint_raw": 84.0,
+   "claude_raw": 76.53061224489795,
+   "flashpoint_pulse": 77.75501978779714,
+   "claude_pulse": 73.1797633905336
+  },
+  {
+   "town": "Pittsfield",
+   "question_id": "MA2020-7343",
+   "label": "Auto right-to-repair",
+   "real": 69.29,
+   "flashpoint_raw": 90.0,
+   "claude_raw": 100.0,
+   "flashpoint_pulse": 71.79522124035861,
+   "claude_pulse": 78.12610093759398
+  },
+  {
+   "town": "Pittsfield",
+   "question_id": "MA2020-7344",
+   "label": "Ranked-choice voting",
+   "real": 44.75,
+   "flashpoint_raw": 64.0,
+   "claude_raw": 57.142857142857146,
+   "flashpoint_pulse": 50.47214109188946,
+   "claude_pulse": 44.052540360111685
+  },
+  {
+   "town": "Pittsfield",
+   "question_id": "MA2022-7390",
+   "label": "Millionaires tax",
+   "real": 69.54,
+   "flashpoint_raw": 68.0,
+   "claude_raw": 60.204081632653065,
+   "flashpoint_pulse": 69.25214408233276,
+   "claude_pulse": 68.02184457129181
+  },
+  {
+   "town": "Pittsfield",
+   "question_id": "MA2022-7391",
+   "label": "Dental insurance rules",
+   "real": 79.68,
+   "flashpoint_raw": 85.0,
+   "claude_raw": 85.71428571428571,
+   "flashpoint_pulse": 70.18334781578324,
+   "claude_pulse": 75.38868306624333
+  },
+  {
+   "town": "Pittsfield",
+   "question_id": "MA2022-7392",
+   "label": "Liquor license changes",
+   "real": 47.84,
+   "flashpoint_raw": 37.0,
+   "claude_raw": 68.36734693877551,
+   "flashpoint_pulse": 35.43311745422562,
+   "claude_pulse": 57.28171332497178
+  },
+  {
+   "town": "Pittsfield",
+   "question_id": "MA2022-7393",
+   "label": "Licenses regardless of immigration status",
+   "real": 62.25,
+   "flashpoint_raw": 49.0,
+   "claude_raw": 56.12244897959184,
+   "flashpoint_pulse": 51.02653903027473,
+   "claude_pulse": 54.33219292853728
+  },
+  {
+   "town": "Pittsfield",
+   "question_id": "MA2024-11620",
+   "label": "Auditor can audit Legislature",
+   "real": 70.76,
+   "flashpoint_raw": 95.0,
+   "claude_raw": 100.0,
+   "flashpoint_pulse": 65.75652330394098,
+   "claude_pulse": 64.0
+  },
+  {
+   "town": "Pittsfield",
+   "question_id": "MA2024-11621",
+   "label": "Drop MCAS graduation requirement",
+   "real": 68.5,
+   "flashpoint_raw": 49.0,
+   "claude_raw": 58.16326530612245,
+   "flashpoint_pulse": 58.8480185417379,
+   "claude_pulse": 55.03683014297705
+  },
+  {
+   "town": "Pittsfield",
+   "question_id": "MA2024-11622",
+   "label": "Rideshare driver unions",
+   "real": 64.44,
+   "flashpoint_raw": 67.0,
+   "claude_raw": 69.38775510204081,
+   "flashpoint_pulse": 61.631468876393384,
+   "claude_pulse": 64.55620962797667
+  },
+  {
+   "town": "Pittsfield",
+   "question_id": "MA2024-11623",
+   "label": "Legalize natural psychedelics",
+   "real": 43.07,
+   "flashpoint_raw": 59.0,
+   "claude_raw": 42.857142857142854,
+   "flashpoint_pulse": 47.52281310211947,
+   "claude_pulse": 46.64524667670536
+  },
+  {
+   "town": "Pittsfield",
+   "question_id": "MA2024-11624",
+   "label": "Raise tipped minimum wage",
+   "real": 37.45,
+   "flashpoint_raw": 71.0,
+   "claude_raw": 62.244897959183675,
+   "flashpoint_pulse": 41.28341310574169,
+   "claude_pulse": 40.44604767689901
+  },
+  {
+   "town": "North Adams",
+   "question_id": "MA2016-7295",
+   "label": "Extra slot parlor",
+   "real": 50.58,
+   "flashpoint_raw": 22.0,
+   "claude_raw": 50.0,
+   "flashpoint_pulse": 36.72741267853162,
+   "claude_pulse": 35.22751621847155
+  },
+  {
+   "town": "North Adams",
+   "question_id": "MA2016-7294",
+   "label": "Expand charter schools",
+   "real": 32.79,
+   "flashpoint_raw": 40.0,
+   "claude_raw": 45.09803921568628,
+   "flashpoint_pulse": 30.864282586171896,
+   "claude_pulse": 40.36194564344789
+  },
+  {
+   "town": "North Adams",
+   "question_id": "MA2016-7296",
+   "label": "Cage-free farm animals",
+   "real": 76.58,
+   "flashpoint_raw": 85.0,
+   "claude_raw": 87.25490196078431,
+   "flashpoint_pulse": 82.66872038421634,
+   "claude_pulse": 87.70146197297392
+  },
+  {
+   "town": "North Adams",
+   "question_id": "MA2016-7297",
+   "label": "Legalize recreational marijuana",
+   "real": 61.91,
+   "flashpoint_raw": 85.0,
+   "claude_raw": 71.56862745098039,
+   "flashpoint_pulse": 63.374269376710956,
+   "claude_pulse": 55.03723176177914
+  },
+  {
+   "town": "North Adams",
+   "question_id": "MA2018-7303",
+   "label": "Nurse-patient limits",
+   "real": 28.12,
+   "flashpoint_raw": 97.0,
+   "claude_raw": 80.3921568627451,
+   "flashpoint_pulse": 34.58034041224235,
+   "claude_pulse": 29.229450040478397
+  },
+  {
+   "town": "North Adams",
+   "question_id": "MA2018-7304",
+   "label": "Overturn Citizens United commission",
+   "real": 75.95,
+   "flashpoint_raw": 76.0,
+   "claude_raw": 79.41176470588235,
+   "flashpoint_pulse": 81.657568895422,
+   "claude_pulse": 79.03399896369497
+  },
+  {
+   "town": "North Adams",
+   "question_id": "MA2018-7305",
+   "label": "Keep transgender protections",
+   "real": 74.5,
+   "flashpoint_raw": 77.0,
+   "claude_raw": 76.47058823529412,
+   "flashpoint_pulse": 68.27050261957955,
+   "claude_pulse": 73.84930539456015
+  },
+  {
+   "town": "North Adams",
+   "question_id": "MA2020-7343",
+   "label": "Auto right-to-repair",
+   "real": 72.68,
+   "flashpoint_raw": 96.0,
+   "claude_raw": 97.05882352941177,
+   "flashpoint_pulse": 72.20293207859538,
+   "claude_pulse": 65.16608183987228
+  },
+  {
+   "town": "North Adams",
+   "question_id": "MA2020-7344",
+   "label": "Ranked-choice voting",
+   "real": 46.92,
+   "flashpoint_raw": 61.0,
+   "claude_raw": 51.96078431372549,
+   "flashpoint_pulse": 47.71168438575529,
+   "claude_pulse": 41.6527770947835
+  },
+  {
+   "town": "North Adams",
+   "question_id": "MA2022-7390",
+   "label": "Millionaires tax",
+   "real": 70.81,
+   "flashpoint_raw": 73.0,
+   "claude_raw": 72.54901960784314,
+   "flashpoint_pulse": 70.26014101671309,
+   "claude_pulse": 78.08479074080887
+  },
+  {
+   "town": "North Adams",
+   "question_id": "MA2022-7391",
+   "label": "Dental insurance rules",
+   "real": 76.24,
+   "flashpoint_raw": 89.0,
+   "claude_raw": 87.25490196078431,
+   "flashpoint_pulse": 76.74203165417158,
+   "claude_pulse": 76.77998917573078
+  },
+  {
+   "town": "North Adams",
+   "question_id": "MA2022-7392",
+   "label": "Liquor license changes",
+   "real": 45.82,
+   "flashpoint_raw": 47.0,
+   "claude_raw": 63.72549019607843,
+   "flashpoint_pulse": 55.2621357789494,
+   "claude_pulse": 50.385166977162584
+  },
+  {
+   "town": "North Adams",
+   "question_id": "MA2022-7393",
+   "label": "Licenses regardless of immigration status",
+   "real": 59.83,
+   "flashpoint_raw": 60.0,
+   "claude_raw": 59.80392156862745,
+   "flashpoint_pulse": 63.46993015100137,
+   "claude_pulse": 56.829635688724665
+  },
+  {
+   "town": "North Adams",
+   "question_id": "MA2024-11620",
+   "label": "Auditor can audit Legislature",
+   "real": 70.12,
+   "flashpoint_raw": 93.0,
+   "claude_raw": 100.0,
+   "flashpoint_pulse": 67.95110470386508,
+   "claude_pulse": 69.33333333333331
+  },
+  {
+   "town": "North Adams",
+   "question_id": "MA2024-11621",
+   "label": "Drop MCAS graduation requirement",
+   "real": 67.65,
+   "flashpoint_raw": 52.0,
+   "claude_raw": 60.78431372549019,
+   "flashpoint_pulse": 69.63920763752839,
+   "claude_pulse": 67.11625211704235
+  },
+  {
+   "town": "North Adams",
+   "question_id": "MA2024-11622",
+   "label": "Rideshare driver unions",
+   "real": 64.51,
+   "flashpoint_raw": 72.0,
+   "claude_raw": 74.50980392156863,
+   "flashpoint_pulse": 67.04096219040832,
+   "claude_pulse": 68.78431709536832
+  },
+  {
+   "town": "North Adams",
+   "question_id": "MA2024-11623",
+   "label": "Legalize natural psychedelics",
+   "real": 46.1,
+   "flashpoint_raw": 54.0,
+   "claude_raw": 35.294117647058826,
+   "flashpoint_pulse": 34.32102428144596,
+   "claude_pulse": 30.84524454902526
+  },
+  {
+   "town": "North Adams",
+   "question_id": "MA2024-11624",
+   "label": "Raise tipped minimum wage",
+   "real": 44.86,
+   "flashpoint_raw": 79.0,
+   "claude_raw": 69.6078431372549,
+   "flashpoint_pulse": 45.72458862247295,
+   "claude_pulse": 44.52464589032605
+  },
+  {
+   "town": "Williamstown",
+   "question_id": "MA2016-7295",
+   "label": "Extra slot parlor",
+   "real": 24.71,
+   "flashpoint_raw": 16.0,
+   "claude_raw": 31.0,
+   "flashpoint_pulse": 33.60624948750553,
+   "claude_pulse": 17.818592053741263
+  },
+  {
+   "town": "Williamstown",
+   "question_id": "MA2016-7294",
+   "label": "Expand charter schools",
+   "real": 38.07,
+   "flashpoint_raw": 34.0,
+   "claude_raw": 41.0,
+   "flashpoint_pulse": 16.742649042352312,
+   "claude_pulse": 27.72689842654684
+  },
+  {
+   "town": "Williamstown",
+   "question_id": "MA2016-7296",
+   "label": "Cage-free farm animals",
+   "real": 84.26,
+   "flashpoint_raw": 87.0,
+   "claude_raw": 91.0,
+   "flashpoint_pulse": 79.54684384050344,
+   "claude_pulse": 86.19156987871057
+  },
+  {
+   "town": "Williamstown",
+   "question_id": "MA2016-7297",
+   "label": "Legalize recreational marijuana",
+   "real": 60.9,
+   "flashpoint_raw": 84.0,
+   "claude_raw": 84.0,
+   "flashpoint_pulse": 55.677084260825694,
+   "claude_pulse": 62.71887805963807
+  },
+  {
+   "town": "Williamstown",
+   "question_id": "MA2018-7303",
+   "label": "Nurse-patient limits",
+   "real": 27.92,
+   "flashpoint_raw": 92.0,
+   "claude_raw": 85.0,
+   "flashpoint_pulse": 28.661660611962105,
+   "claude_pulse": 34.23137284575641
+  },
+  {
+   "town": "Williamstown",
+   "question_id": "MA2018-7304",
+   "label": "Overturn Citizens United commission",
+   "real": 85.84,
+   "flashpoint_raw": 78.0,
+   "claude_raw": 81.0,
+   "flashpoint_pulse": 81.71441344778256,
+   "claude_pulse": 78.72394851564172
+  },
+  {
+   "town": "Williamstown",
+   "question_id": "MA2018-7305",
+   "label": "Keep transgender protections",
+   "real": 86.76,
+   "flashpoint_raw": 92.0,
+   "claude_raw": 88.0,
+   "flashpoint_pulse": 85.63824513726381,
+   "claude_pulse": 87.1382604978279
+  },
+  {
+   "town": "Williamstown",
+   "question_id": "MA2020-7343",
+   "label": "Auto right-to-repair",
+   "real": 76.32,
+   "flashpoint_raw": 93.0,
+   "claude_raw": 99.0,
+   "flashpoint_pulse": 70.31401112548654,
+   "claude_pulse": 69.14031307811445
+  },
+  {
+   "town": "Williamstown",
+   "question_id": "MA2020-7344",
+   "label": "Ranked-choice voting",
+   "real": 64.7,
+   "flashpoint_raw": 72.0,
+   "claude_raw": 70.0,
+   "flashpoint_pulse": 59.270045356703555,
+   "claude_pulse": 61.330881545422585
+  },
+  {
+   "town": "Williamstown",
+   "question_id": "MA2022-7390",
+   "label": "Millionaires tax",
+   "real": 75.76,
+   "flashpoint_raw": 66.0,
+   "claude_raw": 64.0,
+   "flashpoint_pulse": 56.28223333193294,
+   "claude_pulse": 62.10236125706847
+  },
+  {
+   "town": "Williamstown",
+   "question_id": "MA2022-7391",
+   "label": "Dental insurance rules",
+   "real": 82.93,
+   "flashpoint_raw": 92.0,
+   "claude_raw": 93.0,
+   "flashpoint_pulse": 80.70408981555734,
+   "claude_pulse": 83.8041155769276
+  },
+  {
+   "town": "Williamstown",
+   "question_id": "MA2022-7392",
+   "label": "Liquor license changes",
+   "real": 55.1,
+   "flashpoint_raw": 54.0,
+   "claude_raw": 55.0,
+   "flashpoint_pulse": 56.15624379591026,
+   "claude_pulse": 33.95820407632124
+  },
+  {
+   "town": "Williamstown",
+   "question_id": "MA2022-7393",
+   "label": "Licenses regardless of immigration status",
+   "real": 78.68,
+   "flashpoint_raw": 70.0,
+   "claude_raw": 77.0,
+   "flashpoint_pulse": 75.48084130446944,
+   "claude_pulse": 77.12575416137256
+  },
+  {
+   "town": "Williamstown",
+   "question_id": "MA2024-11620",
+   "label": "Auditor can audit Legislature",
+   "real": 65.87,
+   "flashpoint_raw": 91.0,
+   "claude_raw": 100.0,
+   "flashpoint_pulse": 65.16327600024661,
+   "claude_pulse": 68.66666666666669
+  },
+  {
+   "town": "Williamstown",
+   "question_id": "MA2024-11621",
+   "label": "Drop MCAS graduation requirement",
+   "real": 58.56,
+   "flashpoint_raw": 61.0,
+   "claude_raw": 66.0,
+   "flashpoint_pulse": 78.77291093283364,
+   "claude_pulse": 72.22812490927154
+  },
+  {
+   "town": "Williamstown",
+   "question_id": "MA2024-11622",
+   "label": "Rideshare driver unions",
+   "real": 67.77,
+   "flashpoint_raw": 78.0,
+   "claude_raw": 71.0,
+   "flashpoint_pulse": 67.08173737743977,
+   "claude_pulse": 58.228077388137834
+  },
+  {
+   "town": "Williamstown",
+   "question_id": "MA2024-11623",
+   "label": "Legalize natural psychedelics",
+   "real": 42.68,
+   "flashpoint_raw": 65.0,
+   "claude_raw": 48.0,
+   "flashpoint_pulse": 47.623615576991796,
+   "claude_pulse": 46.22627428963727
+  },
+  {
+   "town": "Williamstown",
+   "question_id": "MA2024-11624",
+   "label": "Raise tipped minimum wage",
+   "real": 55.46,
+   "flashpoint_raw": 80.0,
+   "claude_raw": 72.0,
+   "flashpoint_pulse": 46.02817650186073,
+   "claude_pulse": 46.43121455564328
+  },
+  {
+   "town": "Lenox",
+   "question_id": "MA2016-7295",
+   "label": "Extra slot parlor",
+   "real": 27.2,
+   "flashpoint_raw": 21.0,
+   "claude_raw": 30.0,
+   "flashpoint_pulse": 40.19872997038037,
+   "claude_pulse": 18.129424555681233
+  },
+  {
+   "town": "Lenox",
+   "question_id": "MA2016-7294",
+   "label": "Expand charter schools",
+   "real": 30.43,
+   "flashpoint_raw": 52.0,
+   "claude_raw": 40.0,
+   "flashpoint_pulse": 32.198419260221655,
+   "claude_pulse": 22.349323181702843
+  },
+  {
+   "town": "Lenox",
+   "question_id": "MA2016-7296",
+   "label": "Cage-free farm animals",
+   "real": 82.77,
+   "flashpoint_raw": 84.0,
+   "claude_raw": 88.0,
+   "flashpoint_pulse": 81.91344361258248,
+   "claude_pulse": 88.45395561829028
+  },
+  {
+   "town": "Lenox",
+   "question_id": "MA2016-7297",
+   "label": "Legalize recreational marijuana",
+   "real": 53.28,
+   "flashpoint_raw": 85.0,
+   "claude_raw": 80.0,
+   "flashpoint_pulse": 64.0558103305584,
+   "claude_pulse": 65.54724186154674
+  },
+  {
+   "town": "Lenox",
+   "question_id": "MA2018-7303",
+   "label": "Nurse-patient limits",
+   "real": 25.8,
+   "flashpoint_raw": 91.0,
+   "claude_raw": 75.0,
+   "flashpoint_pulse": 28.187944828940275,
+   "claude_pulse": 23.807584291263268
+  },
+  {
+   "town": "Lenox",
+   "question_id": "MA2018-7304",
+   "label": "Overturn Citizens United commission",
+   "real": 82.17,
+   "flashpoint_raw": 81.0,
+   "claude_raw": 78.0,
+   "flashpoint_pulse": 86.8661028628704,
+   "claude_pulse": 77.35980055619318
+  },
+  {
+   "town": "Lenox",
+   "question_id": "MA2018-7305",
+   "label": "Keep transgender protections",
+   "real": 80.84,
+   "flashpoint_raw": 87.0,
+   "claude_raw": 89.0,
+   "flashpoint_pulse": 76.66369047619045,
+   "claude_pulse": 84.70686648992732
+  },
+  {
+   "town": "Lenox",
+   "question_id": "MA2020-7343",
+   "label": "Auto right-to-repair",
+   "real": 74.27,
+   "flashpoint_raw": 95.0,
+   "claude_raw": 100.0,
+   "flashpoint_pulse": 67.82008405506944,
+   "claude_pulse": 65.56862522591379
+  },
+  {
+   "town": "Lenox",
+   "question_id": "MA2020-7344",
+   "label": "Ranked-choice voting",
+   "real": 49.49,
+   "flashpoint_raw": 52.0,
+   "claude_raw": 68.0,
+   "flashpoint_pulse": 27.017626333133904,
+   "claude_pulse": 48.66976131459451
+  },
+  {
+   "town": "Lenox",
+   "question_id": "MA2022-7390",
+   "label": "Millionaires tax",
+   "real": 69.41,
+   "flashpoint_raw": 78.0,
+   "claude_raw": 62.0,
+   "flashpoint_pulse": 74.21118594113679,
+   "claude_pulse": 64.53414197972707
+  },
+  {
+   "town": "Lenox",
+   "question_id": "MA2022-7391",
+   "label": "Dental insurance rules",
+   "real": 83.09,
+   "flashpoint_raw": 94.0,
+   "claude_raw": 85.0,
+   "flashpoint_pulse": 82.83252951937469,
+   "claude_pulse": 74.89301972244078
+  },
+  {
+   "town": "Lenox",
+   "question_id": "MA2022-7392",
+   "label": "Liquor license changes",
+   "real": 49.49,
+   "flashpoint_raw": 49.0,
+   "claude_raw": 58.0,
+   "flashpoint_pulse": 51.48118922700244,
+   "claude_pulse": 38.371467436922295
+  },
+  {
+   "town": "Lenox",
+   "question_id": "MA2022-7393",
+   "label": "Licenses regardless of immigration status",
+   "real": 71.84,
+   "flashpoint_raw": 65.0,
+   "claude_raw": 75.0,
+   "flashpoint_pulse": 70.70280892700089,
+   "claude_pulse": 75.61829964505591
+  },
+  {
+   "town": "Lenox",
+   "question_id": "MA2024-11620",
+   "label": "Auditor can audit Legislature",
+   "real": 68.55,
+   "flashpoint_raw": 97.0,
+   "claude_raw": 100.0,
+   "flashpoint_pulse": 76.07586396385395,
+   "claude_pulse": 73.0
+  },
+  {
+   "town": "Lenox",
+   "question_id": "MA2024-11621",
+   "label": "Drop MCAS graduation requirement",
+   "real": 59.87,
+   "flashpoint_raw": 56.0,
+   "claude_raw": 56.0,
+   "flashpoint_pulse": 68.20280064942595,
+   "claude_pulse": 56.267406301497765
+  },
+  {
+   "town": "Lenox",
+   "question_id": "MA2024-11622",
+   "label": "Rideshare driver unions",
+   "real": 63.64,
+   "flashpoint_raw": 60.0,
+   "claude_raw": 67.0,
+   "flashpoint_pulse": 51.99025494041334,
+   "claude_pulse": 58.51009279258544
+  },
+  {
+   "town": "Lenox",
+   "question_id": "MA2024-11623",
+   "label": "Legalize natural psychedelics",
+   "real": 37.13,
+   "flashpoint_raw": 47.0,
+   "claude_raw": 42.0,
+   "flashpoint_pulse": 27.558191558250428,
+   "claude_pulse": 39.261084972047335
+  },
+  {
+   "town": "Lenox",
+   "question_id": "MA2024-11624",
+   "label": "Raise tipped minimum wage",
+   "real": 41.97,
+   "flashpoint_raw": 65.0,
+   "claude_raw": 69.0,
+   "flashpoint_pulse": 32.5850063804709,
+   "claude_pulse": 46.064946250863656
+  },
+  {
+   "town": "Lee",
+   "question_id": "MA2016-7295",
+   "label": "Extra slot parlor",
+   "real": 38.71,
+   "flashpoint_raw": 18.0,
+   "claude_raw": 39.0,
+   "flashpoint_pulse": 33.60084930756547,
+   "claude_pulse": 24.597738632163193
+  },
+  {
+   "town": "Lee",
+   "question_id": "MA2016-7294",
+   "label": "Expand charter schools",
+   "real": 28.33,
+   "flashpoint_raw": 50.0,
+   "claude_raw": 46.0,
+   "flashpoint_pulse": 34.35888570387226,
+   "claude_pulse": 33.21211754301887
+  },
+  {
+   "town": "Lee",
+   "question_id": "MA2016-7296",
+   "label": "Cage-free farm animals",
+   "real": 80.11,
+   "flashpoint_raw": 92.0,
+   "claude_raw": 76.0,
+   "flashpoint_pulse": 85.2892914224827,
+   "claude_pulse": 70.0576428760103
+  },
+  {
+   "town": "Lee",
+   "question_id": "MA2016-7297",
+   "label": "Legalize recreational marijuana",
+   "real": 55.26,
+   "flashpoint_raw": 67.0,
+   "claude_raw": 68.0,
+   "flashpoint_pulse": 36.46704270906399,
+   "claude_pulse": 44.489580658075724
+  },
+  {
+   "town": "Lee",
+   "question_id": "MA2018-7303",
+   "label": "Nurse-patient limits",
+   "real": 24.84,
+   "flashpoint_raw": 90.0,
+   "claude_raw": 78.0,
+   "flashpoint_pulse": 30.423999414112558,
+   "claude_pulse": 30.423702308928995
+  },
+  {
+   "town": "Lee",
+   "question_id": "MA2018-7304",
+   "label": "Overturn Citizens United commission",
+   "real": 75.47,
+   "flashpoint_raw": 65.0,
+   "claude_raw": 78.0,
+   "flashpoint_pulse": 69.36732554657085,
+   "claude_pulse": 77.35702407647697
+  },
+  {
+   "town": "Lee",
+   "question_id": "MA2018-7305",
+   "label": "Keep transgender protections",
+   "real": 72.69,
+   "flashpoint_raw": 81.0,
+   "claude_raw": 77.0,
+   "flashpoint_pulse": 74.10481568974849,
+   "claude_pulse": 75.57172130626944
+  },
+  {
+   "town": "Lee",
+   "question_id": "MA2020-7343",
+   "label": "Auto right-to-repair",
+   "real": 74.4,
+   "flashpoint_raw": 96.0,
+   "claude_raw": 100.0,
+   "flashpoint_pulse": 78.59512203729872,
+   "claude_pulse": 75.23801499163562
+  },
+  {
+   "town": "Lee",
+   "question_id": "MA2020-7344",
+   "label": "Ranked-choice voting",
+   "real": 44.16,
+   "flashpoint_raw": 59.0,
+   "claude_raw": 57.0,
+   "flashpoint_pulse": 41.96197809327531,
+   "claude_pulse": 44.00818503494825
+  },
+  {
+   "town": "Lee",
+   "question_id": "MA2022-7390",
+   "label": "Millionaires tax",
+   "real": 66.87,
+   "flashpoint_raw": 70.0,
+   "claude_raw": 62.0,
+   "flashpoint_pulse": 69.07419903445248,
+   "claude_pulse": 68.2013593785111
+  },
+  {
+   "town": "Lee",
+   "question_id": "MA2022-7391",
+   "label": "Dental insurance rules",
+   "real": 77.16,
+   "flashpoint_raw": 90.0,
+   "claude_raw": 86.0,
+   "flashpoint_pulse": 77.42614530693398,
+   "claude_pulse": 74.99237471477697
+  },
+  {
+   "town": "Lee",
+   "question_id": "MA2022-7392",
+   "label": "Liquor license changes",
+   "real": 44.5,
+   "flashpoint_raw": 41.0,
+   "claude_raw": 48.0,
+   "flashpoint_pulse": 44.6930705498368,
+   "claude_pulse": 29.43233234376686
+  },
+  {
+   "town": "Lee",
+   "question_id": "MA2022-7393",
+   "label": "Licenses regardless of immigration status",
+   "real": 61.0,
+   "flashpoint_raw": 60.0,
+   "claude_raw": 63.0,
+   "flashpoint_pulse": 65.84945000820883,
+   "claude_pulse": 63.07946736402654
+  },
+  {
+   "town": "Lee",
+   "question_id": "MA2024-11620",
+   "label": "Auditor can audit Legislature",
+   "real": 69.78,
+   "flashpoint_raw": 91.0,
+   "claude_raw": 100.0,
+   "flashpoint_pulse": 62.19696553408434,
+   "claude_pulse": 65.66666666666669
+  },
+  {
+   "town": "Lee",
+   "question_id": "MA2024-11621",
+   "label": "Drop MCAS graduation requirement",
+   "real": 70.45,
+   "flashpoint_raw": 44.0,
+   "claude_raw": 74.0,
+   "flashpoint_pulse": 59.44275274056029,
+   "claude_pulse": 80.24184728702684
+  },
+  {
+   "town": "Lee",
+   "question_id": "MA2024-11622",
+   "label": "Rideshare driver unions",
+   "real": 58.02,
+   "flashpoint_raw": 71.0,
+   "claude_raw": 68.0,
+   "flashpoint_pulse": 62.983500738997975,
+   "claude_pulse": 58.60079104787634
+  },
+  {
+   "town": "Lee",
+   "question_id": "MA2024-11623",
+   "label": "Legalize natural psychedelics",
+   "real": 37.68,
+   "flashpoint_raw": 53.0,
+   "claude_raw": 33.0,
+   "flashpoint_pulse": 40.42876229210261,
+   "claude_pulse": 35.7703113428331
+  },
+  {
+   "town": "Lee",
+   "question_id": "MA2024-11624",
+   "label": "Raise tipped minimum wage",
+   "real": 33.63,
+   "flashpoint_raw": 69.0,
+   "claude_raw": 55.0,
+   "flashpoint_pulse": 38.27456086451902,
+   "claude_pulse": 32.12522249148948
+  },
+  {
+   "town": "Becket",
+   "question_id": "MA2016-7295",
+   "label": "Extra slot parlor",
+   "real": 37.92,
+   "flashpoint_raw": 19.0,
+   "claude_raw": 37.0,
+   "flashpoint_pulse": 35.35565577746016,
+   "claude_pulse": 23.770698475241296
+  },
+  {
+   "town": "Becket",
+   "question_id": "MA2016-7294",
+   "label": "Expand charter schools",
+   "real": 36.66,
+   "flashpoint_raw": 48.0,
+   "claude_raw": 37.0,
+   "flashpoint_pulse": 34.430026226215055,
+   "claude_pulse": 26.151847335664357
+  },
+  {
+   "town": "Becket",
+   "question_id": "MA2016-7296",
+   "label": "Cage-free farm animals",
+   "real": 77.46,
+   "flashpoint_raw": 79.0,
+   "claude_raw": 76.0,
+   "flashpoint_pulse": 71.8329000698812,
+   "claude_pulse": 70.8140187899059
+  },
+  {
+   "town": "Becket",
+   "question_id": "MA2016-7297",
+   "label": "Legalize recreational marijuana",
+   "real": 67.12,
+   "flashpoint_raw": 68.0,
+   "claude_raw": 73.0,
+   "flashpoint_pulse": 43.369978644279996,
+   "claude_pulse": 55.06386902491032
+  },
+  {
+   "town": "Becket",
+   "question_id": "MA2018-7303",
+   "label": "Nurse-patient limits",
+   "real": 31.16,
+   "flashpoint_raw": 90.0,
+   "claude_raw": 69.0,
+   "flashpoint_pulse": 24.733133070920516,
+   "claude_pulse": 15.489534091379795
+  },
+  {
+   "town": "Becket",
+   "question_id": "MA2018-7304",
+   "label": "Overturn Citizens United commission",
+   "real": 72.26,
+   "flashpoint_raw": 67.0,
+   "claude_raw": 81.0,
+   "flashpoint_pulse": 71.51545592330194,
+   "claude_pulse": 80.06527183147765
+  },
+  {
+   "town": "Becket",
+   "question_id": "MA2018-7305",
+   "label": "Keep transgender protections",
+   "real": 71.32,
+   "flashpoint_raw": 85.0,
+   "claude_raw": 72.0,
+   "flashpoint_pulse": 77.73595329928074,
+   "claude_pulse": 69.87262958972813
+  },
+  {
+   "town": "Becket",
+   "question_id": "MA2020-7343",
+   "label": "Auto right-to-repair",
+   "real": 79.06,
+   "flashpoint_raw": 96.0,
+   "claude_raw": 100.0,
+   "flashpoint_pulse": 77.69465008598007,
+   "claude_pulse": 74.53734405480377
+  },
+  {
+   "town": "Becket",
+   "question_id": "MA2020-7344",
+   "label": "Ranked-choice voting",
+   "real": 42.88,
+   "flashpoint_raw": 62.0,
+   "claude_raw": 63.0,
+   "flashpoint_pulse": 44.93828489415143,
+   "claude_pulse": 49.94994489722692
+  },
+  {
+   "town": "Becket",
+   "question_id": "MA2022-7390",
+   "label": "Millionaires tax",
+   "real": 59.25,
+   "flashpoint_raw": 68.0,
+   "claude_raw": 51.0,
+   "flashpoint_pulse": 65.96977083091524,
+   "claude_pulse": 55.87813563154979
+  },
+  {
+   "town": "Becket",
+   "question_id": "MA2022-7391",
+   "label": "Dental insurance rules",
+   "real": 73.83,
+   "flashpoint_raw": 90.0,
+   "claude_raw": 80.0,
+   "flashpoint_pulse": 82.61479634895284,
+   "claude_pulse": 74.14667460097425
+  },
+  {
+   "town": "Becket",
+   "question_id": "MA2022-7392",
+   "label": "Liquor license changes",
+   "real": 45.0,
+   "flashpoint_raw": 46.0,
+   "claude_raw": 51.0,
+   "flashpoint_pulse": 50.23421580582983,
+   "claude_pulse": 33.82797208415643
+  },
+  {
+   "town": "Becket",
+   "question_id": "MA2022-7393",
+   "label": "Licenses regardless of immigration status",
+   "real": 54.05,
+   "flashpoint_raw": 51.0,
+   "claude_raw": 57.0,
+   "flashpoint_pulse": 58.95901713197152,
+   "claude_pulse": 59.4430169333826
+  },
+  {
+   "town": "Becket",
+   "question_id": "MA2024-11620",
+   "label": "Auditor can audit Legislature",
+   "real": 54.1,
+   "flashpoint_raw": 96.0,
+   "claude_raw": 100.0,
+   "flashpoint_pulse": 72.87902433385354,
+   "claude_pulse": 71.0
+  },
+  {
+   "town": "Becket",
+   "question_id": "MA2024-11621",
+   "label": "Drop MCAS graduation requirement",
+   "real": 61.77,
+   "flashpoint_raw": 41.0,
+   "claude_raw": 82.0,
+   "flashpoint_pulse": 56.05161125132595,
+   "claude_pulse": 87.08182572930414
+  },
+  {
+   "town": "Becket",
+   "question_id": "MA2024-11622",
+   "label": "Rideshare driver unions",
+   "real": 59.71,
+   "flashpoint_raw": 62.0,
+   "claude_raw": 61.0,
+   "flashpoint_pulse": 49.86088473306455,
+   "claude_pulse": 47.772869680885435
+  },
+  {
+   "town": "Becket",
+   "question_id": "MA2024-11623",
+   "label": "Legalize natural psychedelics",
+   "real": 48.26,
+   "flashpoint_raw": 57.0,
+   "claude_raw": 35.0,
+   "flashpoint_pulse": 44.10416492392344,
+   "claude_pulse": 37.630810794049644
+  },
+  {
+   "town": "Becket",
+   "question_id": "MA2024-11624",
+   "label": "Raise tipped minimum wage",
+   "real": 42.02,
+   "flashpoint_raw": 68.0,
+   "claude_raw": 52.0,
+   "flashpoint_pulse": 35.42477761783485,
+   "claude_pulse": 27.54165455352775
+  },
+  {
+   "town": "Otis",
+   "question_id": "MA2016-7295",
+   "label": "Extra slot parlor",
+   "real": 36.15,
+   "flashpoint_raw": 20.0,
+   "claude_raw": 43.0,
+   "flashpoint_pulse": 37.06453562504279,
+   "claude_pulse": 30.638750440102093
+  },
+  {
+   "town": "Otis",
+   "question_id": "MA2016-7294",
+   "label": "Expand charter schools",
+   "real": 37.57,
+   "flashpoint_raw": 53.0,
+   "claude_raw": 54.0,
+   "flashpoint_pulse": 40.87962190714485,
+   "claude_pulse": 44.92214379218466
+  },
+  {
+   "town": "Otis",
+   "question_id": "MA2016-7296",
+   "label": "Cage-free farm animals",
+   "real": 69.57,
+   "flashpoint_raw": 85.0,
+   "claude_raw": 68.0,
+   "flashpoint_pulse": 79.66844899929451,
+   "claude_pulse": 64.31258184459037
+  },
+  {
+   "town": "Otis",
+   "question_id": "MA2016-7297",
+   "label": "Legalize recreational marijuana",
+   "real": 58.86,
+   "flashpoint_raw": 72.0,
+   "claude_raw": 67.0,
+   "flashpoint_pulse": 46.85371959942775,
+   "claude_pulse": 48.25845049145441
+  },
+  {
+   "town": "Otis",
+   "question_id": "MA2018-7303",
+   "label": "Nurse-patient limits",
+   "real": 27.83,
+   "flashpoint_raw": 88.0,
+   "claude_raw": 70.0,
+   "flashpoint_pulse": 23.351023920151434,
+   "claude_pulse": 17.208256284788916
+  },
+  {
+   "town": "Otis",
+   "question_id": "MA2018-7304",
+   "label": "Overturn Citizens United commission",
+   "real": 71.23,
+   "flashpoint_raw": 52.0,
+   "claude_raw": 60.0,
+   "flashpoint_pulse": 52.157619650307026,
+   "claude_pulse": 54.53741247588896
+  },
+  {
+   "town": "Otis",
+   "question_id": "MA2018-7305",
+   "label": "Keep transgender protections",
+   "real": 65.96,
+   "flashpoint_raw": 86.0,
+   "claude_raw": 71.0,
+   "flashpoint_pulse": 72.42445353297285,
+   "claude_pulse": 62.53194718896846
+  },
+  {
+   "town": "Otis",
+   "question_id": "MA2020-7343",
+   "label": "Auto right-to-repair",
+   "real": 69.42,
+   "flashpoint_raw": 95.91836734693878,
+   "claude_raw": 100.0,
+   "flashpoint_pulse": 72.92821680241603,
+   "claude_pulse": 69.86833948826165
+  },
+  {
+   "town": "Otis",
+   "question_id": "MA2020-7344",
+   "label": "Ranked-choice voting",
+   "real": 38.12,
+   "flashpoint_raw": 48.0,
+   "claude_raw": 51.0,
+   "flashpoint_pulse": 30.24589020890879,
+   "claude_pulse": 37.291702263785176
+  },
+  {
+   "town": "Otis",
+   "question_id": "MA2022-7390",
+   "label": "Millionaires tax",
+   "real": 53.47,
+   "flashpoint_raw": 59.0,
+   "claude_raw": 51.0,
+   "flashpoint_pulse": 53.383198146002314,
+   "claude_pulse": 52.56382792591737
+  },
+  {
+   "town": "Otis",
+   "question_id": "MA2022-7391",
+   "label": "Dental insurance rules",
+   "real": 68.18,
+   "flashpoint_raw": 88.0,
+   "claude_raw": 69.0,
+   "flashpoint_pulse": 79.55463078199541,
+   "claude_pulse": 61.84418081171485
+  },
+  {
+   "town": "Otis",
+   "question_id": "MA2022-7392",
+   "label": "Liquor license changes",
+   "real": 39.78,
+   "flashpoint_raw": 40.0,
+   "claude_raw": 58.0,
+   "flashpoint_pulse": 44.057587304081395,
+   "claude_pulse": 41.04426595244296
+  },
+  {
+   "town": "Otis",
+   "question_id": "MA2022-7393",
+   "label": "Licenses regardless of immigration status",
+   "real": 48.17,
+   "flashpoint_raw": 61.0,
+   "claude_raw": 50.0,
+   "flashpoint_pulse": 70.25042731747439,
+   "claude_pulse": 53.25062560012631
+  },
+  {
+   "town": "Otis",
+   "question_id": "MA2024-11620",
+   "label": "Auditor can audit Legislature",
+   "real": 65.7,
+   "flashpoint_raw": 94.0,
+   "claude_raw": 100.0,
+   "flashpoint_pulse": 72.14775505508095,
+   "claude_pulse": 72.33333333333331
+  },
+  {
+   "town": "Otis",
+   "question_id": "MA2024-11621",
+   "label": "Drop MCAS graduation requirement",
+   "real": 62.8,
+   "flashpoint_raw": 44.0,
+   "claude_raw": 60.0,
+   "flashpoint_pulse": 60.84185745769812,
+   "claude_pulse": 66.04344147363334
+  },
+  {
+   "town": "Otis",
+   "question_id": "MA2024-11622",
+   "label": "Rideshare driver unions",
+   "real": 52.22,
+   "flashpoint_raw": 64.0,
+   "claude_raw": 53.0,
+   "flashpoint_pulse": 55.28637496564599,
+   "claude_pulse": 42.93542468020671
+  },
+  {
+   "town": "Otis",
+   "question_id": "MA2024-11623",
+   "label": "Legalize natural psychedelics",
+   "real": 40.76,
+   "flashpoint_raw": 34.0,
+   "claude_raw": 34.0,
+   "flashpoint_pulse": 17.12666259688848,
+   "claude_pulse": 33.298872509767556
+  },
+  {
+   "town": "Otis",
+   "question_id": "MA2024-11624",
+   "label": "Raise tipped minimum wage",
+   "real": 35.63,
+   "flashpoint_raw": 66.0,
+   "claude_raw": 57.0,
+   "flashpoint_pulse": 39.39013774104683,
+   "claude_pulse": 38.738459019971614
+  },
+  {
+   "town": "Mount Washington",
+   "question_id": "MA2016-7295",
+   "label": "Extra slot parlor",
+   "real": 19.23,
+   "flashpoint_raw": 28.0,
+   "claude_raw": 15.0,
+   "flashpoint_pulse": 44.185376799393524,
+   "claude_pulse": 1.7896291390015264
+  },
+  {
+   "town": "Mount Washington",
+   "question_id": "MA2016-7294",
+   "label": "Expand charter schools",
+   "real": 50.0,
+   "flashpoint_raw": 53.0,
+   "claude_raw": 28.0,
+   "flashpoint_pulse": 38.408567618321854,
+   "claude_pulse": 16.295281065914104
+  },
+  {
+   "town": "Mount Washington",
+   "question_id": "MA2016-7296",
+   "label": "Cage-free farm animals",
+   "real": 71.43,
+   "flashpoint_raw": 91.0,
+   "claude_raw": 89.0,
+   "flashpoint_pulse": 83.68558860684718,
+   "claude_pulse": 83.69462757428954
+  },
+  {
+   "town": "Mount Washington",
+   "question_id": "MA2016-7297",
+   "label": "Legalize recreational marijuana",
+   "real": 66.67,
+   "flashpoint_raw": 80.0,
+   "claude_raw": 80.0,
+   "flashpoint_pulse": 59.751099502755494,
+   "claude_pulse": 66.13968150672409
+  },
+  {
+   "town": "Mount Washington",
+   "question_id": "MA2018-7303",
+   "label": "Nurse-patient limits",
+   "real": 23.16,
+   "flashpoint_raw": 92.0,
+   "claude_raw": 89.0,
+   "flashpoint_pulse": 29.73026419336705,
+   "claude_pulse": 38.75882697092328
+  },
+  {
+   "town": "Mount Washington",
+   "question_id": "MA2018-7304",
+   "label": "Overturn Citizens United commission",
+   "real": 82.22,
+   "flashpoint_raw": 72.0,
+   "claude_raw": 78.0,
+   "flashpoint_pulse": 76.97785884728343,
+   "claude_pulse": 77.30133169732655
+  },
+  {
+   "town": "Mount Washington",
+   "question_id": "MA2018-7305",
+   "label": "Keep transgender protections",
+   "real": 86.81,
+   "flashpoint_raw": 85.0,
+   "claude_raw": 87.0,
+   "flashpoint_pulse": 76.37758322304794,
+   "claude_pulse": 83.74469466092452
+  },
+  {
+   "town": "Mount Washington",
+   "question_id": "MA2020-7343",
+   "label": "Auto right-to-repair",
+   "real": 77.05,
+   "flashpoint_raw": 93.0,
+   "claude_raw": 100.0,
+   "flashpoint_pulse": 67.92327620838601,
+   "claude_pulse": 67.85683923842474
+  },
+  {
+   "town": "Mount Washington",
+   "question_id": "MA2020-7344",
+   "label": "Ranked-choice voting",
+   "real": 61.16,
+   "flashpoint_raw": 51.0,
+   "claude_raw": 70.0,
+   "flashpoint_pulse": 36.2467390544132,
+   "claude_pulse": 59.188285574405995
+  },
+  {
+   "town": "Mount Washington",
+   "question_id": "MA2022-7390",
+   "label": "Millionaires tax",
+   "real": 77.78,
+   "flashpoint_raw": 72.0,
+   "claude_raw": 67.0,
+   "flashpoint_pulse": 74.68627007464374,
+   "claude_pulse": 76.89774202676622
+  },
+  {
+   "town": "Mount Washington",
+   "question_id": "MA2022-7391",
+   "label": "Dental insurance rules",
+   "real": 82.98,
+   "flashpoint_raw": 94.0,
+   "claude_raw": 83.0,
+   "flashpoint_pulse": 81.57070381194568,
+   "claude_pulse": 72.31564290801529
+  },
+  {
+   "town": "Mount Washington",
+   "question_id": "MA2022-7392",
+   "label": "Liquor license changes",
+   "real": 35.35,
+   "flashpoint_raw": 37.0,
+   "claude_raw": 57.0,
+   "flashpoint_pulse": 43.75941262173145,
+   "claude_pulse": 42.825890589346685
+  },
+  {
+   "town": "Mount Washington",
+   "question_id": "MA2022-7393",
+   "label": "Licenses regardless of immigration status",
+   "real": 69.07,
+   "flashpoint_raw": 57.0,
+   "claude_raw": 80.0,
+   "flashpoint_pulse": 66.43469917597923,
+   "claude_pulse": 83.96836147259445
+  },
+  {
+   "town": "Mount Washington",
+   "question_id": "MA2024-11620",
+   "label": "Auditor can audit Legislature",
+   "real": 70.75,
+   "flashpoint_raw": 96.0,
+   "claude_raw": 100.0,
+   "flashpoint_pulse": 72.15819510323985,
+   "claude_pulse": 70.33333333333331
+  },
+  {
+   "town": "Mount Washington",
+   "question_id": "MA2024-11621",
+   "label": "Drop MCAS graduation requirement",
+   "real": 44.14,
+   "flashpoint_raw": 46.0,
+   "claude_raw": 74.0,
+   "flashpoint_pulse": 61.33959699344315,
+   "claude_pulse": 78.44968756733465
+  },
+  {
+   "town": "Mount Washington",
+   "question_id": "MA2024-11622",
+   "label": "Rideshare driver unions",
+   "real": 70.0,
+   "flashpoint_raw": 64.0,
+   "claude_raw": 76.0,
+   "flashpoint_pulse": 53.72389675270608,
+   "claude_pulse": 64.73694214849415
+  },
+  {
+   "town": "Mount Washington",
+   "question_id": "MA2024-11623",
+   "label": "Legalize natural psychedelics",
+   "real": 59.65,
+   "flashpoint_raw": 53.0,
+   "claude_raw": 40.0,
+   "flashpoint_pulse": 39.7458434876794,
+   "claude_pulse": 42.48730302844128
+  },
+  {
+   "town": "Mount Washington",
+   "question_id": "MA2024-11624",
+   "label": "Raise tipped minimum wage",
+   "real": 56.25,
+   "flashpoint_raw": 75.0,
+   "claude_raw": 77.0,
+   "flashpoint_pulse": 40.900779779510614,
+   "claude_pulse": 51.2978236737018
+  }
+ ],
+ "questions": [
+  {
+   "label": "Extra slot parlor",
+   "real": 34.955,
+   "flashpoint_raw": 21.587962962962962,
+   "claude_raw": 38.91581632653061
+  },
+  {
+   "label": "Expand charter schools",
+   "real": 35.62625,
+   "flashpoint_raw": 47.375,
+   "claude_raw": 41.871948779511804
+  },
+  {
+   "label": "Cage-free farm animals",
+   "real": 77.605,
+   "flashpoint_raw": 85.875,
+   "claude_raw": 82.1109443777511
+  },
+  {
+   "label": "Legalize recreational marijuana",
+   "real": 60.301249999999996,
+   "flashpoint_raw": 78.0,
+   "claude_raw": 74.88485394157664
+  },
+  {
+   "label": "Nurse-patient limits",
+   "real": 27.00875,
+   "flashpoint_raw": 90.875,
+   "claude_raw": 77.86534613845538
+  },
+  {
+   "label": "Overturn Citizens United commission",
+   "real": 77.67750000000001,
+   "flashpoint_raw": 70.125,
+   "claude_raw": 76.49279711884753
+  },
+  {
+   "label": "Keep transgender protections",
+   "real": 76.6,
+   "flashpoint_raw": 84.625,
+   "claude_raw": 79.62515006002401
+  },
+  {
+   "label": "Auto right-to-repair",
+   "real": 74.06125,
+   "flashpoint_raw": 94.36479591836735,
+   "claude_raw": 99.50735294117646
+  },
+  {
+   "label": "Ranked-choice voting",
+   "real": 49.0225,
+   "flashpoint_raw": 58.625,
+   "claude_raw": 61.01295518207283
+  },
+  {
+   "label": "Millionaires tax",
+   "real": 67.86125,
+   "flashpoint_raw": 69.25,
+   "claude_raw": 61.21913765506203
+  },
+  {
+   "label": "Dental insurance rules",
+   "real": 78.01125,
+   "flashpoint_raw": 90.25,
+   "claude_raw": 83.62114845938375
+  },
+  {
+   "label": "Liquor license changes",
+   "real": 45.36,
+   "flashpoint_raw": 43.875,
+   "claude_raw": 57.38660464185674
+  },
+  {
+   "label": "Licenses regardless of immigration status",
+   "real": 63.11125,
+   "flashpoint_raw": 59.125,
+   "claude_raw": 64.74079631852742
+  },
+  {
+   "label": "Auditor can audit Legislature",
+   "real": 66.95375,
+   "flashpoint_raw": 94.125,
+   "claude_raw": 100.0
+  },
+  {
+   "label": "Drop MCAS graduation requirement",
+   "real": 61.7175,
+   "flashpoint_raw": 49.125,
+   "claude_raw": 66.36844737895159
+  },
+  {
+   "label": "Rideshare driver unions",
+   "real": 62.53875,
+   "flashpoint_raw": 67.25,
+   "claude_raw": 67.48719487795118
+  },
+  {
+   "label": "Legalize natural psychedelics",
+   "real": 44.41625,
+   "flashpoint_raw": 52.75,
+   "claude_raw": 38.76890756302521
+  },
+  {
+   "label": "Raise tipped minimum wage",
+   "real": 43.40875,
+   "flashpoint_raw": 71.625,
+   "claude_raw": 64.23159263705482
+  }
+ ],
+ "panel_size": 50,
+ "flashpoint_model": "gpt-5.4-mini (per Flashpoint run metadata)",
+ "spent_usd": 5.81
+}

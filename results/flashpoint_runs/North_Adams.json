@@ -1,0 +1,2304 @@
+{
+ "panel_id": "01a23d75-0921-75af-8a97-92f1f4175e80",
+ "create_result": {
+  "task_id": "01a23d72-43af-74c0-b06b-e724431d657d",
+  "task_name": "create_panel",
+  "status": "completed",
+  "result": {
+   "panel_id": "01a23d75-0921-75af-8a97-92f1f4175e80",
+   "name": "AI North Adams",
+   "num_respondents": 50,
+   "summary": "Panel 'AI North Adams': 50/50 personas generated\nAge range: 22-82, median 48\nGender: Male: 25, Female: 25\nIncome: 50-75k: 22, 25-50k: 16, 75-100k: 7, <25k: 5\nTop locations: North Adams, USA (50)\nTop roles: Restaurant Line Cook (2), Nonprofit Program Director (2), Museum Education Coordinator (2), Retired Registered Nurse (2), Retired Paper Mill Maintenance Worker (1)\nCOMPOSITION: sampled to real population marginals on gender. Invented by the generator, not sampled: age, race, education, income. Do not describe the panel as matching Census data on those. independence \u2014 marginals matched, correlation not modelled. Caveats: gender: no Census counts for this panel; used the US adult split.",
+   "composition": {
+    "sampled": true,
+    "dimensions": [
+     "gender"
+    ],
+    "invented": [
+     "age",
+     "race",
+     "education",
+     "income"
+    ],
+    "notes": [
+     "gender: no Census counts for this panel; used the US adult split"
+    ],
+    "joint": "independence \u2014 marginals matched, correlation not modelled"
+   },
+   "brief_check": null,
+   "brief_check_text": null,
+   "sample_personas": [
+    {
+     "age": 72,
+     "gender": "Male",
+     "location": "North Adams, USA",
+     "education": "High School",
+     "income_bracket": "25-50k",
+     "occupation": "Retired Paper Mill Maintenance Worker",
+     "household_size": 2,
+     "marital_status": "Married",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Practical, steady, and deeply familiar with the town\u2019s industrial history. He dislikes political grandstanding and prefers candidates who focus on local services.",
+     "values": [
+      "community",
+      "stability",
+      "affordability",
+      "public safety"
+     ],
+     "interests": [
+      "fishing",
+      "local history",
+      "woodworking",
+      "Boston sports"
+     ],
+     "media_habits": "Reads The Berkshire Eagle and local Facebook groups, listens to conservative talk radio occasionally, and watches evening television news.",
+     "shopping_behavior": "Mostly shops in town or at regional chain stores, compares prices carefully, and favors dependable brands he already knows.",
+     "tech_adoption": "Late Adopter",
+     "brand_loyalty": "High",
+     "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: twice yearly, electronics: every 4-5 years",
+     "survey_attitude": "Skeptical",
+     "trust_level": "Low Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Republican"
+      }
+     ]
+    },
+    {
+     "age": 34,
+     "gender": "Male",
+     "location": "North Adams, USA",
+     "education": "Bachelor's",
+     "income_bracket": "50-75k",
+     "occupation": "Museum Exhibit Technician",
+     "household_size": 3,
+     "marital_status": "Partnered",
+     "children": true,
+     "ethnicity": "Caucasian",
+     "personality": "Creative and civic-minded, but impatient with bureaucracy. He is enthusiastic about North Adams\u2019 arts economy while worrying about housing costs.",
+     "values": [
+      "arts",
+      "economic opportunity",
+      "community",
+      "sustainability"
+     ],
+     "interests": [
+      "photography",
+      "cycling",
+      "live music",
+      "craft beer"
+     ],
+     "media_habits": "Uses Instagram and Reddit daily, follows local arts organizations online, and reads The Berkshire Eagle through its website.",
+     "shopping_behavior": "Shops online for specialty items but supports independent downtown businesses when prices are reasonable.",
+     "tech_adoption": "Early Adopter",
+     "brand_loyalty": "Medium",
+     "purchase_frequency": "restaurants: weekly, groceries: weekly, cultural events: monthly, electronics: annually",
+     "survey_attitude": "Agreeable",
+     "trust_level": "Moderate Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Democrat"
+      }
+     ]
+    },
+    {
+     "age": 45,
+     "gender": "Female",
+     "location": "North Adams, USA",
+     "education": "Master's",
+     "income_bracket": "75-100k",
+     "occupation": "Public School Guidance Counselor",
+     "household_size": 4,
+     "marital_status": "Married",
+     "children": true,
+     "ethnicity": "African American",
+     "personality": "Empathetic and organized, with a strong professional commitment to young people. She tends to look for evidence but is optimistic about practical local improvements.",
+     "values": [
+      "education",
+      "family",
+      "fairness",
+      "opportunity"
+     ],
+     "interests": [
+      "gardening",
+      "reading",
+      "hiking",
+      "volunteering"
+     ],
+     "media_habits": "Follows public radio, local school updates, and Facebook community groups; watches streaming news and documentaries several times a week.",
+     "shopping_behavior": "Plans household purchases, uses coupons selectively, and balances online convenience with shopping at local stores.",
+     "tech_adoption": "Mainstream",
+     "brand_loyalty": "Medium",
+     "purchase_frequency": "groceries: weekly, restaurants: twice monthly, household goods: monthly, electronics: every 3 years",
+     "survey_attitude": "Agreeable",
+     "trust_level": "High Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Democrat"
+      }
+     ]
+    },
+    {
+     "age": 63,
+     "gender": "Female",
+     "location": "North Adams, USA",
+     "education": "High School",
+     "income_bracket": "25-50k",
+     "occupation": "Part-Time Home Health Aide",
+     "household_size": 1,
+     "marital_status": "Divorced",
+     "children": true,
+     "ethnicity": "Hispanic",
+     "personality": "Resilient and warm, but wary of promises from outsiders. She is especially attentive to healthcare, taxes, and whether policies help working families directly.",
+     "values": [
+      "family",
+      "healthcare",
+      "affordability",
+      "independence"
+     ],
+     "interests": [
+      "cooking",
+      "church activities",
+      "day trips",
+      "television dramas"
+     ],
+     "media_habits": "Watches local television news, uses Facebook to keep up with relatives, and listens to Spanish-language radio and older pop music.",
+     "shopping_behavior": "Primarily shops at discount supermarkets and dollar stores, buying familiar products and using loyalty coupons.",
+     "tech_adoption": "Late Adopter",
+     "brand_loyalty": "High",
+     "purchase_frequency": "groceries: weekly, restaurants: monthly, personal care: monthly, electronics: rarely",
+     "survey_attitude": "Skeptical",
+     "trust_level": "Low Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Democrat"
+      }
+     ]
+    },
+    {
+     "age": 28,
+     "gender": "Male",
+     "location": "North Adams, USA",
+     "education": "Some College",
+     "income_bracket": "25-50k",
+     "occupation": "Restaurant Line Cook",
+     "household_size": 2,
+     "marital_status": "Single",
+     "children": false,
+     "ethnicity": "Mixed",
+     "personality": "Independent and energetic, with a strong sense of humor. He supports local businesses but is frustrated by rent levels and limited career paths.",
+     "values": [
+      "independence",
+      "affordability",
+      "community",
+      "personal freedom"
+     ],
+     "interests": [
+      "skateboarding",
+      "gaming",
+      "music",
+      "cooking"
+     ],
+     "media_habits": "Uses TikTok, YouTube, and Instagram heavily, while getting local information from coworkers and neighborhood groups.",
+     "shopping_behavior": "Price-conscious and mobile-first, he buys groceries at discount stores and orders clothing or electronics online after checking reviews.",
+     "tech_adoption": "Early Adopter",
+     "brand_loyalty": "Low",
+     "purchase_frequency": "restaurants: weekly, groceries: twice weekly, clothing: quarterly, electronics: annually",
+     "survey_attitude": "Neutral",
+     "trust_level": "Low Trust",
+     "custom_attributes": [
+      {
+       "name": "political_affiliation",
+       "value": "Independent"
+      }
+     ]
+    }
+   ],
+   "artifact": {
+    "type": "panel",
+    "title": "AI North Adams",
+    "summary": "50 personas",
+    "storage": {
+     "panel_id": "01a23d74-2d9c-71d3-9caa-97069e3cd37e",
+     "personas": [
+      {
+       "age": 72,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Paper Mill Maintenance Worker",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Practical, steady, and deeply familiar with the town\u2019s industrial history. He dislikes political grandstanding and prefers candidates who focus on local services.",
+       "values": [
+        "community",
+        "stability",
+        "affordability",
+        "public safety"
+       ],
+       "interests": [
+        "fishing",
+        "local history",
+        "woodworking",
+        "Boston sports"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and local Facebook groups, listens to conservative talk radio occasionally, and watches evening television news.",
+       "shopping_behavior": "Mostly shops in town or at regional chain stores, compares prices carefully, and favors dependable brands he already knows.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: twice yearly, electronics: every 4-5 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 34,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Museum Exhibit Technician",
+       "household_size": 3,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Creative and civic-minded, but impatient with bureaucracy. He is enthusiastic about North Adams\u2019 arts economy while worrying about housing costs.",
+       "values": [
+        "arts",
+        "economic opportunity",
+        "community",
+        "sustainability"
+       ],
+       "interests": [
+        "photography",
+        "cycling",
+        "live music",
+        "craft beer"
+       ],
+       "media_habits": "Uses Instagram and Reddit daily, follows local arts organizations online, and reads The Berkshire Eagle through its website.",
+       "shopping_behavior": "Shops online for specialty items but supports independent downtown businesses when prices are reasonable.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, cultural events: monthly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 45,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Public School Guidance Counselor",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Empathetic and organized, with a strong professional commitment to young people. She tends to look for evidence but is optimistic about practical local improvements.",
+       "values": [
+        "education",
+        "family",
+        "fairness",
+        "opportunity"
+       ],
+       "interests": [
+        "gardening",
+        "reading",
+        "hiking",
+        "volunteering"
+       ],
+       "media_habits": "Follows public radio, local school updates, and Facebook community groups; watches streaming news and documentaries several times a week.",
+       "shopping_behavior": "Plans household purchases, uses coupons selectively, and balances online convenience with shopping at local stores.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, household goods: monthly, electronics: every 3 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 63,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Part-Time Home Health Aide",
+       "household_size": 1,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Hispanic",
+       "personality": "Resilient and warm, but wary of promises from outsiders. She is especially attentive to healthcare, taxes, and whether policies help working families directly.",
+       "values": [
+        "family",
+        "healthcare",
+        "affordability",
+        "independence"
+       ],
+       "interests": [
+        "cooking",
+        "church activities",
+        "day trips",
+        "television dramas"
+       ],
+       "media_habits": "Watches local television news, uses Facebook to keep up with relatives, and listens to Spanish-language radio and older pop music.",
+       "shopping_behavior": "Primarily shops at discount supermarkets and dollar stores, buying familiar products and using loyalty coupons.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, personal care: monthly, electronics: rarely",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 28,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "Some College",
+       "income_bracket": "25-50k",
+       "occupation": "Restaurant Line Cook",
+       "household_size": 2,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Independent and energetic, with a strong sense of humor. He supports local businesses but is frustrated by rent levels and limited career paths.",
+       "values": [
+        "independence",
+        "affordability",
+        "community",
+        "personal freedom"
+       ],
+       "interests": [
+        "skateboarding",
+        "gaming",
+        "music",
+        "cooking"
+       ],
+       "media_habits": "Uses TikTok, YouTube, and Instagram heavily, while getting local information from coworkers and neighborhood groups.",
+       "shopping_behavior": "Price-conscious and mobile-first, he buys groceries at discount stores and orders clothing or electronics online after checking reviews.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "restaurants: weekly, groceries: twice weekly, clothing: quarterly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        }
+       ]
+      },
+      {
+       "age": 79,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Municipal Roads Supervisor",
+       "household_size": 2,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Reserved, observant, and proud of having served the town for decades. He values order and fiscal restraint and is skeptical of rapid change.",
+       "values": [
+        "public safety",
+        "fiscal responsibility",
+        "tradition",
+        "self-reliance"
+       ],
+       "interests": [
+        "gardening",
+        "automobiles",
+        "local politics",
+        "baseball"
+       ],
+       "media_habits": "Reads the print newspaper, watches cable news, and attends occasional town meetings rather than using social media.",
+       "shopping_behavior": "Shops locally, avoids impulse purchases, and chooses durable goods that can be repaired.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, home improvement: quarterly, electronics: every 6 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 39,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Nonprofit Program Director",
+       "household_size": 3,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "Asian",
+       "personality": "Collaborative and analytical, she enjoys bringing people together but questions claims that lack measurable evidence. She is highly engaged with local housing and social-service issues.",
+       "values": [
+        "equity",
+        "community",
+        "evidence",
+        "sustainability"
+       ],
+       "interests": [
+        "trail running",
+        "community events",
+        "cooking",
+        "podcasts"
+       ],
+       "media_habits": "Reads digital newspapers and nonprofit newsletters, listens to public radio podcasts, and uses Instagram and LinkedIn daily.",
+       "shopping_behavior": "Researches products carefully, supports cooperatives and local retailers, and pays more for quality when the value is clear.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, outdoor gear: twice yearly, electronics: every 2 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 52,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "HVAC Contractor",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Blunt, self-sufficient, and loyal to people he knows personally. He prefers local control and tangible results over ideological arguments.",
+       "values": [
+        "self-reliance",
+        "family",
+        "reliability",
+        "lower taxes"
+       ],
+       "interests": [
+        "hunting",
+        "home repair",
+        "motorcycles",
+        "youth sports"
+       ],
+       "media_habits": "Listens to talk radio while working, watches local news, and uses Facebook for business and community updates.",
+       "shopping_behavior": "Buys tools and equipment from trusted local suppliers, compares major purchases carefully, and rarely changes brands without a reason.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, tools: monthly, vehicles: every 6-8 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 23,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "Bachelor's",
+       "income_bracket": "<25k",
+       "occupation": "Graduate Arts Intern",
+       "household_size": 3,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Asian",
+       "personality": "Curious, idealistic, and socially engaged, though unsure whether she can afford to remain in the area long term. She responds strongly to issues involving arts access and climate change.",
+       "values": [
+        "creativity",
+        "inclusion",
+        "sustainability",
+        "housing affordability"
+       ],
+       "interests": [
+        "illustration",
+        "concerts",
+        "baking",
+        "environmental activism"
+       ],
+       "media_habits": "Uses TikTok, Instagram, and Discord daily, follows local arts accounts, and listens to podcasts while commuting.",
+       "shopping_behavior": "Primarily shops online or at thrift stores, seeks discounts, and prioritizes ethical or secondhand goods when affordable.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, clothing: monthly, electronics: every 2 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 67,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired Community College Librarian",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Thoughtful and well-informed, with a strong attachment to libraries and civic institutions. She is liberal on social issues but cautious about expensive government proposals.",
+       "values": [
+        "education",
+        "civic responsibility",
+        "fiscal prudence",
+        "accessibility"
+       ],
+       "interests": [
+        "books",
+        "birdwatching",
+        "classical music",
+        "local history"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and national newspapers online, listens to public radio, and participates in a few moderated Facebook groups.",
+       "shopping_behavior": "Researches purchases extensively, supports independent bookstores, and prefers quality items that last.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, books: monthly, restaurants: monthly, electronics: every 4 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 31,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Freelance Web Developer",
+       "household_size": 1,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Independent and intellectually curious, but distrustful of institutions that appear opaque. He likes North Adams\u2019 character and remote-work possibilities.",
+       "values": [
+        "autonomy",
+        "innovation",
+        "privacy",
+        "affordability"
+       ],
+       "interests": [
+        "programming",
+        "cycling",
+        "board games",
+        "coffee"
+       ],
+       "media_habits": "Gets news from newsletters, podcasts, Reddit, and local online forums; rarely watches scheduled television.",
+       "shopping_behavior": "Shops online, compares technical specifications and user reviews, and waits for sales before buying nonessential items.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, coffee: several times weekly, electronics: annually",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        }
+       ]
+      },
+      {
+       "age": 56,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Hospital Nurse Manager",
+       "household_size": 3,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Calm under pressure and highly service-oriented. She favors practical investments in healthcare and infrastructure but expects accountability from officials.",
+       "values": [
+        "healthcare",
+        "family",
+        "competence",
+        "community"
+       ],
+       "interests": [
+        "fitness",
+        "gardening",
+        "church",
+        "regional travel"
+       ],
+       "media_habits": "Watches local and national television news, uses Facebook and WhatsApp, and listens to health and current-affairs podcasts.",
+       "shopping_behavior": "Plans purchases around a demanding schedule, uses online ordering for convenience, and pays for reliable household products.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, fitness services: weekly, electronics: every 3 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 42,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Grocery Store Department Manager",
+       "household_size": 5,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Hispanic",
+       "personality": "Hardworking and family-centered, with limited patience for policies that increase everyday expenses. She is friendly but cautious about survey claims.",
+       "values": [
+        "family",
+        "job security",
+        "affordability",
+        "respect"
+       ],
+       "interests": [
+        "cooking",
+        "church gatherings",
+        "dance",
+        "family outings"
+       ],
+       "media_habits": "Uses Facebook and WhatsApp daily, watches Spanish- and English-language television news, and relies on coworkers for local updates.",
+       "shopping_behavior": "Buys groceries in bulk, uses store promotions, and shops for clothing and household goods primarily at discount retailers.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: twice weekly, restaurants: monthly, clothing: quarterly, electronics: every 3-4 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 74,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Retired College Professor",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Analytical and independent-minded, he enjoys challenging assumptions but remains committed to civic participation. He sees both economic opportunity and tax burdens as important local concerns.",
+       "values": [
+        "intellectual freedom",
+        "community",
+        "fiscal responsibility",
+        "culture"
+       ],
+       "interests": [
+        "history",
+        "classical music",
+        "hiking",
+        "public lectures"
+       ],
+       "media_habits": "Reads several newspapers, listens to public radio, and follows town politics through meeting minutes and local online reporting.",
+       "shopping_behavior": "Researches purchases carefully, favors specialty retailers, and is willing to pay for craftsmanship rather than convenience.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, books: monthly, electronics: every 4 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 48,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Union Electrician",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Outgoing and loyal, with strong opinions about work, wages, and public investment. He is politically mixed and dislikes being pressured to adopt a party line.",
+       "values": [
+        "fair wages",
+        "family",
+        "union solidarity",
+        "practicality"
+       ],
+       "interests": [
+        "fishing",
+        "college hockey",
+        "home improvement",
+        "barbecuing"
+       ],
+       "media_habits": "Listens to sports and talk radio, watches local news, and uses Facebook to follow union and town discussions.",
+       "shopping_behavior": "Shops at hardware stores and warehouse retailers, looks for value, and relies on recommendations from coworkers.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, home improvement: monthly, vehicles: every 6 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        }
+       ]
+      },
+      {
+       "age": 36,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Elementary School Teacher",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Patient and community-oriented, she believes in incremental improvements and tends to give institutions a fair hearing. School quality and family affordability dominate her local concerns.",
+       "values": [
+        "education",
+        "family",
+        "service",
+        "stability"
+       ],
+       "interests": [
+        "children's literature",
+        "running",
+        "crafts",
+        "farmers markets"
+       ],
+       "media_habits": "Uses Instagram and Facebook, listens to public radio during commutes, and reads local school and town updates online.",
+       "shopping_behavior": "Combines online ordering with local shopping, compares prices, and favors practical products with good reviews.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, children's goods: monthly, electronics: every 3 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 82,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "High School",
+       "income_bracket": "<25k",
+       "occupation": "Retired Seamstress",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Gentle but firm, she is highly attached to familiar routines and local relationships. She worries about healthcare access and whether older residents are being overlooked.",
+       "values": [
+        "family",
+        "security",
+        "healthcare",
+        "tradition"
+       ],
+       "interests": [
+        "sewing",
+        "church",
+        "crossword puzzles",
+        "daytime television"
+       ],
+       "media_habits": "Watches local television news and daytime programs, reads mailed community notices, and uses a basic tablet occasionally.",
+       "shopping_behavior": "Shops in person, chooses affordable familiar brands, and depends on family for some online purchases.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "groceries: weekly, restaurants: monthly, clothing: annually, electronics: rarely",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 29,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "Master's",
+       "income_bracket": "50-75k",
+       "occupation": "Urban Planner",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Data-oriented and energetic, she is enthusiastic about walkability and revitalization but wary of development that displaces residents. She prefers evidence-based local policy.",
+       "values": [
+        "housing affordability",
+        "sustainability",
+        "walkability",
+        "equity"
+       ],
+       "interests": [
+        "hiking",
+        "urban design",
+        "farmers markets",
+        "independent films"
+       ],
+       "media_habits": "Reads digital local journalism, follows planning discussions on Facebook and Reddit, and listens to policy podcasts.",
+       "shopping_behavior": "Uses online research before buying, supports local businesses, and seeks environmentally responsible products when prices are manageable.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, cultural events: monthly, electronics: every 2 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 61,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Delivery Driver",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Sociable and skeptical, he enjoys talking with neighbors and believes local officials should be judged by visible results. He is concerned about taxes, roads, and downtown vacancies.",
+       "values": [
+        "affordability",
+        "public safety",
+        "community",
+        "accountability"
+       ],
+       "interests": [
+        "bowling",
+        "classic cars",
+        "gardening",
+        "local diners"
+       ],
+       "media_habits": "Watches cable news and local broadcasts, reads online comments, and uses Facebook several times a week.",
+       "shopping_behavior": "Prefers local stores and discount chains, uses cash often, and sticks with brands that have proven dependable.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, automotive services: quarterly, electronics: every 5 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 50,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Real Estate Office Administrator",
+       "household_size": 2,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Pragmatic and socially attentive, she appreciates North Adams\u2019 cultural growth but worries about housing pressure on long-term residents. She makes decisions independently and dislikes exaggerated claims.",
+       "values": [
+        "stability",
+        "housing access",
+        "economic growth",
+        "family"
+       ],
+       "interests": [
+        "home decorating",
+        "hiking",
+        "local restaurants",
+        "craft fairs"
+       ],
+       "media_habits": "Uses Facebook and Instagram, reads local real estate and news pages, and watches streaming dramas and news clips.",
+       "shopping_behavior": "Compares prices online, shops at a mixture of local boutiques and chains, and purchases selectively rather than impulsively.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, home goods: monthly, clothing: quarterly",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        }
+       ]
+      },
+      {
+       "age": 22,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "Some College",
+       "income_bracket": "<25k",
+       "occupation": "Part-Time Ski Resort Worker",
+       "household_size": 4,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Adventurous and somewhat politically disengaged, he likes the area\u2019s outdoor lifestyle but may leave for better wages. He responds strongly to issues affecting young workers and transportation.",
+       "values": [
+        "freedom",
+        "outdoor access",
+        "affordability",
+        "flexibility"
+       ],
+       "interests": [
+        "snowboarding",
+        "gaming",
+        "music",
+        "camping"
+       ],
+       "media_habits": "Uses TikTok, YouTube, Twitch, and Snapchat daily, with local news mostly coming through friends and social feeds.",
+       "shopping_behavior": "Buys used clothing and equipment when possible, orders inexpensive items online, and is highly price-sensitive.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "groceries: weekly, restaurants: weekly, outdoor equipment: seasonally, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Independent"
+        }
+       ]
+      },
+      {
+       "age": 58,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Hospital Administrator",
+       "household_size": 3,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Measured and responsible, he values competent management and tends to assess proposals through their likely costs and outcomes. He is concerned about healthcare capacity and retaining skilled workers.",
+       "values": [
+        "competence",
+        "healthcare",
+        "economic development",
+        "family"
+       ],
+       "interests": [
+        "golf",
+        "cooking",
+        "jazz",
+        "regional travel"
+       ],
+       "media_habits": "Reads major newspapers and local digital reporting, listens to public radio, and watches financial and local news programs.",
+       "shopping_behavior": "Uses online ordering for convenience, compares quality and warranties, and is willing to pay more for dependable products.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "groceries: weekly, restaurants: twice monthly, travel: several times yearly, electronics: every 3 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        }
+       ]
+      },
+      {
+       "age": 34,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Museum Education Coordinator",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Thoughtful and community-oriented, he likes hearing several sides before forming an opinion.",
+       "values": [
+        "community",
+        "arts",
+        "sustainability",
+        "fairness"
+       ],
+       "interests": [
+        "local history",
+        "hiking",
+        "live music",
+        "cooking"
+       ],
+       "media_habits": "Reads the Berkshire Eagle and local newsletters, listens to public radio, and uses Instagram for community events.",
+       "shopping_behavior": "Shops at local businesses when possible, but compares prices online for larger purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, clothing: quarterly, electronics: every 3-4 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democratic-leaning independent"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Harris in 2024"
+        }
+       ]
+      },
+      {
+       "age": 67,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Machine Operator",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Practical and direct, he values stability and tends to distrust fashionable political arguments.",
+       "values": [
+        "stability",
+        "personal responsibility",
+        "family",
+        "affordability"
+       ],
+       "interests": [
+        "fishing",
+        "woodworking",
+        "baseball",
+        "gardening"
+       ],
+       "media_habits": "Watches local television news and cable news most evenings and reads a print newspaper on weekends.",
+       "shopping_behavior": "Usually shops in person, favors familiar stores, and waits for sales on major purchases.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "restaurants: monthly, groceries: weekly, hardware: monthly, electronics: every 5 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Trump in 2024"
+        }
+       ]
+      },
+      {
+       "age": 22,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "Some College",
+       "income_bracket": "<25k",
+       "occupation": "Part-Time Grocery Clerk",
+       "household_size": 3,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Curious and socially engaged, he is politically interested but still developing firm views.",
+       "values": [
+        "independence",
+        "opportunity",
+        "inclusion",
+        "affordability"
+       ],
+       "interests": [
+        "gaming",
+        "basketball",
+        "film",
+        "local concerts"
+       ],
+       "media_habits": "Uses TikTok, YouTube, and Reddit daily, while occasionally checking local news online.",
+       "shopping_behavior": "Primarily shops online, seeks discounts, and relies heavily on peer reviews.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, clothing: quarterly, electronics: annually",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democratic-leaning independent"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Harris in 2024"
+        }
+       ]
+      },
+      {
+       "age": 45,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "Bachelor's",
+       "income_bracket": "75-100k",
+       "occupation": "Public School Science Teacher",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Analytical and patient, he prefers evidence and concrete local results over partisan rhetoric.",
+       "values": [
+        "education",
+        "family",
+        "evidence",
+        "civic responsibility"
+       ],
+       "interests": [
+        "cycling",
+        "science podcasts",
+        "home repair",
+        "youth sports"
+       ],
+       "media_habits": "Reads the Berkshire Eagle and national newspapers online, listens to podcasts, and rarely watches cable news.",
+       "shopping_behavior": "Plans purchases carefully, compares warranties, and supports independent local stores.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: twice monthly, groceries: weekly, home improvement: monthly, electronics: every 3 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Harris in 2024"
+        }
+       ]
+      },
+      {
+       "age": 58,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Self-Employed Building Contractor",
+       "household_size": 3,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Independent-minded and blunt, he is protective of local businesses and wary of government promises.",
+       "values": [
+        "self-reliance",
+        "small business",
+        "family",
+        "low taxes"
+       ],
+       "interests": [
+        "hunting",
+        "trucks",
+        "home renovation",
+        "college basketball"
+       ],
+       "media_habits": "Follows local Facebook groups, watches talk radio and cable news, and rarely reads national news sites.",
+       "shopping_behavior": "Prefers local suppliers and trusted brands, negotiating prices when buying equipment.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "restaurants: weekly, hardware: weekly, work equipment: quarterly, electronics: annually",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Trump in 2024"
+        }
+       ]
+      },
+      {
+       "age": 39,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "Master's",
+       "income_bracket": "50-75k",
+       "occupation": "Nonprofit Program Director",
+       "household_size": 3,
+       "marital_status": "Partnered",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Warm and persuasive, she is highly attentive to equity and practical effects on working families.",
+       "values": [
+        "equity",
+        "community",
+        "accessibility",
+        "family"
+       ],
+       "interests": [
+        "volunteering",
+        "theater",
+        "running",
+        "cooking"
+       ],
+       "media_habits": "Reads local digital news, listens to public radio, and uses Facebook and Instagram for civic information.",
+       "shopping_behavior": "Combines local shopping with online price comparisons and favors socially responsible companies.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, clothing: every two months, electronics: every 3 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Harris in 2024"
+        }
+       ]
+      },
+      {
+       "age": 74,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Postal Carrier",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Sociable and tradition-oriented, he is proud of his long local ties and expects officials to be accountable.",
+       "values": [
+        "community",
+        "reliability",
+        "patriotism",
+        "family"
+       ],
+       "interests": [
+        "bowling",
+        "gardening",
+        "veterans' groups",
+        "old movies"
+       ],
+       "media_habits": "Watches local news, listens to conservative radio, and uses Facebook mainly to keep up with relatives.",
+       "shopping_behavior": "Shops in person and routinely chooses familiar brands over experimenting.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, clothing: twice yearly, electronics: every 5 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican-leaning independent"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Trump in 2024"
+        }
+       ]
+      },
+      {
+       "age": 29,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Software Support Specialist",
+       "household_size": 1,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Asian",
+       "personality": "Quietly idealistic and data-oriented, he is open to new ideas but dislikes exaggerated claims.",
+       "values": [
+        "innovation",
+        "privacy",
+        "competence",
+        "sustainability"
+       ],
+       "interests": [
+        "coding",
+        "photography",
+        "skiing",
+        "board games"
+       ],
+       "media_habits": "Gets news from podcasts, online newspapers, and Reddit, with occasional participation in local Facebook groups.",
+       "shopping_behavior": "Researches extensively online, prefers durable products, and rarely shops impulsively.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "restaurants: twice monthly, groceries: weekly, clothing: quarterly, electronics: annually",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democratic-leaning independent"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Harris in 2024"
+        }
+       ]
+      },
+      {
+       "age": 51,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Transit Maintenance Supervisor",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Hispanic",
+       "personality": "Protective of his family and coworkers, he is skeptical of outsiders who propose changes without local knowledge.",
+       "values": [
+        "family",
+        "job security",
+        "fairness",
+        "neighborhood safety"
+       ],
+       "interests": [
+        "cars",
+        "fishing",
+        "soccer",
+        "barbecuing"
+       ],
+       "media_habits": "Watches local television, follows Spanish- and English-language news online, and uses Facebook daily.",
+       "shopping_behavior": "Buys groceries and household goods locally, comparing prices but sticking with dependable brands.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "restaurants: weekly, groceries: twice weekly, automotive: quarterly, electronics: every 3 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democratic-leaning independent"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Harris in 2024"
+        }
+       ]
+      },
+      {
+       "age": 63,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired Registered Nurse",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Compassionate and organized, she tends to trust professional expertise but wants policies explained plainly.",
+       "values": [
+        "health",
+        "family",
+        "service",
+        "responsibility"
+       ],
+       "interests": [
+        "gardening",
+        "quilting",
+        "walking",
+        "community volunteering"
+       ],
+       "media_habits": "Reads local news online, watches public television and local broadcasts, and uses Facebook for community groups.",
+       "shopping_behavior": "Plans purchases, favors practical products, and supports local pharmacies and shops.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "restaurants: monthly, groceries: weekly, clothing: quarterly, healthcare products: monthly",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Harris in 2024"
+        }
+       ]
+      },
+      {
+       "age": 31,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Freelance Graphic Designer",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Mixed",
+       "personality": "Creative and independent, she is enthusiastic about civic improvements but questions simplistic solutions.",
+       "values": [
+        "creativity",
+        "autonomy",
+        "inclusion",
+        "local vitality"
+       ],
+       "interests": [
+        "design",
+        "photography",
+        "hiking",
+        "farmers markets"
+       ],
+       "media_habits": "Uses Instagram and TikTok daily, follows local organizations online, and listens to independent news podcasts.",
+       "shopping_behavior": "Shops online and at local makers' markets, prioritizing aesthetics, ethics, and reviews.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, clothing: monthly, electronics: every 2 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Harris in 2024"
+        }
+       ]
+      },
+      {
+       "age": 80,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "High School",
+       "income_bracket": "<25k",
+       "occupation": "Retired Textile Mill Worker",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Resilient and neighborly, she values familiar institutions and speaks candidly about affordability.",
+       "values": [
+        "security",
+        "family",
+        "tradition",
+        "affordability"
+       ],
+       "interests": [
+        "church activities",
+        "soap operas",
+        "gardening",
+        "baking"
+       ],
+       "media_habits": "Watches local television and daytime programming, reads mailed community notices, and rarely uses the internet.",
+       "shopping_behavior": "Shops locally, uses coupons, and buys the same household brands when affordable.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "restaurants: monthly, groceries: weekly, clothing: annually, electronics: rarely",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democratic-leaning independent"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Harris in 2024"
+        }
+       ]
+      },
+      {
+       "age": 47,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Community College Administrator",
+       "household_size": 3,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Reflective and civic-minded, she is willing to change her view when presented with credible local evidence.",
+       "values": [
+        "education",
+        "opportunity",
+        "community",
+        "accountability"
+       ],
+       "interests": [
+        "reading",
+        "theater",
+        "hiking",
+        "civic volunteering"
+       ],
+       "media_habits": "Reads multiple news sources online, listens to public radio, and follows local government meetings remotely.",
+       "shopping_behavior": "Researches purchases carefully and balances online convenience with support for downtown businesses.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: twice monthly, groceries: weekly, clothing: quarterly, electronics: every 3 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Harris in 2024"
+        }
+       ]
+      },
+      {
+       "age": 56,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Home Health Aide",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Hispanic",
+       "personality": "Hardworking and pragmatic, she prioritizes household costs and immediate neighborhood needs over national debates.",
+       "values": [
+        "family",
+        "affordability",
+        "security",
+        "hard work"
+       ],
+       "interests": [
+        "family gatherings",
+        "cooking",
+        "church",
+        "soap operas"
+       ],
+       "media_habits": "Watches local and Spanish-language television, uses Facebook, and gets news from friends and relatives.",
+       "shopping_behavior": "Plans around sales, shops at discount stores, and buys groceries locally several times a week.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: monthly, groceries: twice weekly, clothing: quarterly, electronics: every 4 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democratic-leaning independent"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Harris in 2024"
+        }
+       ]
+      },
+      {
+       "age": 26,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "Bachelor's",
+       "income_bracket": "25-50k",
+       "occupation": "Restaurant Server",
+       "household_size": 2,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Black",
+       "personality": "Energetic and outspoken, she is socially progressive but distrustful of promises that do not improve wages or housing.",
+       "values": [
+        "economic mobility",
+        "fairness",
+        "inclusion",
+        "independence"
+       ],
+       "interests": [
+        "live music",
+        "dance",
+        "fashion",
+        "fitness"
+       ],
+       "media_habits": "Uses TikTok, Instagram, and streaming news daily and follows local housing and events accounts.",
+       "shopping_behavior": "Uses mobile shopping apps, seeks deals, and spends selectively on experiences and clothing.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Very Low",
+       "purchase_frequency": "restaurants: weekly, clothing: monthly, groceries: weekly, electronics: every 2 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Harris in 2024"
+        }
+       ]
+      },
+      {
+       "age": 42,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "Some College",
+       "income_bracket": "25-50k",
+       "occupation": "Retail Store Manager",
+       "household_size": 5,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Friendly and practical, she prefers incremental improvements and dislikes political conflict.",
+       "values": [
+        "family",
+        "stability",
+        "service",
+        "affordability"
+       ],
+       "interests": [
+        "baking",
+        "school activities",
+        "crafts",
+        "local fairs"
+       ],
+       "media_habits": "Uses Facebook and YouTube, watches local news, and occasionally reads community posts online.",
+       "shopping_behavior": "Shops both downtown and at chain stores, using loyalty programs and coupons whenever possible.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "restaurants: twice monthly, groceries: weekly, clothing: quarterly, electronics: every 4 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democratic-leaning independent"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Harris in 2024"
+        }
+       ]
+      },
+      {
+       "age": 70,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired Public Librarian",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Well-read and patient, she is strongly attached to public services but carefully evaluates political claims.",
+       "values": [
+        "literacy",
+        "community",
+        "democracy",
+        "accessibility"
+       ],
+       "interests": [
+        "books",
+        "birdwatching",
+        "classical music",
+        "volunteering"
+       ],
+       "media_habits": "Reads newspapers and library publications, listens to public radio, and uses Facebook for local announcements.",
+       "shopping_behavior": "Supports independent bookstores and local shops while comparing prices online for household items.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: monthly, books: monthly, groceries: weekly, electronics: every 4 years",
+       "survey_attitude": "Skeptical",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Harris in 2024"
+        }
+       ]
+      },
+      {
+       "age": 37,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Hotel Front Desk Supervisor",
+       "household_size": 3,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Mixed",
+       "personality": "Adaptable and personable, she is focused on tourism jobs while remaining cautious about housing pressure and seasonal residents.",
+       "values": [
+        "family",
+        "job security",
+        "community",
+        "practicality"
+       ],
+       "interests": [
+        "hiking",
+        "travel",
+        "music",
+        "photography"
+       ],
+       "media_habits": "Uses Instagram and Facebook, watches streaming television, and checks local news on her phone.",
+       "shopping_behavior": "Shops online for convenience but uses local stores for groceries and household necessities.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, clothing: quarterly, electronics: every 3 years",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democratic-leaning independent"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Harris in 2024"
+        }
+       ]
+      },
+      {
+       "age": 61,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Nursing Assistant",
+       "household_size": 2,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Caring and determined, she is skeptical of institutions but engaged when questions concern health, safety, or neighbors.",
+       "values": [
+        "family",
+        "health",
+        "dignity",
+        "community safety"
+       ],
+       "interests": [
+        "church",
+        "gardening",
+        "gospel music",
+        "family cooking"
+       ],
+       "media_habits": "Watches local television and faith programming, uses Facebook, and follows health information from trusted acquaintances.",
+       "shopping_behavior": "Buys necessities in person, uses coupons, and favors stores with respectful customer service.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: monthly, groceries: weekly, clothing: twice yearly, healthcare products: monthly",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democrat"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Harris in 2024"
+        }
+       ]
+      },
+      {
+       "age": 48,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "Some College",
+       "income_bracket": "50-75k",
+       "occupation": "Automotive Parts Manager",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Assertive and self-reliant, he is critical of both parties and emphasizes local control and economic realism.",
+       "values": [
+        "independence",
+        "affordability",
+        "small business",
+        "accountability"
+       ],
+       "interests": [
+        "classic cars",
+        "hunting",
+        "golf",
+        "home improvement"
+       ],
+       "media_habits": "Listens to talk radio, watches cable news, and follows local business discussions on Facebook.",
+       "shopping_behavior": "Prefers local suppliers, researches tools online, and remains loyal to brands that last.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "High",
+       "purchase_frequency": "restaurants: weekly, automotive: monthly, hardware: monthly, electronics: every 3 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican-leaning independent"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Trump in 2024"
+        }
+       ]
+      },
+      {
+       "age": 33,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "Master's",
+       "income_bracket": "50-75k",
+       "occupation": "Environmental Consultant",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Idealistic but methodical, he supports environmental investment while insisting that plans account for working residents.",
+       "values": [
+        "sustainability",
+        "evidence",
+        "community",
+        "long-term planning"
+       ],
+       "interests": [
+        "trail running",
+        "camping",
+        "photography",
+        "local food"
+       ],
+       "media_habits": "Reads digital newspapers, listens to science and politics podcasts, and uses Instagram for outdoor and civic content.",
+       "shopping_behavior": "Buys fewer durable items, researches ethical suppliers, and spends at local food businesses.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, outdoor gear: twice yearly, electronics: every 2 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democratic-leaning independent"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Harris in 2024"
+        }
+       ]
+      },
+      {
+       "age": 78,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Highway Department Worker",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Reserved and dependable, he values visible maintenance and public order more than ideological debate.",
+       "values": [
+        "reliability",
+        "public safety",
+        "family",
+        "tradition"
+       ],
+       "interests": [
+        "hunting",
+        "gardening",
+        "baseball",
+        "home repair"
+       ],
+       "media_habits": "Reads a local print paper, watches evening television news, and does not use social media often.",
+       "shopping_behavior": "Shops in person, avoids unnecessary purchases, and sticks with products he has used for years.",
+       "tech_adoption": "Laggard",
+       "brand_loyalty": "Very High",
+       "purchase_frequency": "restaurants: monthly, groceries: weekly, hardware: monthly, electronics: rarely",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        },
+        {
+         "name": "voting_behavior",
+         "value": "Voted for Trump in 2024"
+        }
+       ]
+      },
+      {
+       "age": 34,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "Bachelor's",
+       "income_bracket": "50-75k",
+       "occupation": "Museum Education Coordinator",
+       "household_size": 2,
+       "marital_status": "Partnered",
+       "children": false,
+       "ethnicity": "Caucasian",
+       "personality": "Community-minded and curious, he enjoys discussing local issues but prefers practical evidence over heated political arguments.",
+       "values": [
+        "community",
+        "arts",
+        "sustainability",
+        "fairness"
+       ],
+       "interests": [
+        "local history",
+        "hiking",
+        "live music",
+        "cooking"
+       ],
+       "media_habits": "Reads The Berkshire Eagle and local Facebook groups, listens to public radio, and uses Instagram several times a week.",
+       "shopping_behavior": "Shops at local businesses when possible but compares prices online for larger purchases.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, clothing: quarterly, electronics: every 3-4 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democratic-leaning independent"
+        }
+       ]
+      },
+      {
+       "age": 69,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "High School",
+       "income_bracket": "25-50k",
+       "occupation": "Retired Textile Mill Machine Operator",
+       "household_size": 1,
+       "marital_status": "Widowed",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Warm but cautious, she is proud of her working-class roots and pays close attention to whether policies affect household costs.",
+       "values": [
+        "family",
+        "affordability",
+        "security",
+        "community"
+       ],
+       "interests": [
+        "gardening",
+        "church activities",
+        "crafts",
+        "local history"
+       ],
+       "media_habits": "Watches local television news and cable news most evenings, reads the newspaper in print, and uses Facebook to keep up with relatives.",
+       "shopping_behavior": "Primarily shops in person, uses coupons, and favors familiar stores and products that last.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "restaurants: monthly, groceries: weekly, clothing: twice yearly, electronics: rarely",
+       "survey_attitude": "Neutral",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican-leaning independent"
+        }
+       ]
+      },
+      {
+       "age": 27,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "Some College",
+       "income_bracket": "25-50k",
+       "occupation": "Restaurant Line Cook",
+       "household_size": 3,
+       "marital_status": "Single",
+       "children": false,
+       "ethnicity": "Hispanic",
+       "personality": "Energetic and independent, he is politically engaged on local economic issues but skeptical of broad promises from either party.",
+       "values": [
+        "economic opportunity",
+        "independence",
+        "family",
+        "affordability"
+       ],
+       "interests": [
+        "music production",
+        "basketball",
+        "gaming",
+        "food"
+       ],
+       "media_habits": "Uses TikTok, YouTube, and Instagram daily, while occasionally checking local news websites for city and election information.",
+       "shopping_behavior": "Looks for discounts and buys groceries and household goods at a mix of discount stores and online retailers.",
+       "tech_adoption": "Early Adopter",
+       "brand_loyalty": "Low",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, clothing: monthly, electronics: annually",
+       "survey_attitude": "Skeptical",
+       "trust_level": "Low Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Unaffiliated"
+        }
+       ]
+      },
+      {
+       "age": 46,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "Master's",
+       "income_bracket": "75-100k",
+       "occupation": "Public School Special Education Teacher",
+       "household_size": 4,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "African American",
+       "personality": "Patient and service-oriented, she listens carefully and tends to support policies she believes improve schools and public services.",
+       "values": [
+        "education",
+        "inclusion",
+        "family",
+        "public service"
+       ],
+       "interests": [
+        "reading",
+        "volunteering",
+        "yoga",
+        "children's activities"
+       ],
+       "media_habits": "Reads local and national news online, listens to NPR during her commute, and participates in neighborhood Facebook groups.",
+       "shopping_behavior": "Plans purchases, compares reviews online, and balances support for local shops with household budgeting.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: twice monthly, groceries: weekly, clothing: quarterly, electronics: every 3 years",
+       "survey_attitude": "Agreeable",
+       "trust_level": "High Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democratic"
+        }
+       ]
+      },
+      {
+       "age": 58,
+       "gender": "Male",
+       "location": "North Adams, USA",
+       "education": "High School",
+       "income_bracket": "50-75k",
+       "occupation": "Building Contractor",
+       "household_size": 2,
+       "marital_status": "Married",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Straightforward and self-reliant, he values local control and tends to challenge claims that seem disconnected from working people's experiences.",
+       "values": [
+        "self-reliance",
+        "lower costs",
+        "family",
+        "local control"
+       ],
+       "interests": [
+        "fishing",
+        "home improvement",
+        "hunting",
+        "motorcycles"
+       ],
+       "media_habits": "Watches cable news and sports, listens to talk radio in his truck, and follows local politics through Facebook and word of mouth.",
+       "shopping_behavior": "Buys tools and supplies from trusted local vendors, but price-checks major equipment and vehicles carefully.",
+       "tech_adoption": "Late Adopter",
+       "brand_loyalty": "High",
+       "purchase_frequency": "restaurants: weekly, groceries: weekly, tools: monthly, vehicles: every 6-8 years",
+       "survey_attitude": "Contrarian",
+       "trust_level": "Distrustful",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Republican"
+        }
+       ]
+      },
+      {
+       "age": 63,
+       "gender": "Female",
+       "location": "North Adams, USA",
+       "education": "Master's",
+       "income_bracket": "50-75k",
+       "occupation": "Retired Registered Nurse",
+       "household_size": 1,
+       "marital_status": "Divorced",
+       "children": true,
+       "ethnicity": "Caucasian",
+       "personality": "Compassionate and observant, she trusts professional expertise but is alert to political exaggeration and institutional failures.",
+       "values": [
+        "healthcare",
+        "compassion",
+        "independence",
+        "community"
+       ],
+       "interests": [
+        "quilting",
+        "walking",
+        "volunteer health programs",
+        "gardening"
+       ],
+       "media_habits": "Reads regional news online, watches local television news, listens to health and public-affairs podcasts, and uses Facebook regularly.",
+       "shopping_behavior": "Compares prices online but often buys from pharmacies, supermarkets, and locally owned stores.",
+       "tech_adoption": "Mainstream",
+       "brand_loyalty": "Medium",
+       "purchase_frequency": "restaurants: monthly, groceries: weekly, medications: monthly, clothing: quarterly",
+       "survey_attitude": "Neutral",
+       "trust_level": "Moderate Trust",
+       "custom_attributes": [
+        {
+         "name": "political_affiliation",
+         "value": "Democratic"
+        }
+       ]
+      }
+     ],
+     "composition": {
+      "sampled": true,
+      "dimensions": [
+       "gender"
+      ],
+      "invented": [
+       "age",
+       "race",
+       "education",
+       "income"
+      ],
+      "notes": [
+       "gender: no Census counts for this panel; used the US adult split"
+      ],
+      "joint": "independence \u2014 marginals matched, correlation not modelled"
+     }
+    },
+    "storage_kind": "inline"
+   },
+   "artifact_id": "01a23d75-0916-7756-b744-e0a4395fa581",
+   "persisted": true
+  },
+  "error": null,
+  "conversation_id": "01a23d72-43af-74c0-b06b-e719a399fd1b",
+  "message_id": null,
+  "trace_id": null,
+  "traceparent": null,
+  "completed_at": "2026-12-03T19:50:09.933638",
+  "duration_ms": 56176
+ },
+ "run_result": {
+  "task_id": "01a23d75-092a-70b3-8325-137c0e4534ac",
+  "task_name": "synthetic_panel_take_survey",
+  "status": "completed",
+  "result": {
+   "panel_id": "01a23d75-0916-7756-b744-e0a4395fa581",
+   "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+   "total_personas": 50,
+   "responses_submitted": 50,
+   "status_breakdown": {
+    "COMPLETE": 50
+   },
+   "analytics_scope": {
+    "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+    "panel_id": "01a23d75-0916-7756-b744-e0a4395fa581",
+    "calibration_version": "uncalibrated",
+    "run_id": "01a23d75-092a-70b3-8325-137c0e4534ac"
+   },
+   "analytics_note": "To analyse this run, scope every analytics call to panel_id=01a23d75-0916-7756-b744-e0a4395fa581, run_id=01a23d75-092a-70b3-8325-137c0e4534ac (calibration_version=uncalibrated). Omitting panel_id combines every panel that ran this survey; omitting run_id combines every run of this panel. If a result carries scope_warning, the numbers combine runs: say so.",
+   "sampled_answers": {
+    "sampled": 900,
+    "changed_from_top": 445
+   },
+   "artifact": {
+    "type": "survey_results",
+    "title": "Results \u2014 Survey \u00b7 AI North Adams",
+    "summary": "Target: 50 \u00b7 50 responses (50 complete) \u00b7 model: gpt-5.4-mini \u00b7 live analytics, crosstabs, responses",
+    "storage_kind": "reference",
+    "storage": {
+     "survey_id": "ee2fe034-fe42-4dd1-81b2-20a1f7c6c28f",
+     "survey_name": "Survey",
+     "panel_id": "01a23d75-0916-7756-b744-e0a4395fa581",
+     "panel_name": "AI North Adams",
+     "panel_kind": "synthetic",
+     "calibration_version": "uncalibrated",
+     "panel_size": 50,
+     "responses_submitted": 50,
+     "service": "flashpoint-surveys",
+     "inference_backend": "openai",
+     "inference_model": "gpt-5.4-mini",
+     "inference_models": [
+      "gpt-5.4-mini"
+     ],
+     "last_run_id": "01a23d75-092a-70b3-8325-137c0e4534ac",
+     "fit_run_id": null
+    }
+   }
+  },
+  "error": null,
+  "conversation_id": "01a23d72-43af-74c0-b06b-e719a399fd1b",
+  "message_id": null,
+  "trace_id": null,
+  "traceparent": null,
+  "completed_at": "2026-12-03T19:50:54.832355",
+  "duration_ms": 44854
+ }
+}

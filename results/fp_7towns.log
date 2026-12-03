@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "/Users/ericliu/flashpoint-town-ai/flashpoint_backtest.py", line 86, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/Users/ericliu/flashpoint-town-ai/flashpoint_backtest.py", line 78, in main
+    await asyncio.gather(*(run_town(fp, state, towns[n.strip()], args.n) for n in args.towns.split(",")))
+  File "/Users/ericliu/flashpoint-town-ai/flashpoint_backtest.py", line 37, in run_town
+    res = await fp.call("panel", {
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        "context": town_context(t), "survey_id": state["survey_id"]}, max_usd=0.60)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericliu/flashpoint-town-ai/townai/flashpoint.py", line 147, in call
+    res = await self._rpc("tools/call", {"name": tool, "arguments": args})
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ericliu/flashpoint-town-ai/townai/flashpoint.py", line 112, in _rpc
+    raise RuntimeError(f"Flashpoint {method} HTTP {r.status_code}: {body}")
+RuntimeError: Flashpoint tools/call HTTP 404: {"jsonrpc":"2.0","id":"server-error","error":{"code":-32600,"message":"Session not found"}}

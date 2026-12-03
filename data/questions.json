@@ -1,0 +1,128 @@
+[
+ {
+  "id": "MA2016-7295",
+  "year": 2016,
+  "text": "Should Massachusetts allow one additional slot-machine gaming parlor license?",
+  "label": "Extra slot parlor",
+  "source": "https://electionstats.state.ma.us/ballot_questions/view/7295/"
+ },
+ {
+  "id": "MA2016-7294",
+  "year": 2016,
+  "text": "Should Massachusetts allow up to 12 new or expanded charter schools per year?",
+  "label": "Expand charter schools",
+  "source": "https://electionstats.state.ma.us/ballot_questions/view/7294/"
+ },
+ {
+  "id": "MA2016-7296",
+  "year": 2016,
+  "text": "Should Massachusetts ban the sale of eggs, pork and veal from animals confined in cages or crates too small to turn around?",
+  "label": "Cage-free farm animals",
+  "source": "https://electionstats.state.ma.us/ballot_questions/view/7296/"
+ },
+ {
+  "id": "MA2016-7297",
+  "year": 2016,
+  "text": "Should recreational marijuana be legal, regulated and taxed for adults 21 and older?",
+  "label": "Legalize recreational marijuana",
+  "source": "https://electionstats.state.ma.us/ballot_questions/view/7297/"
+ },
+ {
+  "id": "MA2018-7303",
+  "year": 2018,
+  "text": "Should the state set legal limits on how many patients a hospital nurse can be assigned at once?",
+  "label": "Nurse-patient limits",
+  "source": "https://electionstats.state.ma.us/ballot_questions/view/7303/"
+ },
+ {
+  "id": "MA2018-7304",
+  "year": 2018,
+  "text": "Should Massachusetts create a citizens commission to push for a constitutional amendment overturning Citizens United (limiting corporate political spending)?",
+  "label": "Overturn Citizens United commission",
+  "source": "https://electionstats.state.ma.us/ballot_questions/view/7304/"
+ },
+ {
+  "id": "MA2018-7305",
+  "year": 2018,
+  "text": "Should Massachusetts keep its law banning discrimination based on gender identity in public places such as restaurants and stores?",
+  "label": "Keep transgender protections",
+  "source": "https://electionstats.state.ma.us/ballot_questions/view/7305/"
+ },
+ {
+  "id": "MA2020-7343",
+  "year": 2020,
+  "text": "Should car owners and independent repair shops get access to the wireless diagnostic data from vehicles (a 'right to repair' law)?",
+  "label": "Auto right-to-repair",
+  "source": "https://electionstats.state.ma.us/ballot_questions/view/7343/"
+ },
+ {
+  "id": "MA2020-7344",
+  "year": 2020,
+  "text": "Should Massachusetts use ranked-choice voting for most state and federal elections?",
+  "label": "Ranked-choice voting",
+  "source": "https://electionstats.state.ma.us/ballot_questions/view/7344/"
+ },
+ {
+  "id": "MA2022-7390",
+  "year": 2022,
+  "text": "Should Massachusetts add a 4% tax on household income above $1 million, earmarked for education and transportation?",
+  "label": "Millionaires tax",
+  "source": "https://electionstats.state.ma.us/ballot_questions/view/7390/"
+ },
+ {
+  "id": "MA2022-7391",
+  "year": 2022,
+  "text": "Should dental insurers be required to spend at least 83% of premiums on patient care?",
+  "label": "Dental insurance rules",
+  "source": "https://electionstats.state.ma.us/ballot_questions/view/7391/"
+ },
+ {
+  "id": "MA2022-7392",
+  "year": 2022,
+  "text": "Should the state raise the cap on beer and wine licenses a single store chain may hold, while phasing down full liquor licenses and banning self-checkout alcohol sales?",
+  "label": "Liquor license changes",
+  "source": "https://electionstats.state.ma.us/ballot_questions/view/7392/"
+ },
+ {
+  "id": "MA2022-7393",
+  "year": 2022,
+  "text": "Should Massachusetts keep the law letting residents get a driver's license regardless of immigration status?",
+  "label": "Licenses regardless of immigration status",
+  "source": "https://electionstats.state.ma.us/ballot_questions/view/7393/"
+ },
+ {
+  "id": "MA2024-11620",
+  "year": 2024,
+  "text": "Should the state auditor be allowed to audit the Massachusetts Legislature?",
+  "label": "Auditor can audit Legislature",
+  "source": "https://electionstats.state.ma.us/ballot_questions/view/11620/"
+ },
+ {
+  "id": "MA2024-11621",
+  "year": 2024,
+  "text": "Should passing the MCAS test stop being a requirement for a high school diploma?",
+  "label": "Drop MCAS graduation requirement",
+  "source": "https://electionstats.state.ma.us/ballot_questions/view/11621/"
+ },
+ {
+  "id": "MA2024-11622",
+  "year": 2024,
+  "text": "Should rideshare drivers (Uber, Lyft) be allowed to form a union and bargain collectively?",
+  "label": "Rideshare driver unions",
+  "source": "https://electionstats.state.ma.us/ballot_questions/view/11622/"
+ },
+ {
+  "id": "MA2024-11623",
+  "year": 2024,
+  "text": "Should adults 21 and older be allowed to use certain natural psychedelics, such as psilocybin mushrooms, in supervised settings?",
+  "label": "Legalize natural psychedelics",
+  "source": "https://electionstats.state.ma.us/ballot_questions/view/11623/"
+ },
+ {
+  "id": "MA2024-11624",
+  "year": 2024,
+  "text": "Should the minimum wage for tipped workers gradually rise to the full state minimum wage?",
+  "label": "Raise tipped minimum wage",
+  "source": "https://electionstats.state.ma.us/ballot_questions/view/11624/"
+ }
+]
