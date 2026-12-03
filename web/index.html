@@ -126,6 +126,12 @@ footer{color:var(--ink2);font-size:13px;text-align:center;padding:26px 0 44px}
         <label class="f" for="question" style="margin-top:14px">Question for residents</label>
         <textarea id="question" placeholder="Should the town ..."></textarea>
         <div class="chips" id="chips"></div>
+        <label class="f">Which AI answers?</label>
+        <div class="seg" role="group">
+          <button id="e-fp" class="on" type="button">⚡ Flashpoint panel</button>
+          <button id="e-cl" type="button">Claude baseline</button>
+        </div>
+        <div class="hint" id="enghint"></div>
         <label class="f">Do you have a Berkshire Pulse poll on this question?</label>
         <div class="seg" role="group">
           <button id="m-cold" class="on" type="button">No, AI only (cold)</button>
@@ -293,22 +299,37 @@ function init(){
   $("#chips").innerHTML = ex.map(q => `<button class="chip" type="button">${esc(q)}</button>`).join("");
   document.querySelectorAll(".chip").forEach(c => c.onclick = () => $("#question").value = c.textContent);
   $("#m-cold").onclick = () => setMode("cold"); $("#m-pulse").onclick = () => setMode("pulse");
+  $("#e-fp").onclick = () => setEngine("flashpoint"); $("#e-cl").onclick = () => setEngine("claude");
+  $("#town").onchange = () => setEngine(engine);
+  fetch("/api/fp_towns").then(r => r.ok ? r.json() : {towns: []}).then(d => { FP_TOWNS = d.towns || []; setEngine("flashpoint"); })
+    .catch(() => { FP_TOWNS = []; setEngine("claude"); });
   $("#go").onclick = ask;
   document.querySelectorAll("#tbl th").forEach(th => th.onclick = () => {
     const k = th.dataset.k; sortAsc = sortKey === k ? !sortAsc : (k === "name"); sortKey = k; renderTable(); });
   renderBars(); renderScatter(); renderTable(); drill("North Adams");
 }
 
+let engine = "flashpoint", FP_TOWNS = [];
+function setEngine(e){
+  const has = FP_TOWNS.includes($("#town").value);
+  if (e === "flashpoint" && !has) e = "claude";
+  engine = e;
+  $("#e-fp").classList.toggle("on", e==="flashpoint"); $("#e-cl").classList.toggle("on", e==="claude");
+  $("#e-fp").disabled = !has;
+  $("#enghint").textContent = !FP_TOWNS.length ? "" : has
+    ? (e === "flashpoint" ? `Asks ${$("#town").value}'s saved Flashpoint panel (50 personas) through Flashpoint's MCP: about 30 seconds, $0.01 per town, paid in USDC.` : "Claude-built panel, available for all 32 towns.")
+    : `Flashpoint panels exist for ${FP_TOWNS.length} towns so far (${FP_TOWNS.join(", ")}). This town uses the Claude baseline.`;
+}
 function setMode(m){ mode = m; $("#m-cold").classList.toggle("on", m==="cold"); $("#m-pulse").classList.toggle("on", m==="pulse");
   $("#pollbox").style.display = m === "pulse" ? "block" : "none"; }
 
 async function ask(){
-  const body = {town: $("#town").value, question: $("#question").value.trim(), mode};
+  const body = {town: $("#town").value, question: $("#question").value.trim(), mode, engine};
   if (!body.question) { $("#result").innerHTML = `<p class="err">Type a question first.</p>`; return; }
   if (mode === "pulse") body.poll_yes_pct = parseFloat($("#poll").value);
   $("#go").disabled = true;
   const t0 = Date.now();
-  $("#result").innerHTML = `<div class="spinner"></div><p class="sub" style="text-align:center">Convening ${mode==="pulse"?"an AI panel for every Berkshire town":"50 simulated residents of "+esc(body.town)}… <span id="secs">0</span>s<br><small>${mode==="pulse"?"About a minute the first time; repeat questions are instant.":"Usually 20–40 seconds."}</small></p>`;
+  $("#result").innerHTML = `<div class="spinner"></div><p class="sub" style="text-align:center">${engine==="flashpoint" ? `Asking Flashpoint's ${mode==="pulse"?"panels for all "+FP_TOWNS.length+" Flashpoint towns":"AI "+esc(body.town)+" panel"} over MCP…` : `Convening ${mode==="pulse"?"an AI panel for every Berkshire town":"50 simulated residents of "+esc(body.town)}…`} <span id="secs">0</span>s<br><small>${engine==="flashpoint"?"Usually 30–60 seconds; repeat questions are instant and free.":mode==="pulse"?"About a minute the first time; repeat questions are instant.":"Usually 20–40 seconds."}</small></p>`;
   const timer = setInterval(() => { const s = $("#secs"); if (s) s.textContent = Math.round((Date.now()-t0)/1000); }, 500);
   try {
     const r = await fetch("/api/ask", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify(body)});
@@ -320,10 +341,11 @@ async function ask(){
 }
 
 function renderAnswer(d){
-  const counts = [0,0,0,0,0,0]; d.residents.forEach(r => counts[r.answer]++);
-  const n = d.residents.length;
+  const counts = [0,0,0,0,0,0];
+  if (d.counts) d.counts.forEach((c, i) => counts[5-i] = c); else d.residents.forEach(r => counts[r.answer]++);
+  const n = counts.reduce((a, b) => a + b, 0) || 1;
   const dist = [5,4,3,2,1].map(a => `${ANS[a]} ${Math.round(100*counts[a]/n)}%`).join(" · ");
-  const pulseLine = d.mode === "pulse" ? `<div class="hint">How we got there: AI ${esc(d.town)} said ${d.raw_town_ai.toFixed(0)}% and the AI county average (all ${d.towns_simulated} towns, weighted by voters) said ${d.county_ai.toFixed(0)}%. Your Pulse poll says ${d.poll_yes_pct}% county-wide, so ${esc(d.town)} is shifted by ${(d.poll_yes_pct-d.county_ai>=0?"+":"")}${(d.poll_yes_pct-d.county_ai).toFixed(0)} pts.</div>` : "";
+  const pulseLine = d.mode === "pulse" ? `<div class="hint">How we got there: AI ${esc(d.town)} said ${d.raw_town_ai.toFixed(0)}% and the AI county average (${d.engine==="flashpoint" ? "all "+d.towns_simulated+" Flashpoint towns" : "all "+d.towns_simulated+" towns"}, weighted by voters) said ${d.county_ai.toFixed(0)}%. Your Pulse poll says ${d.poll_yes_pct}% county-wide, so ${esc(d.town)} is shifted by ${(d.poll_yes_pct-d.county_ai>=0?"+":"")}${(d.poll_yes_pct-d.county_ai).toFixed(0)} pts.</div>` : "";
   $("#result").innerHTML = `
     <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap">
       <div><div class="hint" style="margin:0">AI ${esc(d.town)} · ${d.mode==="pulse"?"pulse-boosted":"cold, no poll"}</div>
@@ -336,7 +358,7 @@ function renderAnswer(d){
     <div class="warnline"><b>AI estimate, not a poll.</b> For anything important, ask real people.</div>
     <p style="font-size:14px;margin:6px 0">${esc(d.summary)}</p>
     <div class="hint">${dist} · ${n} simulated residents · ${d.elapsed_s}s · ${esc(d.model)}</div>
-    <div class="quotes">${d.residents.map(r => `<div class="q"><span class="ans">${ANS[r.answer]}</span> · “${esc(r.quote)}”<div class="who">${esc(r.sketch)}</div></div>`).join("")}</div>`;
+    <div class="quotes">${d.residents.map(r => `<div class="q">${r.answer ? `<span class="ans">${ANS[r.answer]}</span> · ` : ""}“${esc(r.quote)}”<div class="who">${esc(r.sketch)}</div></div>`).join("")}</div>`;
 }
 
 function renderBars(){

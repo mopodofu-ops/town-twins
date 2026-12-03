@@ -2,7 +2,20 @@
 
 This project calibrates Flashpoint.AI's synthetic respondents ("AI towns") for each of Berkshire County's 32 towns against what real residents actually said. The results feed a public town-by-town scorecard with trust labels. For the pitch, see [PITCH.md](PITCH.md).
 
-The engine originally used Claude directly as a stand-in for Flashpoint. Those runs are kept as the **Claude stand-in baseline**. The project now connects to Flashpoint's own MCP server, and 8 towns have been scored on Flashpoint's synthetic panels (see [Flashpoint results](#flashpoint-results-8-towns)).
+The engine originally used Claude directly as a stand-in for Flashpoint. Those runs are kept as the **Claude stand-in baseline**. The project now connects to Flashpoint's own MCP server: 8 towns have been scored on Flashpoint's synthetic panels (see [Flashpoint results](#flashpoint-results-8-towns)), and the live "Ask a town" tool asks those same 8 panels new questions through Flashpoint (see [Live "Ask a town" on Flashpoint](#live-ask-a-town-on-flashpoint)).
+
+## Status
+
+**Built:**
+- Backtest of all 32 towns on the Claude stand-in baseline (18 ballot questions, 4 methods, trust labels).
+- Flashpoint MCP client (wallet sign-in, x402 USDC payment, spend guards) and an 8-town Flashpoint backtest, raw and pulse-boosted.
+- **Live "Ask a town" on Flashpoint for 8 towns** (Pittsfield, North Adams, Williamstown, Lenox, Lee, Becket, Otis, Mount Washington): each question goes to that town's saved Flashpoint panel, about 30 seconds and $0.01 per town. The other 24 towns answer from the Claude baseline, and the UI can switch any Flashpoint town to the Claude baseline.
+- Web demo (scorecard + ask a town) and a results spreadsheet (`Town_Twins_Results.xlsx`).
+
+**Not yet:**
+- **Berkshire Pulse does not exist.** It is our proposed Eagle reader panel; the Eagle has not agreed to it. Every "poll" in the backtest is simulated from real ballot results, and in the live tool the reporter types the poll number in.
+- **Only 8 of 32 towns are on Flashpoint.** Panels for the other 24 would cost about 24 × $0.60 + $0.50 for the results pull ≈ $15 more, beyond the current $8 budget cap (`FLASHPOINT_BUDGET_USD`).
+- Real Pulse results don't yet set the pulse-boost level in `run_backtest.py` (see [Plugging in real Berkshire Pulse results](#plugging-in-real-berkshire-pulse-results)).
 
 ## Layout
 
@@ -21,6 +34,8 @@ results/
   scorecard.json     overall + per-town errors, trust labels, per-question detail
   cache/             cached panel responses (re-runs with unchanged prompts are free)
 townai/flashpoint.py Flashpoint MCP client: wallet JWT auth, x402 USDC payment per tool call, spend guards
+townai/fp_live.py    live "Ask a town" on Flashpoint: asks a town's saved panel one question via the MCP `chat` tool,
+                     parses answer counts + quotes, caches each reply per (panel, question)
 flashpoint_setup.py  creates the 18-question backtest survey on Flashpoint (tool_survey)
 flashpoint_backtest.py runs a Flashpoint synthetic panel per town through that survey
 flashpoint_score.py  pulls per-question answer counts (--fetch, paid) and scores Flashpoint vs the Claude stand-in
@@ -30,8 +45,11 @@ results/
   flashpoint_freqs.json     answer counts per town x question (5-point scale), from Flashpoint's survey agent
   flashpoint_scorecard.json Flashpoint vs Claude stand-in, raw and pulse-boosted, per town and per question
   flashpoint_spend.jsonl    one line per USDC payment
+  fp_live_cache/            saved Flashpoint `chat` replies for live questions (repeats are free)
 server.py            local web server for the demo
-web/index.html       scorecard + "ask a town" UI
+web/index.html       scorecard + "ask a town" UI (Flashpoint panel / Claude baseline toggle)
+make_spreadsheet.py  builds Town_Twins_Results.xlsx from scorecard.json + flashpoint_scorecard.json
+deck/                build_deck.py (presentation PDF), build_notes.py (PPTX + speaker-notes PDF), speaker_notes.json
 ```
 
 ## Setup
@@ -79,10 +97,18 @@ python3 server.py     # -> http://localhost:8000
 ```
 
 - `GET /api/scorecard`: the contents of `results/scorecard.json`
-- `POST /api/ask` with body `{"town": "North Adams", "question": "...", "mode": "cold" | "pulse", "poll_yes_pct": 35}` sends one new question to one town as live Claude calls: 20–40 seconds in `cold` mode, about a minute in `pulse` mode (repeat questions are cached).
-  - `cold`: the panel is anchored on the town's 18 real past answers. It gets the town's cold trust label (`mae_anchored`).
-  - `pulse`: needs `poll_yes_pct`, the county-wide Pulse result. The server runs the same method the backtest scored: a raw AI panel for every one of the 32 towns, then returns `town_ai + (poll - county_ai)`, where `county_ai` is the vote-weighted average of all the town panels. A separate panel supplies the quotes. It gets the town's `trust_pulse` label.
-  - Returns `yes_pct`, `low`/`high` (± typical error), `trust`, `trust_note`, `summary`, `residents` (sketch, 1–5 answer, quote), and `model`.
+- `GET /api/flashpoint`: the contents of `results/flashpoint_scorecard.json` (404 if not built)
+- `GET /api/fp_towns`: `{"towns": [...]}`, the towns with a saved Flashpoint panel (currently 8)
+- `POST /api/ask` with body `{"town": "North Adams", "question": "...", "mode": "cold" | "pulse", "poll_yes_pct": 35, "engine": "flashpoint" | "claude"}` sends one new question to one town. `engine` defaults to `"claude"`; the web UI sends `"flashpoint"` for the 8 Flashpoint towns. Repeat questions are cached and free on both engines.
+  - **`engine: "flashpoint"`** (8 towns only; any other town returns 400 with the list): asks the town's saved Flashpoint panel via the MCP `chat` tool. About 30 seconds, **$0.01 per town**, paid in USDC over x402.
+    - `cold`: that one panel's answer. Trust label from the town's Flashpoint raw record (`mae_flashpoint_raw` in `results/flashpoint_scorecard.json`).
+    - `pulse`: asks all 8 Flashpoint panels in parallel (~$0.08) and returns `town_fp + (poll - county_fp)`, where `county_fp` is the vote-weighted average of the 8 Flashpoint towns: the method `flashpoint_score.py` backtested. Trust label from `mae_flashpoint_pulse`.
+    - Also returns `engine: "flashpoint"` and `counts` (the panel's 5-point answer counts).
+  - **`engine: "claude"`** (all 32 towns): live Claude calls, 20–40 seconds in `cold` mode, about a minute in `pulse` mode.
+    - `cold`: the panel is anchored on the town's 18 real past answers. It gets the town's cold trust label (`mae_anchored`).
+    - `pulse`: the same method the backtest scored: a raw AI panel for every one of the 32 towns, then `town_ai + (poll - county_ai)`, where `county_ai` is the vote-weighted average of all the town panels. A separate panel supplies the quotes. It gets the town's `trust_pulse` label.
+  - `pulse` needs `poll_yes_pct`, the county-wide Pulse result (0–100).
+  - Returns `yes_pct`, `low`/`high` (± typical error), `trust`, `trust_note`, `summary`, `residents` (sketch, 1–5 answer, quote), `model`, and `elapsed_s`; pulse mode adds `raw_town_ai`, `county_ai`, `poll_yes_pct`, `towns_simulated`.
 
 ## Flashpoint MCP integration
 
@@ -153,7 +179,18 @@ python3 flashpoint_score.py           # free: re-score from results/flashpoint_f
 
 `flashpoint_score.py --fetch` asks Flashpoint's survey agent (`tool_survey`) for each finished panel run's answer counts and saves them to `results/flashpoint_freqs.json`. Scoring writes `results/flashpoint_scorecard.json`.
 
-**Live "Ask a town" still answers via the Claude engine.** We planned to route `/api/ask` to the town's saved Flashpoint panel via `chat` ($0.01 a question), but in testing the `chat` endpoint timed out at 300 seconds. A fresh per-question Flashpoint panel run works but costs about $1.10 (survey plus panel run) and takes minutes, which is too slow for a reporter on deadline. Until that changes, live answers come from the Claude stand-in engine and are labeled with its trust scores.
+### Live "Ask a town" on Flashpoint
+
+`townai/fp_live.py` puts a reporter's new question to a town's **saved Flashpoint panel** (the one `flashpoint_backtest.py` built; ids are read from `results/flashpoint_runs/`) through Flashpoint's MCP `chat` tool, which can ask an existing synthetic panel a single question. Each call costs $0.01 (`max_usd=0.02`) and takes about 30 seconds. The reply is saved to `results/fp_live_cache/` before it is parsed, keyed by (panel, question), so asking again, or fixing the parser, never pays twice. The parser reads the 5-point answer counts and 3–4 persona quotes from Flashpoint's reply.
+
+Pulse mode asks all 8 panels in parallel (~$0.08) and shifts the town by (poll − vote-weighted Flashpoint 8-town average), as backtested. Trust labels come from the Flashpoint backtest, not the Claude one.
+
+Single-question asks to one panel are fast. (The 300-second limit we hit in an earlier test came from a heavy multi-panel request for answer frequencies, not from this use.)
+
+Example run (real, cached): North Adams, *"Should North Adams add paid parking downtown on weekends?"*
+- Cold: **38% yes**, labeled **rough guess** (North Adams' Flashpoint raw track record: 15.6 pts).
+- Pulse with a 35% county poll: **31% yes**, range 26–36%, labeled **reliable** (Flashpoint + poll track record: 4.9 pts).
+- Quotes from Flashpoint's simulated residents, e.g. a 63-year-old retired nurse: *"With fixed retirement income I notice every extra fee, so paid weekend parking would just make me think twice about coming in."*
 
 ### Checking spend
 
@@ -226,7 +263,7 @@ Caveats specific to this run:
 
 **Spend safeguards:** a per-call price ceiling, a $1 maximum per payment, and a total budget (`FLASHPOINT_BUDGET_USD`, default $8). Payments still in flight count against the budget, so parallel calls in one process can't overshoot it together.
 
-**Cost actually charged on-chain: $5.81 USDC.** That is the backtest survey ($0.50), 8 panel runs (8 × $0.60 = $4.80), one results pull ($0.50), and one $0.01 `chat` test. Failed calls were not charged, because Flashpoint settles only on success.
+**Cost actually charged: $5.91 USDC in total** (sum of `results/flashpoint_spend.jsonl`). The backtest was $5.81: the survey ($0.50), 8 panel runs (8 × $0.60 = $4.80), one results pull ($0.50), and one $0.01 `chat` test. The remaining $0.10 is live "Ask a town" questions at $0.01 per town panel. Failed calls were not charged, because Flashpoint settles only on success. Putting the other 24 towns on Flashpoint would cost about $15 more (24 × $0.60 + $0.50), beyond the $8 budget cap.
 
 ## Plugging in real Berkshire Pulse results
 
@@ -257,5 +294,6 @@ Things to know:
 - Ballot campaigns move votes in ways surveys don't.
 - The model may partly remember historical results. New Pulse questions avoid this.
 - 50-person synthetic panels add sampling noise.
-- The Flashpoint comparison covers only 8 towns.
+- The Flashpoint comparison, and the live Flashpoint tool, cover only 8 towns.
+- Berkshire Pulse is a proposal; it does not exist and the Eagle has not agreed to it.
 - The simulated poll assumes random sampling. Real reader panels need weighting.

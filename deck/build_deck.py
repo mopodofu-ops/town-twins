@@ -264,6 +264,20 @@ y = bullets(48, y - 18, [
 stat(620, 300, 290, "~11 pts", "Average miss of AI survey answers (Pew study this fall)", HexColor("#1a5fae"))
 stat(620, 160, 290, "32 towns", "In Berkshire County. Many have fewer than 1,000 voters.")
 
+# 2b The Eagle
+y = slide("The Berkshire Eagle: 32 towns, no town-level polling", "The Eagle")
+bullets(48, y - 16, [
+    "A local paper that bet on local|Published daily since 1892. After two decades of chain ownership and newsroom cuts, Berkshire investors bought it back in 2016 and reinvested in reporting.",
+    "Its beat is 32 towns|From Pittsfield (20,946 ballots in 2024) to Mount Washington (125). Statewide polls never break out the Berkshires, let alone one town.",
+    "So town opinion goes unmeasured|Reporters lean on select board meetings, letters and whoever answers the phone. The loudest voices stand in for the whole town.",
+    "It already funds civic coverage|The Berkshire Eagle Local Journalism Fund, with the Berkshire Taconic Community Foundation, backs reporting on education, health and the economy.",
+], size=15, width=560, gap=10)
+stat(650, 340, 260, "1892", "Published daily since")
+stat(650, 225, 260, "2016", "Back in local Berkshire hands after chain ownership")
+stat(650, 110, 260, "0 of 32", "Towns with their own regular opinion poll", HexColor("#1a5fae"))
+c.setFillColor(INK2); c.setFont(SANS, 9)
+c.drawString(48, 40, "Sources: The Berkshire Eagle (Wikipedia); Nieman Lab (2018); AP via WGBH (2019). Ballots: MA Secretary of State, 2024.")
+
 # 3 Idea
 y = slide("Build an AI version of each town, then keep checking it against real people", "The idea")
 steps = [("1", "Ask real residents", "Questions go to the Eagle's Berkshire Pulse reader panel."),
@@ -345,6 +359,26 @@ para(48, 130, "Not \"AI instead of a panel\". The panel is what makes the AI usa
 para(48, 70, "In the backtest the poll is simulated by drawing 300 voters from the other 31 towns' real results, so the "
      "target town's own answer is never used.", SANS, 11, 860, INK2)
 
+# 7b The product
+fo = FP["overall"]
+y = slide("What we offer: Town Twins", "The product")
+cards = [("1", "Ask a town", "A reporter picks a town and types a question. In about 30 seconds: % yes, a likely range, "
+                             "a trust label with advice on whether to publish, and quotes from simulated residents. "
+                             "Runs on each town's own Flashpoint panel, $0.01 a question."),
+         ("2", "The calibration loop", f"A quick poll of ~300 readers county-wide sets the level; the AI towns split it town by town. "
+                                       f"Flashpoint's panels went from {fo['flashpoint_raw']} pts off to {fo['flashpoint_pulse']}."),
+         ("3", "The public scorecard", "Every AI town's track record against real results, published for readers, "
+                                       "including the towns where the AI does badly.")]
+for i, (n, h, d) in enumerate(cards):
+    x = 48 + i * 292
+    box(x, 150, 276, y - 170)
+    c.setFillColor(HexColor(ORANGE)); c.setFont(SERIFB, 34); c.drawString(x + 18, y - 64, n)
+    hy = para(x + 18, y - 92, h, SERIFB, 20, 240)
+    para(x + 18, hy - 8, d, SANS, 13, 240, INK2, 1.4)
+box(48, 52, 864, 78, "#fff4ec", HexColor(ORANGE))
+para(70, 104, "What we sell isn't cheap opinion data. Everyone has that. It's opinion data with an honest accuracy "
+     "label: knowing when the AI is right.", SERIF, 18, 820, INK, 1.3)
+
 # 8 Scorecard
 y = slide("The public scorecard: honest, town by town", "Scorecard")
 fit(IM["size"], 40, 46, 520, y - 52)
@@ -376,37 +410,86 @@ para(600, 120, "Directional: good enough to frame a story, not to print as a num
 # 10 Demo
 y = slide("The reporter's view: an answer in about 30 seconds, with a warning label", "Live demo")
 box(48, 42, 420, y - 50)
-c.setFillColor(INK2); c.setFont(SANS, 11); c.drawString(66, y - 30, "AI NORTH ADAMS  |  PULSE-BOOSTED (county poll: 35% yes)")
+c.setFillColor(INK2); c.setFont(SANS, 11); c.drawString(66, y - 30, "AI NORTH ADAMS  |  FLASHPOINT PANEL + COUNTY POLL (35% yes)")
 para(66, y - 58, "\"Should North Adams add paid parking downtown on weekends?\"", SERIF, 16, 380)
-c.setFillColor(INK); c.setFont(SERIFB, 56); c.drawString(66, y - 150, "33% yes")
-c.setFillColor(INK2); c.setFont(SANS, 12); c.drawString(66, y - 172, "Likely range 27-39%  |  typically 5.5 pts off")
-badge(66, y - 202, "Use with caution", WARN)
-qy = para(66, y - 234, "\"We never paid to park downtown and we shouldn't start now. It's already struggling.\"", SERIF, 13, 380, INK)
-qy = para(66, qy - 1, "Retired Sprague Electric worker, lifelong resident", SANS, 10.5, 380, INK2)
-qy = para(66, qy - 10, "\"Visitors can pay, but I worry about staff and locals getting stuck with the cost.\"", SERIF, 13, 380, INK)
-para(66, qy - 1, "MASS MoCA staffer, renter, moved here eight years ago", SANS, 10.5, 380, INK2)
+c.setFillColor(INK); c.setFont(SERIFB, 56); c.drawString(66, y - 150, "31% yes")
+c.setFillColor(INK2); c.setFont(SANS, 12); c.drawString(66, y - 172, "Likely range 26-36%  |  typically 4.9 pts off")
+badge(66, y - 202, "Reliable", GOOD)
+qy = para(66, y - 234, "\"With fixed retirement income I notice every extra fee, so paid weekend parking would just make me think twice about coming in.\"", SERIF, 13, 380, INK)
+qy = para(66, qy - 1, "63-year-old retired nurse", SANS, 10.5, 380, INK2)
+qy = para(66, qy - 10, "\"I work downtown odd hours as a line cook, so paid parking on weekends feels like another cost.\"", SERIF, 13, 380, INK)
+para(66, qy - 1, "28-year-old restaurant worker", SANS, 10.5, 380, INK2)
 bullets(500, y - 18, [
-    "1. Pick a town, type a question|Any question, any of the 32 towns.",
-    "2. Cold mode (no poll yet)|The AI is anchored on the town's real track record. The label is honest: today every town is a \"rough guess\" cold.",
-    "3. Pulse mode|Enter the county-wide poll result. The AI splits it by town and the label improves.",
+    "1. Pick a town, type a question|8 towns answer from their own Flashpoint panel over MCP: about 30 seconds, $0.01. All 32 have a Claude baseline.",
+    "2. Cold mode (no poll yet)|The same panel with no poll said 38% yes, labeled \"rough guess\": uncalibrated panels miss by about 16 pts.",
+    "3. Pulse mode|Enter the county-wide poll result. Flashpoint asks all 8 town panels, the poll sets the level, and the label improves.",
     "4. Always shown|\"AI estimate, not a poll. For anything important, ask real people.\"",
 ], size=14, width=410, gap=9)
-para(500, 70, "Example output from a real run of the prototype. Quotes are from simulated residents.", SANS, 10.5, 410, INK2)
+para(500, 70, "Real run of the prototype on Flashpoint's MCP. Quotes are from Flashpoint's simulated residents; quotes trimmed.", SANS, 10.5, 410, INK2)
 
-# 11 Value
-y = slide("What each partner gets", "Value")
-for x, h, items in [(48, "The Berkshire Eagle", [
-        "Answers on deadline|How would Lenox feel about a new parking rule? An estimate in a minute.",
-        "Honest labels|Reporters know when to trust it and when to call real people.",
-        "Town-level stories|Turn one county poll into a 32-town map of opinion.",
-        "A reason to join Pulse|Readers see their answers make the scorecard better."]),
-    (500, "Flashpoint AI", [
-        "Proof, not claims|The first public, town-by-town scorecard for synthetic respondents.",
-        "A calibration engine|Every Pulse wave makes every AI town better and measurably so.",
-        "A repeatable product|The same playbook for any local paper with a reader panel.",
-        "Credibility moat|Competitors can't copy local ground truth they don't have."])]:
-    c.setFillColor(INK); c.setFont(SERIFB, 22); c.drawString(x, y - 18, h)
-    bullets(x, y - 52, items, size=15, width=410, gap=10)
+# 10b A week at the Eagle
+y = slide("A week at the Eagle with Town Twins", "The Eagle's story")
+steps = [("Mon", "A story breaks", "North Adams officials float paid weekend parking downtown."),
+         ("Mon, 30 min later", "Ask AI North Adams", "Flashpoint panel: 38% yes, labeled \"rough guess\". Good for framing interviews, not for print."),
+         ("Tue", "Pulse poll", "About 300 Eagle readers county-wide answer the same question."),
+         ("Wed", "A number to print", "Panel + poll: 31% yes (26-36%), labeled \"reliable\". The story quotes it with the label."),
+         ("Later", "The scorecard learns", "When residents vote or weigh in, the miss is scored and published for every town.")]
+bw, gap, x0, top = 164, 12, 48, y - 24
+for i, (day, head, body) in enumerate(steps):
+    x = x0 + i * (bw + gap)
+    box(x, 150, bw, top - 150)
+    c.setFillColor(HexColor(ORANGE)); c.setFont(SANSB, 11); c.drawString(x + 14, top - 26, day.upper())
+    hy = para(x + 14, top - 50, head, SERIFB, 16, bw - 28, INK, 1.2)
+    para(x + 14, hy - 8, body, SANS, 12, bw - 28, INK2, 1.35)
+para(48, 120, "Every question the Eagle asks makes every AI town better calibrated, and the public scorecard shows it.",
+     SERIF, 18, 860, INK, 1.3)
+c.setFillColor(INK2); c.setFont(SANS, 9.5)
+c.drawString(48, 52, "Illustrative week. The AI numbers are from a real prototype run on Flashpoint's MCP with a 35% county poll entered; Berkshire Pulse is proposed, not yet running.")
+
+# 10c Why the Eagle
+y = slide("Why the Eagle is the right first partner", "Fit")
+bullets(48, y - 16, [
+    "Local ownership, local mission|Its owners bought the paper to keep Berkshire news local. Town-by-town opinion is that mission in data form.",
+    "A reader relationship to build on|Berkshire Pulse turns readers into contributors, and they can watch their answers improve the town scorecard.",
+    "Ground truth on its doorstep|32 towns with public voting records and Town Meetings: a natural test bed to calibrate and prove AI towns.",
+    "A fundable civic project|Town-level opinion data fits the Local Journalism Fund's model of donor-backed coverage of public issues.",
+    "A model other papers can copy|If it works in the Berkshires, Flashpoint can offer the same scorecard to any local paper with a reader panel.",
+], size=15, width=860, gap=11)
+c.setFillColor(INK2); c.setFont(SANS, 9.5)
+c.drawString(48, 52, "Berkshire Pulse is our proposal and does not exist yet. Nothing here implies the Eagle has signed on.")
+
+# 11 Value for the Eagle
+y = slide("What Town Twins changes for the Eagle", "Value")
+cards = [("Covers the beat polls never reach", "32 towns, from Pittsfield (~21,000 voters) to Mount Washington (125). "
+          "Today the loudest voices at a meeting stand in for the whole town."),
+         ("Knows when to trust the AI", "North Adams on weekend parking: 38% yes, \"rough guess\" with no poll; 31% (26-36%), "
+          "\"reliable\" with the reader poll. Credibility is protected, not risked."),
+         ("One poll, 32 local stories", "One county-wide reader poll becomes a town-by-town map of opinion that no other "
+          "outlet in the county can produce."),
+         ("Readers become contributors", "Pulse readers see their answers sharpen their own town's AI, building on the "
+          "reader relationship the local owners have rebuilt since 2016."),
+         ("Fits how the Eagle funds civic work", "Town-level opinion data is a public-interest project of the kind the "
+          "Local Journalism Fund already backs. A possibility, not an agreement."),
+         ("The Eagle becomes the proof case", "First to have it, and the newsroom other local papers copy when Flashpoint "
+          "takes the model elsewhere.")]
+cw, ch = 276, 150
+for i, (h, d) in enumerate(cards):
+    x, yy = 48 + (i % 3) * 292, y - 24 - (i // 3) * (ch + 14)
+    box(x, yy - ch, cw, ch)
+    c.setFillColor(HexColor(ORANGE)); c.setFont(SANSB, 11); c.drawString(x + 16, yy - 24, f"{i + 1:02d}")
+    hy = para(x + 16, yy - 46, h, SERIFB, 15.5, cw - 32, INK, 1.2)
+    para(x + 16, hy - 6, d, SANS, 11.5, cw - 32, INK2, 1.35)
+
+# 11b Value for Flashpoint
+y = slide("What Flashpoint gets", "Value")
+bullets(48, y - 16, [
+    "Proof, not claims|The first public, town-by-town scorecard for synthetic respondents. Every vendor claims accuracy; this shows it.",
+    "A calibration engine|Every Pulse wave adds real answers for every town, so every AI town gets measurably better.",
+    "A repeatable product|The same playbook (panels, poll, scorecard) for any local paper with a reader panel.",
+    "A moat|Competitors can't copy local ground truth they don't have.",
+], size=16, width=860, gap=14)
+para(48, 110, "Together: the Eagle brings readers and local trust, Flashpoint brings the panels. Neither works as well alone.",
+     SERIF, 19, 860, INK, 1.3)
 
 # 12 Moat
 y = slide("Why competitors can't easily copy this", "Moat")
@@ -426,6 +509,22 @@ bullets(48, y - 16, [
     "Panels and polls are noisy|50-person synthetic panels add roughly 7 pts of noise. The simulated poll assumes random sampling; a real reader panel needs weighting.",
     "8 towns on Flashpoint|Flashpoint's panels were tested on 8 of 32 towns, and their answer counts came back through Flashpoint's analysis agent, not raw responses.",
 ], size=15, width=860, gap=10)
+
+# 13b Status
+y = slide("What's real today, and what's proposed", "Status")
+for x, h, col, items in [
+    (48, "Built and tested", GOOD, [
+        "32-town scorecard|All 32 towns scored against 576 real ballot results.",
+        "Flashpoint panels for 8 towns|Created, run and paid for through Flashpoint's MCP.",
+        "Live \"Ask a town\" on Flashpoint|Each town's saved panel answers new questions: ~30 s, $0.01.",
+        "The calibration result|A ~300-person poll halves the error, with the poll simulated from real ballot results."]),
+    (500, "Proposed", WARN, [
+        "Berkshire Pulse reader panel|Does not exist yet. The Eagle has not signed on to anything.",
+        "The other 24 towns on Flashpoint|About $15 more, beyond the $8 budget cap we set for the hackathon.",
+        "Calibrating Flashpoint panels directly|Flashpoint can calibrate an existing panel; feeding it real votes is the next experiment."])]:
+    c.setFillColor(col); c.circle(x + 7, y - 25, 6, stroke=0, fill=1)
+    c.setFillColor(INK); c.setFont(SERIFB, 22); c.drawString(x + 22, y - 32, h)
+    bullets(x, y - 64, items, size=14.5, width=410, gap=10)
 
 # 14 Roadmap
 y = slide("Roadmap and the ask", "Next")

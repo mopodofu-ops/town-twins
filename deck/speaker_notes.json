@@ -2,7 +2,7 @@
  "slides": [
   {
    "title": "Town Twins",
-   "time_s": 20,
+   "time_s": 22,
    "notes": "Hi, we're the Town Twins team. Flashpoint sells AI people who answer surveys. The Berkshire Eagle needs to know what *individual towns* think. We built an AI stand-in for every one of Berkshire County's 32 towns, checked each one against how real residents actually voted, and published every town's track record, including where it fails. Let's start with the problem."
   },
   {
@@ -11,19 +11,24 @@
    "notes": "Synthetic respondents are fast and cheap, but they get worse as the group gets smaller. An AI can play a retired teacher and answer a survey in seconds for almost nothing. That works passably for what Americans in general think. A Pew study this fall found AI answers off by about *11 points* on average, with errors growing as the group shrinks. Local news is nothing but small groups. Berkshire County has 32 towns, and many have fewer than 1,000 voters. Nobody can afford to poll Otis or Tyringham every week. So here's what we set out to do."
   },
   {
+   "title": "The Berkshire Eagle: 32 towns, no town-level polling",
+   "time_s": 45,
+   "notes": "Our partner in this story is The Berkshire Eagle. It has published daily since 1892, and the Miller family owned it for over a century. Then came two decades of chain ownership and newsroom cuts; at one point a newsroom of about 40 was cut by more than a quarter. In 2016, local Berkshire investors bought it back and added reporters and investigative capacity. Its beat is 32 towns, from Pittsfield, with almost 21,000 ballots cast in 2024, to Mount Washington, with 125. No poll breaks out a single Berkshire town. So reporters lean on select board meetings, letters, and whoever picks up the phone, and the loudest voices stand in for the whole town. That's the gap we set out to fill."
+  },
+  {
    "title": "Build an AI version of each town, then keep checking it against real people",
    "time_s": 36,
    "notes": "The idea: build an AI version of each town, and never stop checking it against real people. It's a five-step loop. Ask real residents through the Eagle's Berkshire Pulse reader panel. Ask \"AI North Adams\" the same question. Compare: if real says 62% yes and the AI says 55%, it was 7 points off. Calibrate, and retest only on questions it hasn't seen. Then publish the scorecard. The output is a warning label on every answer: reliable, use with caution, or rough guess, based on that town's real record. Pulse doesn't exist yet, so here's how we tested it today."
   },
   {
    "title": "We built it and tested it on real data from all 32 towns",
-   "time_s": 40,
-   "notes": "We built it and tested it on real data from all 32 towns. Until Pulse exists, our ground truth is how residents actually voted: 18 Massachusetts statewide ballot questions from 2016 to 2024, town by town. That's *576* real results from the Secretary of State. In our baseline run, a language model built 50 realistic residents per town, with age, work, politics, and year-round versus second-home, and answered each question as each of them would. Every number we show is scored only on questions the method hadn't seen, using 3-fold cross-validation. The whole backtest cost *$4.54* and took about five minutes. Next: we've now plugged in Flashpoint's own respondents."
+   "time_s": 47,
+   "notes": "We built it and tested it on real data from all 32 towns. Until Pulse exists, our ground truth is how residents actually voted: 18 Massachusetts statewide ballot questions from 2016 to 2024, town by town. That's *576* real results from the Secretary of State. In our baseline run, a language model built 50 realistic residents per town, with age, work, politics, and year-round versus second-home, and answered each question as each of them would. Every number we show is scored only on questions the method hadn't seen, using 3-fold cross-validation. That baseline cost *$4.54* and took about five minutes. On top of it, eight towns now have their own Flashpoint panel, and the reporter tool you'll see asks those panels live. Here's how we plugged into Flashpoint."
   },
   {
-   "title": "Running on Flashpoint's MCP",
-   "time_s": 51,
-   "notes": "We connected the same backtest to Flashpoint's actual product through their MCP server. No account, no API key: our agent signs a login challenge with a wallet and pays each call in USDC over *x402*, behind hard spend caps. We ran one 50-persona Flashpoint panel for each of eight towns, Pittsfield down to Mount Washington. Flashpoint's own metadata calls these panels uncalibrated. Out of the box they missed real residents by *15.7 points*, worse than our Claude baseline's 13.3, and worse in seven of eight towns. They made the same misses on the question itself: about 91% yes on nurse-staffing limits, where real support was 27%. Add the 300-reader poll and Flashpoint drops to *7.2*, close to Claude's 6.7. That calibration loop is the product. Eight towns is a small test. The whole run cost $5.81. Here's what the baseline showed across all 32 towns."
+   "title": "Running on Flashpoint's MCP: their panels, scored against real residents",
+   "time_s": 57,
+   "notes": "We connected the same backtest to Flashpoint's actual product through their MCP server. No account, no API key: our agent signs a login challenge with a wallet and pays each call in USDC over *x402*, behind hard spend caps. We ran one 50-persona Flashpoint panel for each of eight towns, Pittsfield down to Mount Washington. Flashpoint's own metadata calls these panels uncalibrated. Out of the box they missed real residents by *15.7 points*, worse than our Claude baseline's 13.3, and worse in seven of eight towns. They made the same misses on the question itself: about 91% yes on nurse-staffing limits, where real support was 27%. Add the 300-reader poll and Flashpoint drops to *7.2*, close to Claude's 6.7. That calibration loop is the product. Eight towns is a small test. The backtest run cost $5.81; counting the live questions we've asked since, we've paid Flashpoint $5.91 in total. Here's what the baseline showed across all 32 towns."
   },
   {
    "title": "Out of the box, the AI town misses by 13.8 points, and the usual fixes barely help",
@@ -38,7 +43,12 @@
   {
    "title": "The refined idea: a small real poll plus AI towns gives town-level answers",
    "time_s": 43,
-   "notes": "So we refined the idea: a small real poll plus AI towns gives town-level answers that neither gives alone. A 300-reader Pulse poll gives a solid county number, but only a handful of respondents in Tyringham or Otis. AI towns alone answer for every town instantly, but miss by 13.8. Put them together: the poll sets the county-wide level, the AI splits it across 32 towns, and the average miss drops to *6.6*. One caveat: in the backtest the poll is simulated from the other 31 towns' real results, so the target town's answer is never used. This isn't AI instead of a panel. The panel is what makes the AI usable. Here's how that looks per town."
+   "notes": "So we refined the idea: a small real poll plus AI towns gives town-level answers that neither gives alone. A 300-reader Pulse poll gives a solid county number, but only a handful of respondents in Tyringham or Otis. AI towns alone answer for every town instantly, but miss by 13.8. Put them together: the poll sets the county-wide level, the AI splits it across 32 towns, and the average miss drops to *6.6*. One caveat: in the backtest the poll is simulated from the other 31 towns' real results, so the target town's answer is never used. This isn't AI instead of a panel. The panel is what makes the AI usable. So here's what we're offering."
+  },
+  {
+   "title": "What we offer: Town Twins",
+   "time_s": 47,
+   "notes": "So here's what we're offering: Town Twins, in three parts. One, Ask a town. A reporter types a question and in about 30 seconds gets a percent yes, a likely range, a trust label that says whether it's safe to publish, and quotes from simulated residents. It runs on each town's own Flashpoint panel, at a cent a question. Two, the calibration loop. A county poll of about 300 readers sets the level, and the AI towns split it by town. On Flashpoint's panels, that cut the error roughly in half, from *15.7* points to *7.2*. Three, the public scorecard: every AI town's track record against real results, published, weak towns included. What we sell isn't cheap opinion data. It's opinion data with an honest accuracy label. Here's that scorecard."
   },
   {
    "title": "The public scorecard: honest, town by town",
@@ -52,13 +62,28 @@
   },
   {
    "title": "The reporter's view: an answer in about 30 seconds, with a warning label",
-   "time_s": 60,
-   "notes": "[Switch to the live tool.] This is the reporter's view: an answer in about 30 seconds, always with a warning label. Pick a town, AI North Adams, and type a question: \"Should North Adams add paid parking downtown on weekends?\" First, cold mode, with no poll. It returns a % yes, what divides residents, and quotes. And the label honestly says *rough guess*, because cold, every town is a rough guess. Now Pulse mode. We enter a county-wide poll result, here 35% yes. The AI splits it by town: North Adams comes out at *33% yes*, likely range 27 to 39, typically 5.5 points off. The label moves to *use with caution*. The quotes come from simulated residents, like a retired Sprague Electric worker who says \"we never paid to park downtown and we shouldn't start now,\" and a MASS MoCA staffer worried about workers paying. Every screen says: AI estimate, not a poll. For anything important, ask real people. [If the live call stalls, use the slide; it's a real saved run.] So who gets what?"
+   "time_s": 64,
+   "notes": "[Switch to the live tool.] This is the reporter's view, and it now runs on Flashpoint. Pick AI North Adams, leave the engine on \"Flashpoint panel,\" and ask: \"Should North Adams add paid parking downtown on weekends?\" About 30 seconds and one cent later, North Adams' own Flashpoint panel answers. Cold, with no poll: *38% yes*, labeled *rough guess*, because uncalibrated, this panel has missed North Adams by 15.6 points. Now Pulse mode: enter a 35% county poll. Flashpoint asks all eight town panels, about eight cents, and the poll sets the level. North Adams lands at *31% yes*, range 26 to 36, labeled *reliable*: its Flashpoint-plus-poll record is 4.9 points. The quotes are Flashpoint's simulated residents: a 63-year-old retired nurse on a fixed income who'd \"think twice about coming in,\" and a 28-year-old line cook for whom it's \"another cost.\" Every screen says: AI estimate, not a poll. [If the call stalls, use the slide; it's a real saved run, and repeats are cached.] So what would a week at the Eagle look like?"
   },
   {
-   "title": "What each partner gets",
-   "time_s": 35,
-   "notes": "Each partner gets something it can't build alone. The Eagle gets answers on deadline. How would Lenox feel about a new parking rule? An estimate in a minute, with a label that tells the reporter when to pick up the phone instead. It turns one county poll into a 32-town map, and gives readers a reason to join Pulse. Flashpoint gets proof instead of claims: the first public, town-by-town scorecard for synthetic respondents. Every Pulse wave makes it measurably better, and it's a playbook for any local paper with a reader panel. And that's hard to copy."
+   "title": "A week at the Eagle with Town Twins",
+   "time_s": 46,
+   "notes": "Here's how this could work in a real newsroom week. To be clear, this week is illustrative; only the AI numbers come from our real run. Monday, a story breaks: North Adams officials float paid weekend parking downtown. Half an hour later, a reporter asks AI North Adams. Flashpoint's panel says 38% yes, labeled rough guess: useful for deciding whom to interview, not for print. Tuesday, a Berkshire Pulse poll goes to about 300 readers county-wide. Pulse is our proposal; it doesn't exist yet. Wednesday, with the poll at 35%, North Adams comes out at 31%, range 26 to 36, labeled reliable, and the story can quote it with the label. Later, when residents actually weigh in, we score the miss and publish it for every town."
+  },
+  {
+   "title": "Why the Eagle is the right first partner",
+   "time_s": 47,
+   "notes": "Why start with the Eagle? First, mission. Its local owners bought the paper back in 2016 to keep Berkshire news local, and they've invested in reporting since. Town-by-town opinion is that mission in data form. Second, readers. Pulse would turn readers into contributors who can watch their answers sharpen their own town's scorecard. Third, ground truth on its doorstep: 32 towns with public voting records and Town Meetings. Fourth, funding. The Berkshire Eagle Local Journalism Fund, with the Berkshire Taconic Community Foundation, already takes donations for coverage of education, health, economic development, and the arts. A civic opinion project could plausibly fit that model, though that's for the Eagle and its donors to decide. If it works here, other papers can copy it. So what changes for the Eagle?"
+  },
+  {
+   "title": "What Town Twins changes for the Eagle",
+   "time_s": 45,
+   "notes": "Here's what changes for the Eagle, in six ways. One, it covers the beat polls never reach: 32 towns, from Pittsfield's roughly 21,000 voters to Mount Washington's 125, where today the loudest voices stand in for the town. Two, reporters know when to trust the AI. North Adams parking was 38%, *rough guess*, with no poll, and 31%, *reliable*, with the reader poll. That protects the paper's credibility. Three, one poll becomes 32 local stories, a town-by-town map no other outlet can produce. Four, readers become contributors, building on the reader relationship the local owners have rebuilt since 2016. Five, it could fit the Local Journalism Fund model, though nothing is agreed. Six, the Eagle becomes the proof case other papers copy. And for Flashpoint?"
+  },
+  {
+   "title": "What Flashpoint gets",
+   "time_s": 42,
+   "notes": "Flashpoint gets four things. First, proof instead of claims. Every synthetic-research vendor says its respondents are accurate; Flashpoint would have the first public, town-by-town scorecard showing where they are and where they aren't, measured on its own panels. Second, a calibration engine. Every Pulse wave adds a real answer for every town, so every AI town gets measurably better, and the scorecard shows it. Third, a repeatable product: a small reader panel plus AI towns, offered to any local paper with readers willing to answer a few questions a month. Fourth, a moat. The scarce ingredient isn't the model, it's local ground truth, and competitors don't have it. Which is why this is hard to copy."
   },
   {
    "title": "Why competitors can't easily copy this",
@@ -67,13 +92,18 @@
   },
   {
    "title": "What we're honest about",
-   "time_s": 41,
-   "notes": "Here's what we're honest about. First, voters aren't all residents. Ballot results are our stand-in, and Pulse will measure residents directly. Second, campaigns move votes. Some of the nurse-staffing miss is a real opinion shift a survey might not show. Third, and most important: the model may *remember* past election results, which would flatter it. So real-world error could be higher than what we've shown. Fresh Pulse questions fix that. Fourth, 50-person synthetic panels add roughly 7 points of noise, and our simulated poll assumes random sampling, while a real reader panel needs weighting. And the live tool uses one county-wide AI panel, while the backtest used town-by-town panels. So here's the plan."
+   "time_s": 46,
+   "notes": "Here's what we're honest about. First, voters aren't all residents. Ballot results are our stand-in, and Pulse will measure residents directly. Second, campaigns move votes. Some of the nurse-staffing miss is a real opinion shift a survey might not show. Third, and most important: the model may *remember* past election results, which would flatter it. So real-world error could be higher than what we've shown. Fresh Pulse questions fix that. Fourth, 50-person synthetic panels add roughly 7 points of noise, and our simulated poll assumes random sampling, while a real reader panel needs weighting. And Flashpoint covers only 8 of 32 towns so far, with answer counts that came back through Flashpoint's analysis agent rather than raw responses. So here's exactly what's real today, and what's proposed."
+  },
+  {
+   "title": "What's real today, and what's proposed",
+   "time_s": 42,
+   "notes": "Let's be precise about what's real today and what's proposed. Built and tested: the 32-town scorecard against real ballot results; Flashpoint panels for eight towns, created and paid for through Flashpoint's MCP; the live Ask-a-town tool, running on those Flashpoint panels; and the calibration result, with the poll simulated from real ballot results. Total paid to Flashpoint so far: *$5.91*. Proposed: first, the Berkshire Pulse reader panel. It doesn't exist, and the Eagle hasn't signed on. Second, the other 24 towns on Flashpoint, about $15 more, beyond the $8 cap we set ourselves. Third, calibrating Flashpoint panels directly against real votes: Flashpoint supports calibrating an existing panel, and that's our next experiment. So here's the plan."
   },
   {
    "title": "Roadmap and the ask",
-   "time_s": 41,
-   "notes": "Our ask: partner with the Eagle on a Berkshire Pulse pilot. Month one, launch Pulse and recruit readers in every town. Month two, publish the first live scorecard, scored on fresh questions the AI could not have memorized. That's the real test of the caveat we just named. Month three, weight the panel to each town's population and put the tool in reporters' hands. Month six, take the playbook to a second paper. We bring a working engine, already running on Flashpoint's own respondents, and an honest scorecard. The panel turns it from a demo into the first synthetic-research product that can show its accuracy, town by town. Thank you. We'd love your questions."
+   "time_s": 42,
+   "notes": "Our ask: partner with the Eagle on a Berkshire Pulse pilot. Month one, launch Pulse and recruit readers in every town. Month two, publish the first live scorecard, scored on fresh questions the AI could not have memorized. That's the real test of the caveat we just named. Month three, weight the panel to each town's population and put the tool in reporters' hands. Month six, take the playbook to a second paper. We bring a working engine, already running live on Flashpoint's own panels, and an honest scorecard. The panel turns it from a demo into the first synthetic-research product that can show its accuracy, town by town. Thank you. We'd love your questions."
   },
   {
    "title": "Appendix: method in one slide",
@@ -82,6 +112,10 @@
   }
  ],
  "qa": [
+  {
+   "q": "How do I give the 6-minute version?",
+   "a": "Present 8 slides, about 5 minutes 55 seconds at 165 words a minute: Town Twins (22 s), Synthetic respondents (36 s), The Berkshire Eagle (45 s), Running on Flashpoint's MCP (57 s), The key finding (40 s), What we offer: Town Twins (47 s), The reporter's view demo (64 s), Roadmap and the ask (42 s). Skip everything else and keep it for Q&A: Build an AI version, We built it, Out of the box, The refined idea, The public scorecard, Inside one town, A week at the Eagle, Why the Eagle is the right first partner, What Town Twins changes for the Eagle, What Flashpoint gets, Why competitors can't copy, What we're honest about, What's real today, and the Appendix. Drop each kept slide's closing hand-off line where it names a skipped slide. Add three short bridges: after the demo, \"in a newsroom week, the cold number frames Monday's interviews and the poll-boosted number prints Wednesday\"; before the ask, \"the Eagle's local owners and its Local Journalism Fund make it the natural first partner\"; and in the ask, \"to be clear, Berkshire Pulse is our proposal, the Eagle hasn't signed on, and fresh Pulse questions are the real test of memorization.\" If the live call stalls, talk over the demo slide; it is a saved real run."
+  },
   {
    "q": "Didn't the model just memorize these election results?",
    "a": "It may partly have, and we say so on the caveats slide. If it did, that flatters the AI, so real-world error could be higher than 13.8 raw and 6.6 with a poll. Two things limit the worry: the raw AI still missed by 13.8 points, which is not what good recall looks like (it said 100% on auditing the Legislature, real was 69%), and the fix is built into the roadmap. Month two scores every town on fresh Pulse questions asked after the model's training, which it cannot have seen."
@@ -96,7 +130,7 @@
   },
   {
    "q": "What does this cost?",
-   "a": "Our baseline backtest of all 32 towns cost about $4.54 in model usage and took about five minutes. The Flashpoint run actually charged $5.81 in USDC on-chain: $0.50 to create the survey, eight town panels at $0.60, $0.50 to pull the results, and a one-cent test. Failed calls cost nothing because Flashpoint only settles on success. All 32 towns on Flashpoint would be roughly $20. The expensive part is the Pulse panel itself, and the Eagle is building that anyway."
+   "a": "Our Claude baseline backtest of all 32 towns cost about $4.54 in model usage and took about five minutes. Flashpoint has charged $5.91 in USDC on-chain in total: the 8-town backtest was $5.81 ($0.50 to create the survey, eight town panels at $0.60, $0.50 to pull the results, and a one-cent test), and the rest is live questions at a cent per town panel, about eight cents for a Pulse-mode question across all eight panels. Repeat questions are cached and free, and failed calls cost nothing because Flashpoint only settles on success. Putting the other 24 towns on Flashpoint would be about 24 times $0.60 plus a $0.50 results pull, roughly $15 more, which is beyond our current $8 budget cap. The expensive part is the Pulse panel itself."
   },
   {
    "q": "How do you protect the privacy of Pulse readers?",
@@ -105,6 +139,10 @@
   {
    "q": "Why not just poll every town?",
    "a": "Cost and sample size. Polling 32 towns properly would take hundreds of respondents per town, including towns with a few hundred voters, every time a question comes up. A single 300-reader county poll gives a solid county number but only a handful of people in Tyringham or Otis. The AI's job is to split that county number across towns. With the poll it's within 6.6 points on average, versus 13.8 without."
+  },
+  {
+   "q": "Has the Eagle signed on?",
+   "a": "No. The Eagle hasn't agreed to anything, and nothing we've shown should suggest otherwise. Berkshire Pulse, the reader panel, is our proposal; it doesn't exist. Everything in the deck runs on public ballot data and Flashpoint's synthetic panels, and the week-at-the-Eagle slide is illustrative. The facts about the Eagle (its history, the 2016 local purchase, the Local Journalism Fund) come from public sources: Wikipedia, Nieman Lab and WGBH. Whether a project like this fits the Fund is for the Eagle and its donors to decide. Our ask is a conversation about a pilot."
   },
   {
    "q": "What does Flashpoint specifically gain?",
@@ -116,7 +154,7 @@
   },
   {
    "q": "How does the wallet and x402 payment work, and is it safe?",
-   "a": "Flashpoint's MCP has no account or API key for agents. Our agent signs a login challenge with its wallet and gets a one-hour token. When it calls a paid tool, the server answers HTTP 402 with the price; the wallet signs a USDC payment authorization on Base and retries. Flashpoint doesn't settle if the tool errors. We put three guards in front of every signature: a total budget, a per-call price ceiling (for example $0.60 for a panel run), and a hard cap of $1 on any single payment. Every payment is logged locally, and the wallet is also checkable on a public block explorer."
+   "a": "Flashpoint's MCP has no account or API key for agents. Our agent signs a login challenge with its wallet and gets a one-hour token. When it calls a paid tool, the server answers HTTP 402 with the price; the wallet signs a USDC payment authorization on Base and retries. Flashpoint doesn't settle if the tool errors. We put three guards in front of every signature: a total budget, a per-call price ceiling (for example $0.60 for a panel run, two cents for a live question), and a hard cap of $1 on any single payment. Every payment is logged locally, and the wallet is also checkable on a public block explorer."
   },
   {
    "q": "What happens if Berkshire Pulse never launches?",
@@ -127,12 +165,12 @@
    "a": "Raw, worse; with a poll, the same. Across eight towns, Flashpoint's uncalibrated panels missed by 15.7 points versus 13.3 for our Claude baseline, and were worse in seven of eight towns, all but Mount Washington. With the 300-reader poll both land near seven, Flashpoint 7.2 and Claude 6.7; Flashpoint was better in North Adams, Becket and Mount Washington, Claude in the other five. Both make the same question-level misses, like roughly 90% yes on nurse staffing where real was 27%. Eight towns is a small test, so we wouldn't read much into a point either way."
   },
   {
-   "q": "Is 6.6 points good enough to publish?",
-   "a": "Depends on the town, which is why we label every answer. It's within 6.6 points on average, and within 5 in four towns. That's good enough to frame a story (\"most of North Adams seems opposed\") but not to print as a precise number. Close calls near 50% should go to real people, and the tool says so on every answer."
+   "q": "How does the live \"Ask a town\" tool use Flashpoint?",
+   "a": "For the eight towns with Flashpoint panels (Pittsfield, North Adams, Williamstown, Lenox, Lee, Becket, Otis and Mount Washington), the tool asks that town's saved Flashpoint panel, the same one we backtested, through Flashpoint's MCP chat tool, which can put a single new question to an existing synthetic panel. It takes about 30 seconds and costs a cent, paid in USDC over x402, and answers are cached per panel and question, so repeats are free. In Pulse mode it asks all eight panels in parallel, about eight cents, and shifts the town by the poll minus the vote-weighted Flashpoint eight-town average: the method we backtested. Trust labels come from Flashpoint's own backtest record, 15.6 points cold and 4.9 with a poll for North Adams. The other 24 towns use the Claude baseline, and the UI has a toggle between \"Flashpoint panel\" and \"Claude baseline.\""
   },
   {
-   "q": "Why does the live \"Ask a town\" demo still use Claude, not Flashpoint?",
-   "a": "Speed. We planned to send live questions to each town's saved Flashpoint panel through their chat tool at a cent a question, but in our testing that endpoint timed out at 300 seconds. A fresh Flashpoint panel run per question works, but costs about $1.10 and takes minutes, which is too slow for a reporter on deadline. So the live demo answers through the Claude engine, with its own trust labels, and the scored Flashpoint backtest stands on its own. We'll switch once a fast Flashpoint path works."
+   "q": "Is 6.6 points good enough to publish?",
+   "a": "Depends on the town, which is why we label every answer. It's within 6.6 points on average, and within 5 in four towns. That's good enough to frame a story (\"most of North Adams seems opposed\") but not to print as a precise number. Close calls near 50% should go to real people, and the tool says so on every answer."
   }
  ]
 }

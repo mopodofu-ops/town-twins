@@ -18,7 +18,8 @@ from concurrent.futures import ThreadPoolExecutor
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-from townai import engine
+from townai import engine, fp_live
+from run_backtest import trust_label
 
 ROOT = Path(__file__).parent
 SCORECARD = json.loads((ROOT / "results/scorecard.json").read_text())
@@ -28,6 +29,9 @@ GT = {}
 for r in csv.DictReader(open(ROOT / "data/ground_truth.csv")):
     GT.setdefault(r["town"], []).append({"text": QUESTIONS[r["question_id"]]["text"], "yes_pct": float(r["yes_pct"])})
 
+FP_PANELS = fp_live.panels()  # towns with a saved Flashpoint panel
+_fp_path = ROOT / "results/flashpoint_scorecard.json"
+FP_SCORES = {t["name"]: t for t in json.loads(_fp_path.read_text())["towns"]} if _fp_path.exists() else {}
 POOL = ThreadPoolExecutor(16)  # shared across requests so parallel asks can't multiply API load
 
 NOTES = {
@@ -41,11 +45,13 @@ def ask(body):
     town = TOWNS.get(body.get("town"))
     question = (body.get("question") or "").strip()
     mode = body.get("mode", "cold")
+    engine_name = body.get("engine", "claude")
     if not town or not question:
         return 400, {"error": "Pick a town and enter a question."}
     if len(question) > 500:
         return 400, {"error": "Question too long (500 characters max)."}
     t0 = time.time()
+    poll = None
     if mode == "pulse":
         try:
             poll = float(body.get("poll_yes_pct"))
@@ -53,6 +59,9 @@ def ask(body):
             poll = None
         if poll is None or not 0 <= poll <= 100:
             return 400, {"error": "Pulse mode needs the county-wide poll result (% yes, 0-100)."}
+    if engine_name == "flashpoint":
+        return ask_flashpoint(town, question, mode, poll, t0)
+    if mode == "pulse":
         # The backtested method: a raw AI panel for every town, then shift this town by
         # (real county poll - vote-weighted AI county average). Quotes come from a separate panel.
         q = [{"id": "live", "text": question}]
@@ -83,6 +92,40 @@ def ask(body):
     }
 
 
+def ask_flashpoint(town, question, mode, poll, t0):
+    """Same question to the town's saved Flashpoint panel ($0.01 via Flashpoint's chat tool).
+    Pulse mode asks all Flashpoint towns and shifts by (poll - vote-weighted Flashpoint county average),
+    the method flashpoint_score.py backtested."""
+    name = town["name"]
+    if name not in FP_PANELS:
+        return 400, {"error": f"{name} has no Flashpoint panel yet. Flashpoint towns: {', '.join(sorted(FP_PANELS))}."}
+    targets = FP_PANELS if mode == "pulse" else {name: FP_PANELS[name]}
+    got = fp_live.ask(targets, question)
+    if isinstance(got[name], Exception):
+        return 502, {"error": f"Flashpoint: {got[name]}"}
+    res, extra = got[name], {}
+    yes = res["yes_pct"]
+    sc = FP_SCORES.get(name, {})
+    if mode == "pulse":
+        ok = {n: r for n, r in got.items() if not isinstance(r, Exception)}
+        w = {n: TOWNS[n]["votes_cast_2024"] for n in ok}
+        county_ai = sum(w[n] * ok[n]["yes_pct"] for n in ok) / sum(w.values())
+        yes = min(100.0, max(0.0, yes + poll - county_ai))
+        err = sc.get("mae_flashpoint_pulse")
+        extra = {"raw_town_ai": res["yes_pct"], "county_ai": county_ai, "poll_yes_pct": poll, "towns_simulated": len(ok)}
+    else:
+        err = sc.get("mae_flashpoint_raw")
+    trust = trust_label(err)
+    return 200, {
+        "town": name, "question": question, "mode": mode, "engine": "flashpoint",
+        "yes_pct": round(yes, 1), "low": round(max(0, yes - err), 1), "high": round(min(100, yes + err), 1),
+        "typical_error": err, "trust": trust, "trust_note": NOTES[trust].format(e=err),
+        "summary": res["summary"], "residents": res["residents"], "counts": res["counts"],
+        "model": f"Flashpoint synthetic panel {res['panel_id'][:8]}… (via MCP chat)",
+        "elapsed_s": round(time.time() - t0, 1), **extra,
+    }
+
+
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *a, **kw):
         super().__init__(*a, directory=str(ROOT / "web"), **kw)
@@ -98,6 +141,8 @@ class Handler(SimpleHTTPRequestHandler):
     def do_GET(self):
         if self.path == "/api/scorecard":
             return self._json(200, SCORECARD)
+        if self.path == "/api/fp_towns":
+            return self._json(200, {"towns": sorted(FP_PANELS)})
         if self.path == "/api/flashpoint":
             fp = ROOT / "results/flashpoint_scorecard.json"
             return self._json(200, json.loads(fp.read_text())) if fp.exists() else self._json(404, {"error": "no Flashpoint results yet"})
